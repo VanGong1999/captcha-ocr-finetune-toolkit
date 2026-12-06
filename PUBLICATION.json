@@ -7,7 +7,9 @@
     "revision": "0bedb76d98eac48504414002fb915a8f0c8e0707",
     "status": "public-and-verified",
     "files": 14,
-    "anonymous_full_download_and_544_tensor_cpu_load_verified": true
+    "anonymous_full_download_and_544_tensor_cpu_load_verified": true,
+    "model_cards_revision": "e3300eed31de83319f54aab59a50a02f7e1cb4e2",
+    "chinese_english_model_cards_anonymously_verified": true
   },
   "dataset": {
     "repo": "gong0907/tax-invoice-captcha-datasets",
@@ -23,7 +25,9 @@
     "files": 538,
     "bytes": 14495274413,
     "manifest_sha256": "fd80348671f35b8a837d79bc2e582422092528afbe615c835be58db6463c2404",
-    "partial_commits_preserved": true
+    "partial_commits_preserved": true,
+    "transport": "official Xet storage service, fixed upload concurrency four; completed commits retained",
+    "transport_source": "https://huggingface.co/docs/hub/xet/using-xet-storage#uploading-behind-a-proxy-or-firewall"
   },
   "privacy": {
     "private_invoice_documents": false,
