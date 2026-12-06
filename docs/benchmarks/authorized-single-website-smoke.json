@@ -1,0 +1,26 @@
+{
+  "schema": "authorized-single-website-smoke-v1",
+  "utc": "2026-12-06T12:13:42.247742+00:00",
+  "status": "completed-with-unclassified-official-result",
+  "captcha_requests": 1,
+  "query_requests": 1,
+  "automatic_retries": false,
+  "model_preloaded": true,
+  "model_sha256": "c47f3770d40287e2cab4dc68b2fefc019a08599db3e0d278d3913e7a70ec1421",
+  "pipeline_sha256": "8e7fea9bfd41330e3e26da30024309f5b2f0acc91ee9b2418f73d96a09ace31e",
+  "authenticity": null,
+  "official_result_semantics_validated": false,
+  "captcha_correctness_confirmed": false,
+  "timings_ms": {
+    "open_fill_captcha_ms": 3596.4442910008074,
+    "captcha_pipeline_ms": 625.5097910034237,
+    "official_submit_response_ms": 254.36629099931451,
+    "end_to_end_ms": 4728.805082999315
+  },
+  "timing_excludes_model_initialization": true,
+  "sample_count": 1,
+  "not_a_throughput_or_accuracy_benchmark": true,
+  "private_invoice_fields_in_this_receipt": false,
+  "private_documents_uploaded": false,
+  "raw_response_or_site_screenshot_retained": false
+}

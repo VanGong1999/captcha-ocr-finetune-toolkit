@@ -1,6 +1,6 @@
 {
   "schema": "public-artifact-publication-v1",
-  "snapshot_utc": "2026-12-06T10:24:52.283094+00:00",
+  "snapshot_utc": "2026-12-06T14:02:18.735108+00:00",
   "github": "https://github.com/VanGong1999/captcha-ocr-finetune-toolkit",
   "model": {
     "repo": "gong0907/tax-invoice-captcha-ocr",
@@ -8,7 +8,7 @@
     "status": "public-and-verified",
     "files": 14,
     "anonymous_full_download_and_544_tensor_cpu_load_verified": true,
-    "model_cards_revision": "e3300eed31de83319f54aab59a50a02f7e1cb4e2",
+    "model_cards_revision": "80a16feac556684c48c9d1aece4e69365e6dc545",
     "chinese_english_model_cards_anonymously_verified": true
   },
   "dataset": {
@@ -21,14 +21,19 @@
     "anonymous_default_loader_all_4750_png_bytes_and_canonical_truth_verified": true
   },
   "historical_models": {
-    "status": "upload-in-progress",
+    "status": "public-and-verified",
     "versions": 50,
     "files": 538,
     "bytes": 14495274413,
     "manifest_sha256": "fd80348671f35b8a837d79bc2e582422092528afbe615c835be58db6463c2404",
     "partial_commits_preserved": true,
-    "transport": "official Xet storage service, fixed upload concurrency four; completed commits retained",
-    "transport_source": "https://huggingface.co/docs/hub/xet/using-xet-storage#uploading-behind-a-proxy-or-firewall"
+    "transport": "Official Xet legacy-xorb uploads with resumable commits and bounded concurrent preupload; all remote hashes verified",
+    "transport_source": "https://huggingface.co/docs/hub/xet/using-xet-storage#uploading-behind-a-proxy-or-firewall",
+    "revision": "4d1f3ae0ebac61f20625c8b56ad43bbd74f6306e",
+    "all_manifest_entries_anonymously_verified": true,
+    "source_paths": 217,
+    "source_hash_groups": 191,
+    "unique_public_blobs": 182
   },
   "privacy": {
     "private_invoice_documents": false,
@@ -40,7 +45,6 @@
   },
   "large_pdf_policy": "Large PDFs omitted; all private invoice PDFs excluded regardless of size. Detailed bilingual Markdown and synthetic screenshots included.",
   "reported_boundaries": [
-    "historical model upload pending final remote verification",
     "fresh environment installation not certified",
     "live official invoice driver not end-to-end certified"
   ],
@@ -51,7 +55,7 @@
     "publication_boundary_tests_passed": 32,
     "generated_pdfs_excluded": true,
     "scope": "docs/SOURCE_SCOPE.md",
-    "current_code_source_manifest_sha256": "a9785d1e9f5b58f1b04de7ffb5240528b276fe01b686ec30b98413922fe08407",
+    "current_code_source_manifest_sha256": "32428e159307f08bd6fa6614714f5843ae1b6b91b9fd4b6d463ed45f1235b833",
     "prior_code_snapshot": "docs/source-snapshots/code-v4-manifest.json"
   },
   "local_invoice_tools": {
@@ -68,7 +72,13 @@
     "python_browser_empty_page_and_get_only_form_verified": true,
     "official_business_requests_during_readiness_check": 0,
     "exact_business_endpoint_timestamp_policy": true,
-    "twenty_digit_invoice_requires_empty_code": true
+    "twenty_digit_invoice_requires_empty_code": true,
+    "authorized_single_live_test_performed": true,
+    "authorized_live_captcha_requests": 1,
+    "authorized_live_query_requests": 1,
+    "automatic_retries": false,
+    "website_attempt_ms_model_preloaded": 4728.805082999315,
+    "website_smoke_receipt": "docs/benchmarks/authorized-single-website-smoke.json"
   },
   "real_val_speed": {
     "unique_images": 594,

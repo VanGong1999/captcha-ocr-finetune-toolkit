@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "anonymous_download": true,
+  "version": "asset--hf-v5-average-train-expanded-v1",
+  "history_revision": "4d1f3ae0ebac61f20625c8b56ad43bbd74f6306e",
+  "all_downloaded_and_restored_artifact_hashes_match": true,
+  "restored_files": 4,
+  "files": [
+    "model.safetensors",
+    "config.json",
+    "preprocessor_config.json",
+    "head-expansion-lineage.json"
+  ],
+  "source_readme_command_executed_unchanged": true,
+  "training_or_test_evaluation_performed": false,
+  "seconds": 40.630873415997485
+}

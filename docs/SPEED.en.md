@@ -16,3 +16,9 @@ Timing includes PNG decoding, preprocessing, model inference, CTC decoding and c
 The earlier synthetic black-digit/ALL workload measured 35.715 images/s for batch 1 and 51.193 for batch 8. Real color questions generally need both original and masked views plus color localization and branch postprocessing. These are different workloads, not a model-to-model speedup comparison or a recommended official-site request rate. Accuracy is reported separately by the locked evaluation; this page measures no accuracy.
 
 Aggregate JSON: [B1](benchmarks/real-val-v1/b1.json), [B8](benchmarks/real-val-v1/b8.json), and [receipt/sample distribution](benchmarks/real-val-v1/receipt.json). They contain statistics and source/model/pipeline digests, not images, per-example transcription or private paths. The frozen learning report is preserved; this is a supplemental real-color workload measurement.
+
+## One authorized website attempt
+
+On 2026-12-06, with the model already loaded, one captcha request and one invoice-query POST were performed without retries. The website attempt took 4,728.805 ms: opening/filling/generation 3,596.444 ms, the first captcha inference 625.510 ms, submission through response 254.366 ms, plus bounded UI waiting. Model initialization is excluded. This single sample is neither a website-throughput benchmark nor an accuracy evaluation.
+
+The result was `requires_manual_review`, with `authenticity:null`. The current rules could not classify the official response into a verified authenticity conclusion; captcha correctness was not established either. The tool stopped and did not issue further requests. Invoice fields, PDFs, raw responses and site screenshots are excluded from public materials. [Aggregate receipt](benchmarks/authorized-single-website-smoke.json).

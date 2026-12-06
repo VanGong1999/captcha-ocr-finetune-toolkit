@@ -4,9 +4,9 @@
 
 For everyday recognition, download the selected approximately 77 MB model from the main guide. The roughly 14.5 GB history preserves 50 logical versions: initializations, epoch weights, averages, official starting points and configuration-only entries. Read their roles; they are not 50 interchangeable production models. You normally do not need the entire archive.
 
-## 1. Wait for complete archive verification and pin its revision
+## 1. Use the verified fixed revision
 
-Use `PUBLICATION.json` in the repository root. Only `historical_models.status == "public-and-verified"` establishes that `revision` identifies the completely verified HF archive. While publication is pending, wait and later run `git pull`. A few downloadable files do not prove completion of all versions. The example below exits before requesting model files if verification is pending.
+The complete archive has passed anonymous verification: 50 logical versions and 538 files, pinned to HF revision `4d1f3ae0ebac61f20625c8b56ad43bbd74f6306e`. The root `PUBLICATION.json` records `historical_models.status: public-and-verified` and its verified `revision`. The example checks that status before downloading and hashing the manifest and selected version; it exits if the gate does not pass.
 
 ## 2. Download only this run's initialization
 
@@ -97,3 +97,5 @@ python local-finetune/scripts/mps_train.py \
 This is an instructional command; the maintainer did not restart training to write this guide. The completed run stopped after epoch 5 and selected the epoch 2/3 mean. Lower training loss did not produce a higher validation score, so repeatedly continuing on the same data is not recommended. Public data identity, library or hardware differences preclude a promise of stepwise bitwise-identical training.
 
 See [sections 11–14 of the detailed report](LEARNING_REPORT.en.md) for TRAIN-only calibration, VAL selection, averaging and the single locked TEST. Do not tune on TEST or treat automatic drafts as human truth.
+
+The download and restoration command above was actually executed in a separate directory. Anonymous downloads, the frozen manifest and all four restored file hashes passed verification; no training or TEST evaluation was started. [Command verification receipt](verification/history-guide.json).
