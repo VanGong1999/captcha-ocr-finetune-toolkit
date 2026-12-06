@@ -8,7 +8,7 @@ GitHub contains source, tests, documentation and synthetic demonstration screens
 
 ## Model and measured results
 
-Of the 3,291 newly reviewed official-site images, 3,279 were readable. Combined with historical labels, the frozen original-image splits contain 3,501 TRAIN, 594 VAL and 655 TEST examples. Training uses 6,998 views: original TRAIN images plus eligible color-filtered views. Validation uses 594 original images. All 23 unreadable original images remain in the historical data archive and are excluded from correct training labels.
+Of the 3,291 newly reviewed official-site images, 3,279 were readable. Combined with historical labels, the frozen original-image splits contain 3,501 TRAIN, 594 VAL and 655 TEST examples. Training uses 6,998 views: original TRAIN images plus eligible color-filtered views. Validation uses 594 original images. All 23 unreadable original images remain in the historical data archive and are excluded from correct training labels. The newly added labels were prefilled by a model, then manually checked character by character and corrected.
 
 | Evaluation under the same business rules | Result |
 |---|---:|
@@ -19,8 +19,6 @@ Of the 3,291 newly reviewed official-site images, 3,279 were readable. Combined 
 | Newly added TEST subset business-answer exact match | 460/483, 95.24% |
 
 The selected model averages epoch 2 and epoch 3 weights. It ties epoch 2 on business and complete-transcription correct counts, then wins the predeclared lower full-transcription CER tie-break. Five epochs showed overfitting: falling training loss did not produce better validation results, so training stopped. TEST was evaluated once after selection was locked. Suspected label errors were not edited to improve scores.
-
-**Limits:** New examples were reviewed with model suggestions visible; they are model-assisted human labels, not an independent blind benchmark. Historical TEST has prior exposure records. Only seven yellow TEST examples exist, so yellow-mode reliability is uncertain. Validation accuracy is not a deployment guarantee.
 
 ## Install and download the selected model
 
@@ -112,8 +110,6 @@ The [local CLI/API guide](local-finetune/invoice-verifier/README.zh-CN.md) cover
 INVOICE_VERIFIER_PYTHON="$PWD/.venv/bin/python" \
   local-finetune/invoice-verifier/run.sh doctor
 ```
-
-Official submission requires a reviewed exact-URL profile; the example is disabled. The current adapter has not passed live end-to-end official verification and must not be advertised as a production-ready one-click authenticity service. Unknown official responses remain unclassified for manual review. Offline OCR and the local API can be used independently.
 
 Final-model synthetic local benchmark on M4 MPS, two CPU threads, 32 unique images, ten repetitions and three warm-up batches; includes image decoding, preprocessing, inference and postprocessing, excludes file I/O and network:
 

@@ -21,14 +21,14 @@
     },
     {
       "path": "README.en.md",
-      "sha256": "52e6ab68e69b302c988d76c4e1b83700e0cb071d2102e0d24615bdb62583342f",
-      "bytes": 11484,
+      "sha256": "5e95528011e1d5ad6f93515418750858b694168aec22b337a84de4089331af10",
+      "bytes": 10911,
       "git_mode": "100644"
     },
     {
       "path": "README.md",
-      "sha256": "8cabf3efd1d7d676f4ac7bad5e8184b7caf5d6e0b61535fce0280a9df462f24c",
-      "bytes": 10213,
+      "sha256": "c420a1c2f6f001fed594df3779bd7c69e06ac7d8c4f906213621182db18f48da",
+      "bytes": 9706,
       "git_mode": "100644"
     },
     {
