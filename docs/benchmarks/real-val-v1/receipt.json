@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "status": "verified",
+  "source": "val",
+  "accuracy_measured": false,
+  "test_used": false,
+  "unique_images": 594,
+  "mode_counts": {
+    "blue": 180,
+    "red": 129,
+    "all": 282,
+    "yellow": 3
+  },
+  "repeats": 3,
+  "warmup_batches": 3,
+  "threads": 2,
+  "measured_samples_each_batch_size": 1782,
+  "image_reading_outside_timing": true,
+  "includes_image_decode": true,
+  "official_end_to_end_measured": false,
+  "background_activity": "Historical upload I/O may run concurrently; no claim of an absolutely idle machine",
+  "source_manifest_sha256": "2c94b03718a244d08b8069d90ffa7ec961b02c3366ab7e215d8f603240ab3ee7",
+  "private_workload_manifest_sha256": "b563614dbd22d8d0f3ed45ef73f9f14bb04be9421e647c0b5f92156a14512ae0",
+  "pipeline_sha256": "8e7fea9bfd41330e3e26da30024309f5b2f0acc91ee9b2418f73d96a09ace31e",
+  "commands": "invoice-verifier/run.sh --output <REPORT> benchmark --source val --manifest <PRIVATE_VAL_MANIFEST> --samples 594 --repeats 3 --warmup 3 --batch-size {1,8}; selected final MPS threads2 configuration",
+  "runs": [
+    {
+      "batch_size": 1,
+      "pid": 48617,
+      "start_utc": "2026-12-06T09:25:20.602740+00:00",
+      "exit_code": 0,
+      "wall_seconds": 90.46958675000133,
+      "report": "b1.json",
+      "report_sha256": "4cf1b397ba0f6776e9bd845effe93ba8b6a8d578282144b70b914f1f82641766",
+      "samples": 1782,
+      "throughput_images_per_second": 20.73160527143431,
+      "cold_start_ms": 3242.0233330012707,
+      "phase_total_ms": {
+        "mean": 48.18104780469206,
+        "p50": 41.40222900059598,
+        "p95": 98.89089855241762
+      },
+      "batch_latency_ms": {
+        "mean": 48.2312184892816,
+        "p50": 41.432312500546686,
+        "p95": 98.92572084827407
+      }
+    },
+    {
+      "batch_size": 8,
+      "pid": 48735,
+      "start_utc": "2026-12-06T09:26:51.073194+00:00",
+      "exit_code": 0,
+      "wall_seconds": 61.24920175000079,
+      "report": "b8.json",
+      "report_sha256": "2c5bbfcc41c431cef3db91e9e1a16dece37990528ab91946a194281cf8a5328c",
+      "samples": 1782,
+      "throughput_images_per_second": 31.266516279520754,
+      "cold_start_ms": 2769.1614590003155,
+      "phase_total_ms": {
+        "mean": 31.956466584717408,
+        "p50": 32.11562499973297,
+        "p95": 38.511315662753944
+      },
+      "batch_latency_ms": {
+        "mean": 253.30167854229026,
+        "p50": 257.09337499938556,
+        "p95": 306.5024249997805
+      }
+    }
+  ],
+  "gpu_guard": {
+    "lock_acquired": true,
+    "training_terminal_verified": true,
+    "known_other_gpu_consumers_found": false,
+    "lock_released_after_both_runs": true
+  },
+  "source_images": "all594 frozen full-view VAL originals; no TRAIN/TEST workload",
+  "prompt_source": "source rows had no prompt; generated only from canonical requested_mode using documented question wording",
+  "warmup_images_per_batch_size": {
+    "b1": 3,
+    "b8": 24
+  },
+  "subprocess_wall_seconds_total": 151.71878850000212,
+  "gpu_lock_free_independently_verified": true,
+  "aggregate_reports_private_path_token_scan_matches": 0,
+  "source_code_sha256": {
+    "local-finetune/invoice-verifier/invoice_verifier.py": "00fbeaee12ee2217ac68de5ae81b9f296e3ba67cc0dd7eefc5996ef2e3384b5a",
+    "local-finetune/invoice-verifier/launcher.py": "ce4cc902c3eb6115bbc28bf04714b89d54cf39345c16e45d38d6f9cd71273f74",
+    "local-finetune/invoice-verifier/run.sh": "3b9920c13b4557f2b26d50cb3e620a7a9a2d446ac013108c049c86f0698e5f98"
+  }
+}

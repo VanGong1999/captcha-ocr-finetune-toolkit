@@ -2,7 +2,7 @@
 
 [中文](MODEL_HISTORY.zh-CN.md) · [Main guide](../README.en.md)
 
-For everyday recognition, download the selected approximately77 MB model from the main guide. The roughly14.5 GB history preserves50 logical versions: initializations, epoch weights, averages, official starting points and configuration-only entries. Read their roles; they are not50 interchangeable production models. You normally do not need the entire archive.
+For everyday recognition, download the selected approximately 77 MB model from the main guide. The roughly 14.5 GB history preserves 50 logical versions: initializations, epoch weights, averages, official starting points and configuration-only entries. Read their roles; they are not 50 interchangeable production models. You normally do not need the entire archive.
 
 ## 1. Wait for complete archive verification and pin its revision
 
@@ -12,7 +12,7 @@ Use `PUBLICATION.json` in the repository root. Only `historical_models.status ==
 
 Run the following from the repository root in an environment with `huggingface_hub`. It verifies the frozen archive manifest, selected index, restorer and required files against SHA256, then restores a standard HF model directory. Other model versions are not downloaded. Choose a new `models/expanded-initial` output directory.
 
-This initialization retains previously trained parameters and expands the head to3635 classes using TRAIN characters. It is not the selected final averaged model and does not contain complete Adam/RNG resume state.
+This initialization retains previously trained parameters and expands the head to 3,635 classes using TRAIN characters. It is not the selected final averaged model and does not contain complete Adam/RNG resume state.
 
 ```python
 from pathlib import Path
@@ -59,7 +59,7 @@ Useful version IDs:
 |---|---|
 | `asset--hf-reviewed3291-average-e02-e03-v1` | Selected averaged network weights; prefer the HF root for inference because it also contains the final pipeline config |
 | `asset--hf-reviewed3291-average-e01-e02-v1` | Retained comparison average that did not win |
-| `run--v5-average-expanded-real-mask-lr1e5-v1` | Safe epoch000–005 weights and matching loader configs, without complete optimizer/RNG state |
+| `run--v5-average-expanded-real-mask-lr1e5-v1` | Safe epochs 000–005 weights and matching loader configs, without complete optimizer/RNG state |
 
 A restored run places weights at `epoch-NNN.safetensors` and HF configs under `loader/`. To load one epoch, copy `loader/config.json`, `loader/preprocessor_config.json` and that epoch's weights into a **new directory**, naming the copied weights `model.safetensors`. Do not rename a safetensors file to `.pt` and pass it to `--resume`.
 
@@ -82,7 +82,7 @@ python local-finetune/scripts/build_full_data_masked.py \
   --report-dir work/mask-audit --proposals work/no-unconfirmed-corrections.json
 ```
 
-Expect6998 TRAIN and594 VAL views, with zero TEST supervision rows. The655 original TEST images remain in the separate original-image dataset. All7592 train/validation view IDs, texts, colors, effective modes and answers were actually compared with the original training inputs. Forty-eight historical VAL BLACK aliases become canonical ALL, so this semantic restoration is not a byte-identical private resume contract. Use fresh output names rather than overwriting old experiments.
+Expect 6,998 TRAIN and 594 VAL views, with zero TEST supervision rows. The 655 original TEST images remain in the separate original-image dataset. All 7,592 train/validation view IDs, texts, colors, effective modes and answers were actually compared with the original training inputs. Forty-eight historical VAL BLACK aliases become canonical ALL, so this semantic restoration is not a byte-identical private resume contract. Use fresh output names rather than overwriting old experiments.
 
 ## 4. Example command for a new reproduction run
 
@@ -94,6 +94,6 @@ python local-finetune/scripts/mps_train.py \
   --channel-order bgr
 ```
 
-This is an instructional command; the maintainer did not restart training to write this guide. The completed run stopped after epoch5 and selected the epoch2/3 mean. Lower training loss did not produce a higher validation score, so repeatedly continuing on the same data is not recommended. Public data identity, library or hardware differences preclude a promise of stepwise bitwise-identical training.
+This is an instructional command; the maintainer did not restart training to write this guide. The completed run stopped after epoch 5 and selected the epoch 2/3 mean. Lower training loss did not produce a higher validation score, so repeatedly continuing on the same data is not recommended. Public data identity, library or hardware differences preclude a promise of stepwise bitwise-identical training.
 
-See [sections11–14 of the detailed report](LEARNING_REPORT.en.md) for TRAIN-only calibration, VAL selection, averaging and the single locked TEST. Do not tune on TEST or treat automatic drafts as human truth.
+See [sections 11–14 of the detailed report](LEARNING_REPORT.en.md) for TRAIN-only calibration, VAL selection, averaging and the single locked TEST. Do not tune on TEST or treat automatic drafts as human truth.

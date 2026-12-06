@@ -1,0 +1,7 @@
+config.local.json
+*.private.json
+*.private.csv
+__pycache__/
+*.pyc
+private/
+reports/

@@ -29,15 +29,32 @@ def validate_profile(value):
     if value['schema']!='reviewed-official-ui-profile-v1' or value['reviewed'] is not True:
         raise ValueError('Official URLs must be independently reviewed before enabling this profile')
     for name,suffix in (('captcha_url','/fpcyyzm/v1/getVerifyCode'),('query_url','/fpcyConctroller/v1/queryFpcyxx')):
+        if not isinstance(value[name],str) or '?' in value[name] or '#' in value[name] or any(ord(char)<33 or ord(char)==127 for char in value[name]):
+            raise ValueError('Profile endpoint must not contain query/fragment/control characters')
         parts=urlsplit(value[name])
         if parts.scheme!='https' or not parts.hostname or not parts.hostname.endswith('.chinatax.gov.cn'):
             raise ValueError('Official HTTPS host required')
-        if parts.username or parts.password or parts.query or parts.fragment or parts.path!='/fpcy'+suffix:
+        if parts.username is not None or parts.password is not None or parts.query or parts.fragment or parts.path!='/fpcy'+suffix:
             raise ValueError('Exact public-JS endpoint path required, without credentials/query/fragment')
         if parts.port not in (None,443,8443):raise ValueError('Unreviewed official port')
     if urlsplit(value['captcha_url']).netloc!=urlsplit(value['query_url']).netloc:
         raise ValueError('Captcha/query URLs must use the same reviewed provincial origin')
     return dict(value)
+
+
+def match_endpoint(profile,url):
+    """Exact reviewed origin/effective-port/path; optional raw decimal t only."""
+    if not isinstance(url,str) or '#' in url or any(ord(char)<33 or ord(char)==127 for char in url):return None
+    try:
+        actual=urlsplit(url)
+        if actual.scheme!='https' or actual.username is not None or actual.password is not None:return None
+        if '?' in url and re.fullmatch(r't=[0-9]{1,16}',actual.query) is None:return None
+        port=actual.port if actual.port is not None else 443
+        for name in ('captcha_url','query_url'):
+            reviewed=urlsplit(profile[name]);reviewed_port=reviewed.port if reviewed.port is not None else 443
+            if actual.hostname==reviewed.hostname and port==reviewed_port and actual.path==reviewed.path:return name
+    except (ValueError,TypeError):return None
+    return None
 
 
 def restriction(text):
@@ -77,18 +94,25 @@ def parse_generation(value):
 
 class RequestPolicy:
     def __init__(self,profile):
-        self.profile=validate_profile(profile);self.generations=0;self.queries=0;self.submitting=False
+        self.profile=validate_profile(profile);self.generations=0;self.queries=0;self.submitting=False;self.stopped=False
+    def stop(self):
+        if self.stopped:return False
+        self.stopped=True;self.submitting=False
+        return True
     def allow(self,url,method):
-        parts=urlsplit(url)
-        if url in (self.profile['captcha_url'],self.profile['query_url']):
+        if self.stopped:return False
+        endpoint=match_endpoint(self.profile,url)
+        if endpoint is not None:
             if method=='OPTIONS':return True
             if method!='POST':return False
-            if url==self.profile['captcha_url']:
+            if endpoint=='captcha_url':
                 if self.generations>=1 or self.submitting:return False
                 self.generations+=1;return True
             if not self.submitting or self.queries>=1:return False
             self.queries+=1;return True
         if method not in ('GET','HEAD'):return False
+        try:parts=urlsplit(url)
+        except (ValueError,TypeError):return False
         if url==PUBLIC_FONT:return True
         # Static resources only on the primary official origin; query-like paths
         # and all provincial requests outside the two exact endpoints are blocked.
@@ -166,24 +190,32 @@ class ReviewedBrowserDriver:
         policy=RequestPolicy(self.profile);state={'failure':None,'generation':None,'official':None,'received':False}
         timings={};begin=time.perf_counter()
         def fail(code):
-            if not state['failure']:state['failure']=code
+            if policy.stop() and not state['failure']:state['failure']=code
+        def abort_stopped(route):
+            # Aborted shutdown work can itself emit requestfailed or throw.
+            # A terminal attempt never acquires a new failure from cleanup.
+            try:route.abort()
+            except Exception:pass
         def guard(route):
+            if policy.stopped:abort_stopped(route);return
             request=route.request
-            if not policy.allow(request.url,request.method):fail('unreviewed_or_excess_request');route.abort();return
+            if not policy.allow(request.url,request.method):fail('unreviewed_or_excess_request');abort_stopped(route);return
             route.continue_()
         def response(value):
+            if policy.stopped:return
             request=value.request
             if value.status==429:fail('rate_limited');return
             if value.status>=400:fail('network_error');return
             if request.method!='POST':return
+            endpoint=match_endpoint(self.profile,request.url)
             try:
-                if request.url==self.profile['captcha_url']:
+                if endpoint=='captcha_url':
                     state['generation']=parse_generation(value.json())
-                elif request.url==self.profile['query_url']:
+                elif endpoint=='query_url':
                     state['received']=True
                     state['official']=parse_official_result(value.json())
             except Exception:
-                if request.url==self.profile['query_url']:
+                if endpoint=='query_url':
                     state['received']=True;state['official']=parse_official_result(None)
                 else:fail('generation_schema_unverified')
         def visible(page,selector):
@@ -199,9 +231,14 @@ class ReviewedBrowserDriver:
             if restriction(page.locator('body').inner_text(timeout=5000)):fail('rate_limited');raise ValueError('Website restriction')
         def wait(page,predicate,seconds=30):
             deadline=time.perf_counter()+seconds
-            while not predicate():
+            while True:
                 check(page)
                 if time.perf_counter()>=deadline:fail('response_timeout');raise ValueError('Website timeout')
+                matched=predicate()
+                # DOM reads may take time: a match arriving after the bound is
+                # not permission to OCR or submit an expired challenge.
+                if time.perf_counter()>=deadline:fail('response_timeout');raise ValueError('Website timeout')
+                if matched:return
                 page.wait_for_timeout(100)
         try:
             with sync_playwright() as manager:
@@ -210,7 +247,7 @@ class ReviewedBrowserDriver:
                     context=browser.new_context(service_workers='block')
                     context.route('**/*',guard)
                     page=context.new_page();page.on('response',response)
-                    page.on('requestfailed',lambda request:fail('network_error') if not state['failure'] else None)
+                    page.on('requestfailed',lambda request:fail('network_error') if not policy.stopped else None)
                     def dialog(value):fail('unexpected_dialog');value.dismiss()
                     page.on('dialog',dialog)
                     result['network_performed']=True
@@ -226,14 +263,28 @@ class ReviewedBrowserDriver:
                         field.fill(text);field.press('Tab');check(page)
                     if not state['generation'] and policy.generations==0:visible(page,IMAGE).click(timeout=5000)
                     wait(page,lambda:state['generation'] is not None)
-                    raw,prompt=state['generation']
-                    # Correlate the rendered challenge with the exact response; no stale DOM fallback.
-                    source=unquote(visible(page,IMAGE).get_attribute('src') or '')
-                    if not source.startswith('data:image/png;base64,'):raise ValueError('Unreviewed challenge image')
-                    if base64.b64decode(re.sub(r'[ \t\r\n]','',source.split(',',1)[1]),validate=True)!=raw:
-                        raise ValueError('Challenge generation mismatch')
-                    dom_prompt=visible(page,TIP).inner_text()
-                    if runtime.parse_prompt(dom_prompt)!=runtime.parse_prompt(prompt):raise ValueError('Challenge prompt mismatch')
+                    generation=state['generation'];raw,prompt=generation
+                    try:expected_mode=runtime.parse_prompt(prompt)
+                    except Exception:
+                        fail('generation_schema_unverified');raise ValueError('Unparseable generation prompt') from None
+                    if expected_mode is None:
+                        fail('generation_schema_unverified');raise ValueError('Unparseable generation prompt')
+                    def rendered_challenge_matches():
+                        # The response callback may precede Vue's image/tip update.
+                        # Keep one response fixed; never OCR a stale DOM challenge.
+                        if state['generation'] is not generation:
+                            fail('challenge_generation_changed');return False
+                        try:
+                            source=unquote(visible(page,IMAGE).get_attribute('src',timeout=1000) or '')
+                            if not source.startswith('data:image/png;base64,'):return False
+                            image=base64.b64decode(re.sub(r'[ \t\r\n]','',source.split(',',1)[1]),validate=True)
+                            if image!=raw:return False
+                            dom_prompt=visible(page,TIP).inner_text(timeout=1000)
+                            dom_mode=runtime.parse_prompt(dom_prompt)
+                            return dom_mode is not None and dom_mode==expected_mode
+                        except Exception:return False
+                    wait(page,rendered_challenge_matches)
+                    check(page)
                     timings['open_fill_captcha_ms']=(time.perf_counter()-begin)*1000
                     predict_begin=time.perf_counter();suggestion=runtime.predict_bytes(raw,prompt)
                     timings['captcha_pipeline_ms']=(time.perf_counter()-predict_begin)*1000
@@ -257,8 +308,11 @@ class ReviewedBrowserDriver:
                         messages=' '.join(page.locator('.t-message').all_text_contents())
                         if restriction(messages):result['status']='rate_limited'
                         elif '验证码错误' in messages:result.update(status='captcha_error',official_result=True)
-                finally:browser.close()
+                finally:
+                    policy.stop()
+                    browser.close()
         except Exception:
+            policy.stop()
             if result['status']=='adapter_error':
                 failure=state['failure']
                 result['status']=failure if failure in ('rate_limited','network_error') else 'requires_manual_review'

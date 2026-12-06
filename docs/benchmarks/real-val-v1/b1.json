@@ -1,0 +1,55 @@
+{
+  "schema": "invoice-captcha-benchmark-v1",
+  "source": "val",
+  "samples": 1782,
+  "unique_images": 594,
+  "repeats": 3,
+  "warmup_batches": 3,
+  "batch_size": 1,
+  "device": "mps",
+  "cold_start_ms": 3242.0233330012707,
+  "runtime_identity": {
+    "pipeline_sha256": "8e7fea9bfd41330e3e26da30024309f5b2f0acc91ee9b2418f73d96a09ace31e",
+    "torch_version": "2.15.0",
+    "model_weight_sha256": {
+      "model.safetensors": "c47f3770d40287e2cab4dc68b2fefc019a08599db3e0d278d3913e7a70ec1421"
+    },
+    "machine": "arm64",
+    "logical_cpu_count": 10,
+    "threads": 2
+  },
+  "phase_ms_per_image": {
+    "preprocess": {
+      "mean": 0.19222978561160606,
+      "p50": 0.1901460000226507,
+      "p95": 0.348847950772324
+    },
+    "inference": {
+      "mean": 32.278085626845694,
+      "p50": 22.680812000544393,
+      "p95": 74.6560502990178
+    },
+    "postprocess": {
+      "mean": 15.706966798535003,
+      "p50": 18.224833000203944,
+      "p95": 24.228118450082544
+    },
+    "total": {
+      "mean": 48.18104780469206,
+      "p50": 41.40222900059598,
+      "p95": 98.89089855241762
+    }
+  },
+  "timing_basis": "amortized_batch_per_image",
+  "batch_latency_ms": {
+    "mean": 48.2312184892816,
+    "p50": 41.432312500546686,
+    "p95": 98.92572084827407
+  },
+  "measured_wall_seconds": 85.95571720899898,
+  "throughput_images_per_second": 20.73160527143431,
+  "official_end_to_end_measured": false,
+  "includes_image_file_io": false,
+  "includes_image_decode": true,
+  "accuracy_measured": false
+}

@@ -145,3 +145,5 @@ INVOICE_VERIFIER_PYTHON="$PWD/.venv/bin/python" \
 [历史模型按需恢复与训练复现步骤](docs/MODEL_HISTORY.zh-CN.md)。历史文档生成源码也保留，生成的PDF与含数据的旧HTML报告不进入GitHub；以当前双语报告为准。
 
 源码、私密资料与历史生成文件的边界见 [公开范围说明](docs/SOURCE_SCOPE.md)。
+
+[真实594张VAL的补充测速](docs/SPEED.zh-CN.md)：B1约20.73图/秒、B8约31.27图/秒；与上文全黑合成负载分开报告，均不是官网访问速度。

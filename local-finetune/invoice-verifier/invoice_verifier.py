@@ -30,6 +30,7 @@ def validate_invoice(value):
     if any(not isinstance(value[k],str) or len(value[k])>64 or re.fullmatch(p,value[k]) is None for k,p in zip(FIELDS,patterns)):
         raise ValueError('Invalid private invoice format')
     if not value['InvCode'] and len(value['InvNum'])!=20:raise ValueError('Invoice code required for 8-digit invoice number')
+    if len(value['InvNum'])==20 and value['InvCode']:raise ValueError('20-digit invoice number requires an empty invoice code')
     try:datetime.strptime(value['InvDate'],'%Y%m%d')
     except ValueError:raise ValueError('Invalid private invoice date') from None
     return dict(value)

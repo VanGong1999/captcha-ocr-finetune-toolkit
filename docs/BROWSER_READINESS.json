@@ -1,0 +1,20 @@
+{
+  "schema": "python-browser-readonly-readiness-v1",
+  "utc": "2026-12-06T09:55:55.995101+00:00",
+  "playwright": "1.65.3",
+  "greenlet": "3.5.6",
+  "about_blank_smoke_passed": true,
+  "document_http_status": 200,
+  "empty_form_hydrated": true,
+  "business_api_requests_allowed": 0,
+  "non_GET_HEAD_allowed": 0,
+  "invoice_fields_filled": false,
+  "captcha_requested": false,
+  "invoice_submitted": false,
+  "model_loaded": false,
+  "isolated_context_closed": true,
+  "browser_closed": true,
+  "torch_version_unchanged": true,
+  "transformers_version_unchanged": true,
+  "not_live_invoice_acceptance": true
+}

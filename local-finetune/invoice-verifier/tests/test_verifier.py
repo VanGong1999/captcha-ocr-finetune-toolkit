@@ -26,6 +26,23 @@ class FakeRuntime:
     def predict_batch(self,items):
         return [self.predict_bytes(*item) for item in items]
 
+class InvoiceFieldContractTests(unittest.TestCase):
+    def test_twenty_digit_number_rejects_nonempty_code_without_echoing_fields(self):
+        number='1'*20
+        for code in ['2'*10,'3'*12]:
+            with self.subTest(code_length=len(code)):
+                with self.assertRaises(ValueError) as error:v.validate_invoice(dict(INVOICE,InvNum=number,InvCode=code))
+                self.assertNotIn(number,str(error.exception));self.assertNotIn(code,str(error.exception))
+
+    def test_supported_number_code_pairs_remain_accepted(self):
+        for number,code in [('1'*8,'2'*10),('1'*8,'3'*12),('1'*20,'')]:
+            with self.subTest(number_length=len(number),code_length=len(code)):
+                value=dict(INVOICE,InvNum=number,InvCode=code)
+                self.assertEqual(v.validate_invoice(value),value)
+
+    def test_eight_digit_number_still_requires_code(self):
+        with self.assertRaises(ValueError):v.validate_invoice(dict(INVOICE,InvCode=''))
+
 class Driver:
     def __init__(self):self.calls=0
     def verify(self,invoice,runtime):

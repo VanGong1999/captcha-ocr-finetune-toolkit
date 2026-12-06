@@ -143,3 +143,5 @@ Historical models are being uploaded incrementally. The selected deployment mode
 [Restore selected historical models and reproduce training](docs/MODEL_HISTORY.en.md). Historical document-builder source is retained as reference; generated PDFs and older HTML reports containing data are excluded from GitHub. Use the current bilingual report.
 
 See [public source and artifact scope](docs/SOURCE_SCOPE.md) for source coverage and private/generated-file exclusions.
+
+[Supplemental benchmark of 594 real validation images](docs/SPEED.en.md): 20.73 images/s at batch 1 and 31.27 at batch 8. This differs from the black-digit synthetic workload above; neither measures official-site request throughput.

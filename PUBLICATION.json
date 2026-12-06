@@ -1,6 +1,6 @@
 {
   "schema": "public-artifact-publication-v1",
-  "snapshot_utc": "2026-12-06T08:19:55.897386+00:00",
+  "snapshot_utc": "2026-12-06T10:24:52.283094+00:00",
   "github": "https://github.com/VanGong1999/captcha-ocr-finetune-toolkit",
   "model": {
     "repo": "gong0907/tax-invoice-captcha-ocr",
@@ -50,6 +50,33 @@
     "additional_exact_launcher_and_annotation_sources": 7,
     "publication_boundary_tests_passed": 32,
     "generated_pdfs_excluded": true,
-    "scope": "docs/SOURCE_SCOPE.md"
+    "scope": "docs/SOURCE_SCOPE.md",
+    "current_code_source_manifest_sha256": "a9785d1e9f5b58f1b04de7ffb5240528b276fe01b686ec30b98413922fe08407",
+    "prior_code_snapshot": "docs/source-snapshots/code-v4-manifest.json"
+  },
+  "local_invoice_tools": {
+    "offline_tests_passed": 50,
+    "official_driver_methods": 26,
+    "unix_launcher_execution_tests": 5,
+    "terminal_network_stop_before_cleanup": true,
+    "response_image_and_prompt_render_wait": true,
+    "default_official_profile_reviewed": false,
+    "official_driver_live_validated": false,
+    "unknown_authenticity": null,
+    "windows_runtime_verified": false,
+    "python_browser_optional_dependencies_installed": true,
+    "python_browser_empty_page_and_get_only_form_verified": true,
+    "official_business_requests_during_readiness_check": 0,
+    "exact_business_endpoint_timestamp_policy": true,
+    "twenty_digit_invoice_requires_empty_code": true
+  },
+  "real_val_speed": {
+    "unique_images": 594,
+    "repeats": 3,
+    "batch1_images_per_second": 20.73160527143431,
+    "batch8_images_per_second": 31.266516279520754,
+    "report": "docs/SPEED.zh-CN.md",
+    "test_used": false,
+    "official_site_speed": false
   }
 }

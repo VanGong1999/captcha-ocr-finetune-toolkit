@@ -33,3 +33,13 @@ runs/
 cache/
 output/
 .playwright-cli/
+
+# Private input and HF-only model/data downloads
+*.private.json
+*.private.csv
+*.pdiparams
+*.pdmodel
+*.npy
+*.npz
+*.bin
+downloads/

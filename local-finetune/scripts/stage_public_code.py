@@ -34,6 +34,7 @@ EXACT_FILES = (
     'local-finetune/vendor/PaddleOCR-src/LICENSE',
     'local-finetune/reports/source-tree-complete.json',
     'local-finetune/invoice-verifier/README.zh-CN.md',
+    'local-finetune/invoice-verifier/.gitignore',
     'local-finetune/macos-acceleration/README.md',
     'local-finetune/macos-acceleration/RESULTS.md',
     'local-finetune/macos-acceleration/NATIVE_LAYOUT_RESULTS.md',

@@ -14,12 +14,12 @@
     }
   },
   "coverage": {
-    "selected_files": 412,
-    "historical_python_files": 161,
-    "historical_unique_source_sha256": 157,
-    "historical_bytes": 1027925,
+    "selected_files": 429,
+    "historical_python_files": 164,
+    "historical_unique_source_sha256": 160,
+    "historical_bytes": 1041330,
     "historical_syntax_errors": 0,
-    "current_python_files": 222
+    "current_python_files": 227
   },
   "files": [
     {
@@ -443,11 +443,59 @@
       "reference_only": false
     },
     {
+      "path": "local-finetune/huggingface-documentation/build-public-documentation.py",
+      "bytes": 20984,
+      "source_bytes": 20984,
+      "source_sha256": "eb94d47e9c1ffa1e1071d6791410b0cb05930629a588f7d1c93a9b254b5422ff",
+      "sha256": "eb94d47e9c1ffa1e1071d6791410b0cb05930629a588f7d1c93a9b254b5422ff",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/huggingface-documentation/datasets/build_cards.py",
+      "bytes": 43220,
+      "source_bytes": 43239,
+      "source_sha256": "2791ca62c772a61d450e8b7826437a7d1e7730619470f072ad397bb299f4341b",
+      "sha256": "60e256177dcb27bfc7f859999fb5409579a363d50fa61f717a005f3fbf529d91",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/huggingface-documentation/full-data-20261201-working-v1/build-working-snapshot.py",
+      "bytes": 30238,
+      "source_bytes": 30257,
+      "source_sha256": "841d827c43a96b603ceb191fe225e6f6df1d0121704e2d4efd987c34c199c26b",
+      "sha256": "8de2581d3fad700713294cca193ec6c9e1530683f80ad5b77230c6804eeee4ef",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/.gitignore",
+      "bytes": 84,
+      "source_bytes": 84,
+      "source_sha256": "d5bba138dd41676f13f1938d5b687b5c6257ff27eef6ae9b0c5037583f2b2941",
+      "sha256": "d5bba138dd41676f13f1938d5b687b5c6257ff27eef6ae9b0c5037583f2b2941",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
       "path": "local-finetune/invoice-verifier/README.zh-CN.md",
-      "bytes": 8203,
-      "source_bytes": 8203,
-      "source_sha256": "9ad7879228350529f8add14cd688c747adcf8742334336a9851f81319f50da5e",
-      "sha256": "9ad7879228350529f8add14cd688c747adcf8742334336a9851f81319f50da5e",
+      "bytes": 10010,
+      "source_bytes": 10010,
+      "source_sha256": "c0ef2680f55bb87bfe2d63450b132a35a9dcd64f3770517c6d86e56ab3d18387",
+      "sha256": "c0ef2680f55bb87bfe2d63450b132a35a9dcd64f3770517c6d86e56ab3d18387",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "not-python",
@@ -466,10 +514,10 @@
     },
     {
       "path": "local-finetune/invoice-verifier/invoice_verifier.py",
-      "bytes": 17812,
-      "source_bytes": 17812,
-      "source_sha256": "00fbeaee12ee2217ac68de5ae81b9f296e3ba67cc0dd7eefc5996ef2e3384b5a",
-      "sha256": "00fbeaee12ee2217ac68de5ae81b9f296e3ba67cc0dd7eefc5996ef2e3384b5a",
+      "bytes": 17940,
+      "source_bytes": 17940,
+      "source_sha256": "4d9a883cd71adb4aec32ff2dbe427211ab8c227135f8bba14204d0d43887e404",
+      "sha256": "4d9a883cd71adb4aec32ff2dbe427211ab8c227135f8bba14204d0d43887e404",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
@@ -499,14 +547,25 @@
     },
     {
       "path": "local-finetune/invoice-verifier/official_driver.py",
-      "bytes": 15844,
-      "source_bytes": 15844,
-      "source_sha256": "ea5110cad95b850eec3d4420d5cfed7b8a00501627fae7abc25ba8433f3be3f8",
-      "sha256": "ea5110cad95b850eec3d4420d5cfed7b8a00501627fae7abc25ba8433f3be3f8",
+      "bytes": 18863,
+      "source_bytes": 18863,
+      "source_sha256": "f5b20f5a10799001cf0c606254bdec81744eaf718fe3d8b86823e82afc3888d5",
+      "sha256": "f5b20f5a10799001cf0c606254bdec81744eaf718fe3d8b86823e82afc3888d5",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
       "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/requirements.txt",
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false,
+      "bytes": 109,
+      "source_bytes": 109,
+      "source_sha256": "550247cd1c78bfad4d646e1c81c8bde0939ae7e299b300389c64b6451f41e5a5",
+      "sha256": "550247cd1c78bfad4d646e1c81c8bde0939ae7e299b300389c64b6451f41e5a5",
+      "transformations": []
     },
     {
       "path": "local-finetune/invoice-verifier/run.cmd",
@@ -521,21 +580,32 @@
     },
     {
       "path": "local-finetune/invoice-verifier/run.sh",
-      "bytes": 452,
-      "source_bytes": 452,
-      "source_sha256": "3b9920c13b4557f2b26d50cb3e620a7a9a2d446ac013108c049c86f0698e5f98",
-      "sha256": "3b9920c13b4557f2b26d50cb3e620a7a9a2d446ac013108c049c86f0698e5f98",
+      "bytes": 780,
+      "source_bytes": 780,
+      "source_sha256": "d24feaddce1a2fb2b7b54c47af65a6f30f8640a3d87817cc61db3148fb19e543",
+      "sha256": "d24feaddce1a2fb2b7b54c47af65a6f30f8640a3d87817cc61db3148fb19e543",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "not-python",
       "reference_only": false
     },
     {
+      "path": "local-finetune/invoice-verifier/tests/test_launchers.py",
+      "bytes": 3514,
+      "source_bytes": 3514,
+      "source_sha256": "c8af3085f9ff48d5bca666852edb40990a84e00ec6ff57a762990ad3709a3ba4",
+      "sha256": "c8af3085f9ff48d5bca666852edb40990a84e00ec6ff57a762990ad3709a3ba4",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
       "path": "local-finetune/invoice-verifier/tests/test_official_driver.py",
-      "bytes": 7780,
-      "source_bytes": 7780,
-      "source_sha256": "0c9995d10b9b0b0f7ad60ac812bba5c7a30843fb7e52da1ac52dd73664a3d6cf",
-      "sha256": "0c9995d10b9b0b0f7ad60ac812bba5c7a30843fb7e52da1ac52dd73664a3d6cf",
+      "bytes": 20249,
+      "source_bytes": 20249,
+      "source_sha256": "405a1a07ea54246a302af5c891a5a730938d3bd5ddd8678556134efb01ca498e",
+      "sha256": "405a1a07ea54246a302af5c891a5a730938d3bd5ddd8678556134efb01ca498e",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
@@ -543,10 +613,10 @@
     },
     {
       "path": "local-finetune/invoice-verifier/tests/test_verifier.py",
-      "bytes": 7440,
-      "source_bytes": 7440,
-      "source_sha256": "1d43ffcb299f1a4b8f214bb823527100f37d0af13ac17ec85625a0536daf1083",
-      "sha256": "1d43ffcb299f1a4b8f214bb823527100f37d0af13ac17ec85625a0536daf1083",
+      "bytes": 8412,
+      "source_bytes": 8412,
+      "source_sha256": "fb38f6144defd91cb2400a392d0ba33453cfea621ba71f91a2b715fe9b3e3037",
+      "sha256": "fb38f6144defd91cb2400a392d0ba33453cfea621ba71f91a2b715fe9b3e3037",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
@@ -801,6 +871,17 @@
       "reference_only": true
     },
     {
+      "path": "local-finetune/reports/annotation-navigation-fix-20261201/before-annotation.html",
+      "bytes": 6679,
+      "source_bytes": 6679,
+      "source_sha256": "9ad69c26ed2b55b263c5815fe407dbd39f617328794a6fa4a08736cc3e37d336",
+      "sha256": "9ad69c26ed2b55b263c5815fe407dbd39f617328794a6fa4a08736cc3e37d336",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "not-python",
+      "reference_only": true
+    },
+    {
       "path": "local-finetune/reports/auto-review-v1/annotate.before.py",
       "bytes": 7975,
       "source_bytes": 7975,
@@ -833,6 +914,19 @@
       "transformations": [],
       "source_role": "historical-reference",
       "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-30-second-20261203-225549/before/开始夜间采集.command",
+      "bytes": 841,
+      "source_bytes": 892,
+      "source_sha256": "01cd69e6dd8da08fe2019555a747b36aa98ce5dfd0b798f7eeb896fe3021dc23",
+      "sha256": "5a731dac00e6eb181d7a8bf489f93001fd6f11c5163fd8936d468fd477cb65fe",
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "not-python",
       "reference_only": true
     },
     {
@@ -882,6 +976,19 @@
       "reference_only": true
     },
     {
+      "path": "local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/开始夜间采集.command",
+      "bytes": 841,
+      "source_bytes": 887,
+      "source_sha256": "11e3f2b83264b010eb30659c1876dc7611ea40ea54d6f7d60aec5728c0da65d7",
+      "sha256": "105892677324d7d239fb4ca504d140ca45d98ba549614d1dc59f08c817792f50",
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "not-python",
+      "reference_only": true
+    },
+    {
       "path": "local-finetune/reports/fixes/20261130-annotation/annotate.before.py",
       "bytes": 7707,
       "source_bytes": 7707,
@@ -890,6 +997,19 @@
       "transformations": [],
       "source_role": "historical-reference",
       "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/fixes/20261130-annotation/start-labeling.before.command",
+      "bytes": 594,
+      "source_bytes": 276,
+      "source_sha256": "95260c527a2da44c98088f8be842d0f359b4a4e0cda721eed08c108603daf3f5",
+      "sha256": "f15bea5fcbaa33270a3a52278f0e9ce4ea4bf836d506458bffe7e9587beca8fa",
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "not-python",
       "reference_only": true
     },
     {
@@ -1654,6 +1774,32 @@
       "reference_only": true
     },
     {
+      "path": "local-finetune/reports/new3291-20261206/upload-history-models-v2-xet-legacy.py",
+      "bytes": 5578,
+      "source_bytes": 5597,
+      "source_sha256": "4b1555a23fc53fcfa755bc673a3aa74b989aea06c98e11ed171a95da433620a3",
+      "sha256": "c740896a6448591088239aa04b7f1d67c44f869d3c5716fc2412b5f93944a336",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/upload-history-models-v2-xet-throughput.py",
+      "bytes": 5770,
+      "source_bytes": 5789,
+      "source_sha256": "0caabf8f4d648bab2a5fdd3f760b8cb9a64e56bf1074d0d7534b2b673cc1247d",
+      "sha256": "2f46fc935d7b08b76597ff40f31304e34807ddfc1ab61aba33b510e9a1751391",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
       "path": "local-finetune/reports/new3291-20261206/upload-history-models-v2.py",
       "bytes": 5454,
       "source_bytes": 5473,
@@ -1672,6 +1818,19 @@
       "source_bytes": 3178,
       "source_sha256": "fccafa763cff488767e276778cd8da2ad5984b4648a68315e9bcde881ca2656c",
       "sha256": "60a872b60dfbd4d65e5118a4a8db08bb23b26479bb95a4b5be8877c61255682c",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/verify-final-local-api.py",
+      "bytes": 2000,
+      "source_bytes": 2019,
+      "source_sha256": "20c2945f6a3c6dbe7fa5badbc6db7f5598ea618d6dca4c7b6bef2a0d88939a96",
+      "sha256": "e98312c760cc35b76a61d22cfbabe59d789e5efbe4e62015a9103c6de4f95eb4",
       "transformations": [
         "machine-path-placeholder"
       ],
@@ -1743,6 +1902,17 @@
       "transformations": [],
       "source_role": "historical-reference",
       "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/annotation.html",
+      "bytes": 6492,
+      "source_bytes": 6492,
+      "source_sha256": "e28b44f54d826e8c018fbb18ac3a7314a4c0c69ce8f10a04f7bda56a87e3bce1",
+      "sha256": "e28b44f54d826e8c018fbb18ac3a7314a4c0c69ce8f10a04f7bda56a87e3bce1",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "not-python",
       "reference_only": true
     },
     {
@@ -3593,10 +3763,10 @@
     },
     {
       "path": "local-finetune/scripts/stage_public_code.py",
-      "bytes": 25053,
-      "source_bytes": 25053,
-      "source_sha256": "8795713c47e09ffe1737a6b73c0c871ca6a80125b61a3e14fddbaf66e25e0f00",
-      "sha256": "8795713c47e09ffe1737a6b73c0c871ca6a80125b61a3e14fddbaf66e25e0f00",
+      "bytes": 29663,
+      "source_bytes": 29663,
+      "source_sha256": "b555f0d1f44e4236919780212758f47ae8e7c6fed26ad200cfca9d7584266180",
+      "sha256": "b555f0d1f44e4236919780212758f47ae8e7c6fed26ad200cfca9d7584266180",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
@@ -3666,6 +3836,19 @@
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/start-labeling.command",
+      "bytes": 621,
+      "source_bytes": 303,
+      "source_sha256": "fe289c8743444a181d337a7b7c69695f7748b09de06deb6087c6aa71adf9450a",
+      "sha256": "200d8f868022ac940083daaf4053ab08c2e049ae2d6910d3f5cc88e2a1f1edc1",
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
       "reference_only": false
     },
     {
@@ -4246,10 +4429,10 @@
     },
     {
       "path": "local-finetune/tests/test_stage_public_code.py",
-      "bytes": 17844,
-      "source_bytes": 17844,
-      "source_sha256": "e90e55a9b42ecd1fa659d187684a26482437b6baf4518770d7a33180766f18b2",
-      "sha256": "e90e55a9b42ecd1fa659d187684a26482437b6baf4518770d7a33180766f18b2",
+      "bytes": 21734,
+      "source_bytes": 21734,
+      "source_sha256": "ca0f207094d15944b8dbf5d1270e3361ae2a5e7b3eb28fb0292cee42285c3d6a",
+      "sha256": "ca0f207094d15944b8dbf5d1270e3361ae2a5e7b3eb28fb0292cee42285c3d6a",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
@@ -4295,6 +4478,19 @@
       "source_sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e",
       "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e",
       "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/开始夜间采集.command",
+      "bytes": 827,
+      "source_bytes": 886,
+      "source_sha256": "8a61795e2a21f1e50cd4ec74f3fdaa1ce2cfd37db6f91db35cae00747695b744",
+      "sha256": "5980869bfe0c3dc72cc1852dd8eff6b8743a6cf10e14a10102649b03b23f94ac",
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
       "source_role": "current-source-or-support",
       "compile_status": "not-python",
       "reference_only": false
@@ -4657,6 +4853,17 @@
       "source_bytes": 8420,
       "source_sha256": "febb662ee1be4e97343833c3844321e8ac3d4f29452fd2ceeef5f965add9b731",
       "sha256": "febb662ee1be4e97343833c3844321e8ac3d4f29452fd2ceeef5f965add9b731",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "训练方案与资料/build_plan.py",
+      "bytes": 39389,
+      "source_bytes": 39389,
+      "source_sha256": "e00c8b286ec85e2796c711d5cded10093d5cd0438a5e3fa77d2ea70716297018",
+      "sha256": "e00c8b286ec85e2796c711d5cded10093d5cd0438a5e3fa77d2ea70716297018",
       "transformations": [],
       "source_role": "current-source-or-support",
       "compile_status": "passed",
