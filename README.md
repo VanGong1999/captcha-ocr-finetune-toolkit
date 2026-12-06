@@ -141,3 +141,7 @@ INVOICE_VERIFIER_PYTHON="$PWD/.venv/bin/python" \
 没有为整个混合来源仓库强行覆盖统一许可证。PaddleOCR Apache-2.0、ticket-captcha MIT 与 APTed 的原始声明随相应源码保留；其他历史代码应按各自上游说明核对。公开验证码数据的采集来源记录不等于官方背书，使用者需自行确认其使用条件。
 
 历史模型归档正在分批上传；最佳部署模型与完整数据包已验收。发布状态见 [PUBLICATION.json](PUBLICATION.json)。
+
+[历史模型按需恢复与训练复现步骤](docs/MODEL_HISTORY.zh-CN.md)。历史文档生成源码也保留，生成的PDF与含数据的旧HTML报告不进入GitHub；以当前双语报告为准。
+
+源码、私密资料与历史生成文件的边界见 [公开范围说明](docs/SOURCE_SCOPE.md)。

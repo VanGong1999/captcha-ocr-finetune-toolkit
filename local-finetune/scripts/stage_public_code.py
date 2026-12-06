@@ -44,6 +44,17 @@ EXACT_FILES = (
     'local-finetune/invoice-verifier/official-profile.example.json',
     'captcha-workspace/captcha/fpyzm/color.txt',
     'captcha-workspace/captcha/fpyzm/string.txt',
+    'local-finetune/开始夜间采集.command',
+    'local-finetune/start-labeling.command',
+    'local-finetune/reports/collection-30-second-20261203-225549/before/开始夜间采集.command',
+    'local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/开始夜间采集.command',
+    'local-finetune/reports/fixes/20261130-annotation/start-labeling.before.command',
+    'local-finetune/reports/annotation-navigation-fix-20261201/before-annotation.html',
+    'local-finetune/reports/tax-captcha-fix-20261201/before/scripts/annotation.html',
+    '训练方案与资料/build_plan.py',
+    'local-finetune/huggingface-documentation/build-public-documentation.py',
+    'local-finetune/huggingface-documentation/full-data-20261201-working-v1/build-working-snapshot.py',
+    'local-finetune/huggingface-documentation/datasets/build_cards.py',
 )
 EXCLUDED_PARTS = {'__pycache__', 'node_modules', '.git', 'private', 'data', 'models',
                   'runs', 'reports', 'cache', 'eval-cache'}
@@ -64,6 +75,10 @@ SECRET_ASSIGNMENT = re.compile(r"\b(?:password|passwd|api[_-]?key|access[_-]?tok
 APPROVED_TEST_SENTINELS = {'local-finetune/tests/test_stage_public_captcha_datasets.py': {34: '91be6248e5b132369b8d47a582bf8acf679bcc1e3a51f93c09aea9da3ee891c1', 70: '9784d97073529487d86f7d3e6eb61c16dda2eaa24ae99d30d7fff0b1e787e33c', 130: '30e5e191af862c2229b928baf6442f0dad43f5cd992c9c8a1881dcb35000d05e'}}
 
 
+OWNED_NONPYTHON_SOURCES = ('local-finetune/开始夜间采集.command', 'local-finetune/start-labeling.command', 'local-finetune/reports/collection-30-second-20261203-225549/before/开始夜间采集.command', 'local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/开始夜间采集.command', 'local-finetune/reports/fixes/20261130-annotation/start-labeling.before.command', 'local-finetune/reports/annotation-navigation-fix-20261201/before-annotation.html', 'local-finetune/reports/tax-captcha-fix-20261201/before/scripts/annotation.html')
+PORTABLE_LAUNCHERS = {'local-finetune/开始夜间采集.command': (60, 90, False), 'local-finetune/start-labeling.command': None, 'local-finetune/reports/collection-30-second-20261203-225549/before/开始夜间采集.command': (60, 75, True), 'local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/开始夜间采集.command': (30, 30, True), 'local-finetune/reports/fixes/20261130-annotation/start-labeling.before.command': None}
+
+
 class PublicationScanError(ValueError):
     """Only safe source coordinates/categories, never matched secret values."""
     def __init__(self, findings):
@@ -74,6 +89,36 @@ class PublicationScanError(ValueError):
 def historical_python(relative):
     relative = Path(relative)
     return relative.parts[:2] == ('local-finetune', 'reports') and relative.suffix == '.py'
+
+
+def historical_tool_source(relative):
+    relative=Path(relative)
+    return historical_python(relative) or (relative.parts[:2]==('local-finetune','reports') and relative.as_posix() in OWNED_NONPYTHON_SOURCES)
+
+
+def portable_launcher_template(relative):
+    """Only individually allowlisted launchers lose machine/private defaults."""
+    name=Path(relative).as_posix();variant=PORTABLE_LAUNCHERS[name]
+    lines=['#!/bin/zsh','set -euo pipefail','umask 077',
+           '# Portable public template; configure paths explicitly, keep private fixtures local.',
+           'task_project="${OCR_PROJECT_ROOT:?Set the local-finetune directory}"',
+           'task_python="${OCR_PYTHON:?Set the Python executable}"']
+    if variant is None:
+        lines+=['task_data="${OCR_DATA:?Set the annotation data directory}"',
+                'task_dictionary="${OCR_DICTIONARY:?Set the dictionary file}"']
+        curl="curl --noproxy '*' --max-time 2 --fail --silent" if name=='local-finetune/start-labeling.command' else 'curl --fail --silent'
+        lines += ["if "+curl+" http://127.0.0.1:8766/data > /dev/null; then", "  open 'http://127.0.0.1:8766'",'  exit 0','fi',
+                  'exec "$task_python" "$task_project/scripts/annotate.py" --data "$task_data" --dict "$task_dictionary" --open "$@"']
+    else:
+        minimum,maximum,until=variant
+        lines+=['task_fixture="${OCR_PRIVATE_FIXTURE:?Set your private fixture JSON path; never commit it}"',
+                'task_out="${OCR_COLLECTION_OUT:?Set a new collection output directory}"',
+                'task_annotation="${OCR_ANNOTATION_DATA:?Set the annotation data directory}"',
+                'task_log="${OCR_COLLECTION_LOG:?Set the collection log path}"',
+                'mkdir -p "${task_log:h}"',
+                '"$task_python" "$task_project/scripts/collect_overnight.py" --fixture-config "$task_fixture" --out "$task_out" --annotation-data "$task_annotation" '
+                +('--until 08:00 ' if until else '')+'--min-interval '+str(minimum)+' --max-interval '+str(maximum)+' --max-requests 10000 --prefill --collect "$@" 2>&1 | tee "$task_log"']
+    return '\n'.join(lines)+'\n'
 
 
 def _placeholder(value):
@@ -282,7 +327,7 @@ def project_source_hashes(text):
 
 
 def compile_record(original, public, relative):
-    if relative.suffix != '.py': return dict(compile_status='not-python', reference_only=False)
+    if relative.suffix != '.py': return dict(compile_status='not-python', reference_only=historical_tool_source(relative))
     historical = historical_python(relative)
     try: compile(public, relative.as_posix(), 'exec')
     except SyntaxError as error:
@@ -316,10 +361,17 @@ def prepare_public_text(raw, relative, private_values=(), private_filenames=()):
             entries.append({key: row[key] for key in ('path', 'type', 'sha', 'size') if key in row})
         text = json.dumps({'tree': entries}, ensure_ascii=False, indent=2) + '\n'
     if relative.as_posix() == SOURCE_HASH_MANIFEST: text = project_source_hashes(text)
+    portable=relative.as_posix() in PORTABLE_LAUNCHERS
+    if portable:
+        # No provider-key, server-host or real private business field exemption.
+        # Only private filename/path defaults are replaced by this exact template.
+        raw_findings=sensitive_findings(original,relative,private_values,())
+        if raw_findings:raise PublicationScanError(_finding_dicts(raw_findings))
+        text=portable_launcher_template(relative)
     findings = sensitive_findings(text, relative, private_values, private_filenames)
     findings += sensitive_findings(relative.as_posix(), relative, private_values, private_filenames)
     if findings: raise PublicationScanError(_finding_dicts(sorted(set(findings))))
-    transformations = []
+    transformations = ['portable-launcher-template-explicit-env'] if portable else []
     if relative.as_posix() == SOURCE_HASH_MANIFEST: transformations.append('source-hash-version-projection')
     replacements = (
         (str(Path(__file__).resolve().parents[2]) + '/', '/path/to/ocr-workspace/'),
@@ -371,9 +423,9 @@ def stage(root, destination, private_values=(), private_filenames=()):
         if relative.suffix in {'.sh', '.command'}: target.chmod(0o755)
         files.append(dict(path=relative.as_posix(), bytes=len(data), source_bytes=len(raw),
                           source_sha256=hashlib.sha256(raw).hexdigest(), sha256=hashlib.sha256(data).hexdigest(),
-                          transformations=transformations, source_role='historical-reference' if historical_python(relative) else 'current-source-or-support',
+                          transformations=transformations, source_role='historical-reference' if historical_tool_source(relative) else 'current-source-or-support',
                           **compilation))
-    history=[row for row in files if row['source_role']=='historical-reference']
+    history=[row for row in files if historical_python(Path(row['path']))]
     receipt=dict(schema='public-code-stage-v2', status='staged-awaiting-review',
                  scope='Allowlisted current source + historical report Python + exact support/docs/positive JSON projections only',
                  invoice_fixtures_uploaded=False, model_weights_uploaded=False, dataset_files_uploaded=False,

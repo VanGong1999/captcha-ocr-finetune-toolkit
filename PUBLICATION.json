@@ -17,7 +17,8 @@
     "status": "public-and-verified",
     "files": 15,
     "originals": 4750,
-    "full_historical_archive_logical_files": 53337
+    "full_historical_archive_logical_files": 53337,
+    "anonymous_default_loader_all_4750_png_bytes_and_canonical_truth_verified": true
   },
   "historical_models": {
     "status": "upload-in-progress",
@@ -43,5 +44,12 @@
     "fresh environment installation not certified",
     "live official invoice driver not end-to-end certified"
   ],
-  "notes": "Detailed report is an immutable evidence snapshot. This publication receipt records the later delivery state; publication completion is separate from model selection."
+  "notes": "Detailed report is an immutable evidence snapshot. This publication receipt records the later delivery state; publication completion is separate from model selection.",
+  "source_coverage": {
+    "document_builders_added": 4,
+    "additional_exact_launcher_and_annotation_sources": 7,
+    "publication_boundary_tests_passed": 32,
+    "generated_pdfs_excluded": true,
+    "scope": "docs/SOURCE_SCOPE.md"
+  }
 }

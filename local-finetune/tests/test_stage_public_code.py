@@ -46,6 +46,19 @@ class CodePublicationTests(unittest.TestCase):
         paths = {r['path'] for r in result['files']}
         self.assertEqual(paths, {'local-finetune/scripts/a.py', 'local-finetune/tests/test_a.py'})
 
+    def test_includes_document_builders_without_generated_pdfs(self):
+        builders = (
+            '训练方案与资料/build_plan.py',
+            'local-finetune/huggingface-documentation/build-public-documentation.py',
+            'local-finetune/huggingface-documentation/full-data-20261201-working-v1/build-working-snapshot.py',
+            'local-finetune/huggingface-documentation/datasets/build_cards.py',
+        )
+        for name in builders:
+            self.put(name, 'VALUE = 1\n')
+            self.put(str(Path(name).with_suffix('.pdf')), 'generated document')
+        paths = {row['path'] for row in module().stage(self.root, self.destination)['files']}
+        self.assertEqual(paths, set(builders))
+
     def test_reject_symlink_before_copy(self):
         source = self.put('private.py', 'secret\n')
         link = self.root / 'local-finetune/scripts/leak.py'
@@ -286,6 +299,43 @@ class CodePublicationTests(unittest.TestCase):
         self.put('local-finetune/scripts/server.py','URL = '+repr('http://['+address+']/')+'\n')
         with self.assertRaises(ValueError) as error:module().stage(self.root,self.destination)
         self.assertNotIn(address,str(error.exception));self.assertFalse(self.destination.exists())
+
+
+    def test_exact_owned_nonpython_sources_are_included_without_generated_reports(self):
+        paths=['local-finetune/开始夜间采集.command','local-finetune/start-labeling.command',
+               'local-finetune/reports/collection-30-second-20261203-225549/before/开始夜间采集.command',
+               'local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/开始夜间采集.command',
+               'local-finetune/reports/fixes/20261130-annotation/start-labeling.before.command',
+               'local-finetune/reports/annotation-navigation-fix-20261201/before-annotation.html',
+               'local-finetune/reports/tax-captcha-fix-20261201/before/scripts/annotation.html']
+        for name in paths:self.put(name,'#!/bin/zsh\necho old\n' if name.endswith('.command') else '<script>const TOKEN=TOKEN;</script>')
+        for name in ['local-finetune/reports/rendered/report.html','local-finetune/reports/tmp/view.html','local-finetune/reports/extracts/official.js']:
+            self.put(name,'generated capture')
+        result=module().stage(self.root,self.destination)
+        self.assertEqual({row['path'] for row in result['files']},set(paths))
+        for row in result['files']:
+            if row['path'].startswith('local-finetune/reports/'):self.assertTrue(row['reference_only'])
+
+    def test_precise_launchers_use_explicit_environment_templates_and_preserve_originals(self):
+        name='private-demo'+'-fixture.json';relative='local-finetune/开始夜间采集.command'
+        source=self.put(relative,'#!/bin/zsh\necho '+repr('/local/private/'+name)+'\n');before=source.read_bytes()
+        result=module().stage(self.root,self.destination,private_filenames=[name])
+        public=(self.destination/relative).read_text()
+        for variable in ['OCR_PROJECT_ROOT','OCR_PYTHON','OCR_PRIVATE_FIXTURE','OCR_COLLECTION_OUT','OCR_ANNOTATION_DATA','OCR_COLLECTION_LOG']:self.assertIn(variable,public)
+        self.assertNotIn(name,public);self.assertEqual(source.read_bytes(),before)
+        self.assertIn('portable-launcher-template-explicit-env',result['files'][0]['transformations'])
+        self.assertNotEqual(result['files'][0]['source_sha256'],result['files'][0]['sha256'])
+        subprocess.run(['/bin/zsh','-n',str(self.destination/relative)],check=True,capture_output=True)
+
+    def test_portable_launcher_conversion_still_rejects_provider_keys_and_real_fields(self):
+        obj=module();relative='local-finetune/start-labeling.command';field='123456789'+'012345678'
+        for value,protected in [('hf_'+'z'*32,()),(field,[field])]:
+            self.put(relative,'#!/bin/zsh\necho '+repr(value)+'\n')
+            with self.assertRaises(ValueError) as error:obj.stage(self.root,self.destination,private_values=protected)
+            self.assertNotIn(value,str(error.exception));self.assertFalse(self.destination.exists())
+        self.put('local-finetune/scripts/unapproved.command','echo "private-demo-fixture.json"\n')
+        self.put(relative,'#!/bin/zsh\necho safe\n')
+        with self.assertRaises(ValueError):obj.stage(self.root,self.destination,private_filenames=['private-demo-fixture.json'])
 
 
 if __name__ == '__main__':

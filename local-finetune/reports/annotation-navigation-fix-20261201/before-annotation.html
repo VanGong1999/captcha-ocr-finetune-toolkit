@@ -1,0 +1,83 @@
+<!doctype html><meta charset="utf-8"><title>验证码人工审核</title>
+<style>
+body{font:18px system-ui;max-width:950px;margin:26px auto;background:#f6f7f9;padding:0 16px}button,input,select{font:inherit;padding:9px;margin:5px}section{background:white;padding:24px;border-radius:12px}img{width:min(100%,720px);height:auto;image-rendering:pixelated;border:1px solid #ccc}#msg{white-space:pre-wrap;color:#a33}small{color:#555}#state{padding:12px;background:#fff0cb;border-radius:8px}#warnings{color:#914b00}#colors label{display:inline-block;padding:5px}#colors label.uncertain{background:#fff0cb;border-radius:6px}#text{width:min(70%,400px)}button.primary{background:#185c8c;color:white;border:0;border-radius:5px}#empty{padding:25px}
+</style>
+<h1>验证码审核 · 自动建议待确认</h1>
+<p id="progress">正在读取图片与建议…</p>
+<label><input type="checkbox" id="pending" checked onchange="filterQueue()">只看待审核</label>
+<section id="workspace">
+<p id="state"></p><img id="img" alt="验证码原图"><p id="meta"></p>
+<p id="warnings"></p><p id="suggestion" style="color:#666"></p>
+<label>从左到右完整文字 <input id="text" autocomplete="off" oninput="characters()"></label>
+<div id="colors"></div>
+<p>本次题目模式 <select id="target" onchange="answer()"><option value="all">全部文字（all）</option><option value="black">仅黑色（black）</option><option>red</option><option>blue</option><option>yellow</option></select></p>
+<p>目标答案：<strong id="answer"></strong></p>
+<button class="primary" id="save" onclick="save('reviewed')">已逐字核实，保存并下一张</button>
+<button onclick="save('unreadable')">无法辨认，记录并跳过</button>
+<button onclick="move(-1)">上一张</button><button onclick="move(1)">下一张</button>
+<p><small>自动建议可能漏字、错字或认错颜色。请同时检查原图、完整文字、逐字颜色和目标答案。只有点击核实保存后才会成为训练标签；输入或翻页不会自动保存。</small></p>
+<p id="msg"></p>
+</section><p id="empty" hidden>当前队列已处理完。取消“只看待审核”可以查看并修改历史标签。</p>
+<script>
+const token='TOKEN';
+let rows=[], queue=[], labels={}, suggestions={}, proposals={}, drafts={}, idx=0, saving=false;
+const el=id=>document.getElementById(id);
+function filterQueue(preferred){
+  const id=preferred||queue[idx]?.id;
+  queue=rows.filter(r=>!el('pending').checked||!labels[r.id]);
+  const found=queue.findIndex(r=>r.id===id); idx=found>=0?found:Math.min(idx,Math.max(0,queue.length-1));
+  show();
+}
+function characters(values, uncertainty){
+  const old=[...el('colors').querySelectorAll('select')].map(x=>x.value);
+  el('colors').replaceChildren();
+  [...el('text').value].forEach((c,i)=>{
+    const label=document.createElement('label'); label.textContent=c;
+    if(uncertainty?.[i]){label.className='uncertain';label.title='自动判断不确定，请确认颜色';}
+    const select=document.createElement('select');
+    for(const col of ['black','red','blue','yellow']){const option=document.createElement('option');option.value=col;option.textContent=col;select.append(option);}
+    select.value=values?.[i]??(values===undefined?old[i]:'black')??'black';
+    select.onchange=answer;label.append(select);el('colors').append(label);
+  });answer();
+}
+function answer(){
+  const color=el('target').value;
+  const text=[...el('text').value].filter((c,i)=>el('colors').querySelectorAll('select')[i]?.value===color||color==='all').join('');
+  el('answer').textContent=text||'（空答案）';
+}
+function show(){
+  const reviewed=Object.values(labels).filter(x=>x.status==='reviewed').length;
+  const unreadable=Object.values(labels).filter(x=>x.status==='unreadable').length;
+  el('progress').textContent=`已审核 ${reviewed} / ${rows.length} 张；无法辨认 ${unreadable} 张；待审核 ${rows.filter(r=>!labels[r.id]).length} 张`;
+  el('workspace').hidden=!queue.length;el('empty').hidden=!!queue.length;
+  if(!queue.length)return;
+  const row=queue[idx], human=labels[row.id], proposal=proposals[row.id], draft=human||drafts[row.id]||{};
+  el('state').textContent=human?.status==='reviewed'?'已人工审核 · 此处显示你保存的标签':human?.status==='unreadable'?'已记录为无法辨认，可重新核实':proposal?'自动预填 · 待审核，尚未作为训练标签':'尚无自动建议，请手动填写';
+  el('img').src='/image/'+row.id;
+  el('meta').textContent=`当前队列 ${idx+1}/${queue.length}；固定集合：${row.split}；题目模式：${(row.requested_modes||row.requested_colors).join(', ')}；原始分类：${row.requested_colors.join(', ')}`;
+  el('warnings').textContent=human?'':(proposal?.warnings||[]).join('；');
+  el('suggestion').textContent=proposal&&!human?'自动文字建议：'+(proposal.text||'（未识别出文字）'):(suggestions[row.id]?'原始模型参考（未经审核）：'+suggestions[row.id].text:'');
+  el('text').value=draft.text||'';
+  el('target').value=draft.target_color||(row.requested_modes||row.requested_colors)[0]||'all';
+  characters(draft.colors||[],human?[]:proposal?.characters?.map(c=>c.uncertain));
+  el('msg').textContent='';
+  localStorage.setItem('captcha-review-current',row.id);
+}
+function move(n){if(saving)return;idx=Math.max(0,Math.min(queue.length-1,idx+n));show();}
+async function save(status){
+  if(saving||!queue.length)return;saving=true;el('save').disabled=true;
+  const row=queue[idx];
+  const label={id:row.id,text:el('text').value,colors:[...el('colors').querySelectorAll('select')].map(x=>x.value),target_color:el('target').value,answer:el('answer').textContent==='（空答案）'?'':el('answer').textContent,status};
+  try{
+    const response=await fetch('/label',{method:'POST',headers:{'Content-Type':'application/json','X-Annotation-Token':token},body:JSON.stringify(label)});
+    const data=await response.json();if(!response.ok)throw new Error(data.error||'保存失败');
+    labels[row.id]=label;
+    if(el('pending').checked)filterQueue();else{idx=Math.min(idx+1,queue.length-1);show();}
+  }catch(error){el('msg').textContent='尚未保存：'+error.message+'。如果页面刚更新，请先记下当前输入，再刷新。';}
+  finally{saving=false;el('save').disabled=false;}
+}
+fetch('/data').then(r=>{if(!r.ok)throw new Error('读取失败');return r.json();}).then(data=>{
+  rows=data.rows;labels=data.labels;suggestions=data.suggestions;proposals=data.proposals||{};drafts=data.drafts||{};
+  filterQueue(localStorage.getItem('captcha-review-current'));
+}).catch(error=>{el('progress').textContent='加载失败，请刷新重试：'+error.message;});
+</script>

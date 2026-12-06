@@ -1,0 +1,151 @@
+{
+  "schema": "safe-source-overlay-v1",
+  "status": "verified-awaiting-root-finalcopy",
+  "created_utc": "2026-12-06T08:49:48.993691+00:00",
+  "files": [
+    {
+      "path": "local-finetune/开始夜间采集.command",
+      "source_sha256": "8a61795e2a21f1e50cd4ec74f3fdaa1ce2cfd37db6f91db35cae00747695b744",
+      "sha256": "5980869bfe0c3dc72cc1852dd8eff6b8743a6cf10e14a10102649b03b23f94ac",
+      "bytes": 827,
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "role": "current-source-or-support",
+      "original_unchanged": true,
+      "shell_syntax_passed": true,
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/start-labeling.command",
+      "source_sha256": "fe289c8743444a181d337a7b7c69695f7748b09de06deb6087c6aa71adf9450a",
+      "sha256": "200d8f868022ac940083daaf4053ab08c2e049ae2d6910d3f5cc88e2a1f1edc1",
+      "bytes": 621,
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "role": "current-source-or-support",
+      "original_unchanged": true,
+      "shell_syntax_passed": true,
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/reports/collection-30-second-20261203-225549/before/开始夜间采集.command",
+      "source_sha256": "01cd69e6dd8da08fe2019555a747b36aa98ce5dfd0b798f7eeb896fe3021dc23",
+      "sha256": "5a731dac00e6eb181d7a8bf489f93001fd6f11c5163fd8936d468fd477cb65fe",
+      "bytes": 841,
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "role": "historical-reference",
+      "original_unchanged": true,
+      "shell_syntax_passed": true,
+      "compile_status": "not-python",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/开始夜间采集.command",
+      "source_sha256": "11e3f2b83264b010eb30659c1876dc7611ea40ea54d6f7d60aec5728c0da65d7",
+      "sha256": "105892677324d7d239fb4ca504d140ca45d98ba549614d1dc59f08c817792f50",
+      "bytes": 841,
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "role": "historical-reference",
+      "original_unchanged": true,
+      "shell_syntax_passed": true,
+      "compile_status": "not-python",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/fixes/20261130-annotation/start-labeling.before.command",
+      "source_sha256": "95260c527a2da44c98088f8be842d0f359b4a4e0cda721eed08c108603daf3f5",
+      "sha256": "f15bea5fcbaa33270a3a52278f0e9ce4ea4bf836d506458bffe7e9587beca8fa",
+      "bytes": 594,
+      "transformations": [
+        "portable-launcher-template-explicit-env"
+      ],
+      "role": "historical-reference",
+      "original_unchanged": true,
+      "shell_syntax_passed": true,
+      "compile_status": "not-python",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/annotation-navigation-fix-20261201/before-annotation.html",
+      "source_sha256": "9ad69c26ed2b55b263c5815fe407dbd39f617328794a6fa4a08736cc3e37d336",
+      "sha256": "9ad69c26ed2b55b263c5815fe407dbd39f617328794a6fa4a08736cc3e37d336",
+      "bytes": 6679,
+      "transformations": [],
+      "role": "historical-reference",
+      "original_unchanged": true,
+      "shell_syntax_passed": false,
+      "compile_status": "not-python",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/annotation.html",
+      "source_sha256": "e28b44f54d826e8c018fbb18ac3a7314a4c0c69ce8f10a04f7bda56a87e3bce1",
+      "sha256": "e28b44f54d826e8c018fbb18ac3a7314a4c0c69ce8f10a04f7bda56a87e3bce1",
+      "bytes": 6492,
+      "transformations": [],
+      "role": "historical-reference",
+      "original_unchanged": true,
+      "shell_syntax_passed": false,
+      "compile_status": "not-python",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/scripts/stage_public_code.py",
+      "source_sha256": "f875382256a0a024fa16c62c9206a3bb02b6e883e3dfcfc7f450e98539d6c42e",
+      "sha256": "f875382256a0a024fa16c62c9206a3bb02b6e883e3dfcfc7f450e98539d6c42e",
+      "bytes": 29613,
+      "transformations": [],
+      "role": "current-source-or-support",
+      "original_unchanged": true,
+      "shell_syntax_passed": false,
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_stage_public_code.py",
+      "source_sha256": "ca0f207094d15944b8dbf5d1270e3361ae2a5e7b3eb28fb0292cee42285c3d6a",
+      "sha256": "ca0f207094d15944b8dbf5d1270e3361ae2a5e7b3eb28fb0292cee42285c3d6a",
+      "bytes": 21734,
+      "transformations": [],
+      "role": "current-source-or-support",
+      "original_unchanged": true,
+      "shell_syntax_passed": false,
+      "compile_status": "passed",
+      "reference_only": false
+    }
+  ],
+  "scope": "Seven exact owned non-Python tools/templates plus updated stager and its targeted tests; no generated report HTML/tmp or official website JS capture",
+  "source_inputs": 7,
+  "stager_and_tests": 2,
+  "private_fixture_scan_count": 3,
+  "private_field_provider_checks_before_template": true,
+  "template_policy": "Only the five exact launchers have machine/private filename defaults replaced by explicit environment configuration; no whole-file credential/business-field exemption",
+  "required_launcher_env": {
+    "annotation": [
+      "OCR_PROJECT_ROOT",
+      "OCR_PYTHON",
+      "OCR_DATA",
+      "OCR_DICTIONARY"
+    ],
+    "collection": [
+      "OCR_PROJECT_ROOT",
+      "OCR_PYTHON",
+      "OCR_PRIVATE_FIXTURE",
+      "OCR_COLLECTION_OUT",
+      "OCR_ANNOTATION_DATA",
+      "OCR_COLLECTION_LOG"
+    ]
+  },
+  "snapshots_and_root_finalcopy_modified": false,
+  "network_used": false,
+  "gpu_used": false,
+  "pushed": false
+}

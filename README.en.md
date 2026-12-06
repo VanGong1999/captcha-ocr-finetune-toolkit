@@ -139,3 +139,7 @@ HF model history uses content-addressed blobs and version indexes under `history
 No blanket license overrides this mixed-source repository. Original PaddleOCR Apache-2.0, ticket-captcha MIT and APTed notices remain with the relevant code. Check upstream terms for other historical components. Dataset source records do not imply official endorsement or independently establish redistribution rights.
 
 Historical models are being uploaded incrementally. The selected deployment model and complete dataset transport are verified. See [PUBLICATION.json](PUBLICATION.json) for this publication snapshot.
+
+[Restore selected historical models and reproduce training](docs/MODEL_HISTORY.en.md). Historical document-builder source is retained as reference; generated PDFs and older HTML reports containing data are excluded from GitHub. Use the current bilingual report.
+
+See [public source and artifact scope](docs/SOURCE_SCOPE.md) for source coverage and private/generated-file exclusions.

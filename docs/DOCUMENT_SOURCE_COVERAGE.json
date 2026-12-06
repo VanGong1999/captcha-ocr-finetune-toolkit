@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "privacy_findings": 0,
+  "source_files": [
+    {
+      "path": "训练方案与资料/build_plan.py",
+      "source_sha256": "e00c8b286ec85e2796c711d5cded10093d5cd0438a5e3fa77d2ea70716297018",
+      "public_sha256": "e00c8b286ec85e2796c711d5cded10093d5cd0438a5e3fa77d2ea70716297018",
+      "role": "historical-document-generator-reference-only",
+      "transformations": []
+    },
+    {
+      "path": "local-finetune/huggingface-documentation/build-public-documentation.py",
+      "source_sha256": "eb94d47e9c1ffa1e1071d6791410b0cb05930629a588f7d1c93a9b254b5422ff",
+      "public_sha256": "eb94d47e9c1ffa1e1071d6791410b0cb05930629a588f7d1c93a9b254b5422ff",
+      "role": "historical-document-generator-reference-only",
+      "transformations": []
+    },
+    {
+      "path": "local-finetune/huggingface-documentation/full-data-20261201-working-v1/build-working-snapshot.py",
+      "source_sha256": "841d827c43a96b603ceb191fe225e6f6df1d0121704e2d4efd987c34c199c26b",
+      "public_sha256": "8de2581d3fad700713294cca193ec6c9e1530683f80ad5b77230c6804eeee4ef",
+      "role": "historical-document-generator-reference-only",
+      "transformations": [
+        "machine-path-placeholder"
+      ]
+    },
+    {
+      "path": "local-finetune/huggingface-documentation/datasets/build_cards.py",
+      "source_sha256": "2791ca62c772a61d450e8b7826437a7d1e7730619470f072ad397bb299f4341b",
+      "public_sha256": "60e256177dcb27bfc7f859999fb5409579a363d50fa61f717a005f3fbf529d91",
+      "role": "historical-document-generator-reference-only",
+      "transformations": [
+        "machine-path-placeholder"
+      ]
+    }
+  ],
+  "generated_pdfs_included": false
+}
