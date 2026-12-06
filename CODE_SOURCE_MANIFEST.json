@@ -1,0 +1,4666 @@
+{
+  "schema": "public-code-stage-v2",
+  "status": "staged-awaiting-review",
+  "scope": "Allowlisted current source + historical report Python + exact support/docs/positive JSON projections only",
+  "invoice_fixtures_uploaded": false,
+  "model_weights_uploaded": false,
+  "dataset_files_uploaded": false,
+  "historical_sources_reference_only": true,
+  "approved_artificial_test_sentinels": {
+    "local-finetune/tests/test_stage_public_captcha_datasets.py": {
+      "34": "91be6248e5b132369b8d47a582bf8acf679bcc1e3a51f93c09aea9da3ee891c1",
+      "70": "9784d97073529487d86f7d3e6eb61c16dda2eaa24ae99d30d7fff0b1e787e33c",
+      "130": "30e5e191af862c2229b928baf6442f0dad43f5cd992c9c8a1881dcb35000d05e"
+    }
+  },
+  "coverage": {
+    "selected_files": 412,
+    "historical_python_files": 161,
+    "historical_unique_source_sha256": 157,
+    "historical_bytes": 1027925,
+    "historical_syntax_errors": 0,
+    "current_python_files": 222
+  },
+  "files": [
+    {
+      "path": "captcha-workspace/captcha/fpyzm/captcha_predict.py",
+      "bytes": 1564,
+      "source_bytes": 1564,
+      "source_sha256": "d07a20727db9428db3ee58a173482265e2e4e3d2b1b4eff6e424cab1ef8b3065",
+      "sha256": "d07a20727db9428db3ee58a173482265e2e4e3d2b1b4eff6e424cab1ef8b3065",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/color.txt",
+      "bytes": 12,
+      "source_bytes": 12,
+      "source_sha256": "ead70c1a81f05cf8520684d0b6ca24d715cec66f68d40efecad5bb05dafcd0d1",
+      "sha256": "ead70c1a81f05cf8520684d0b6ca24d715cec66f68d40efecad5bb05dafcd0d1",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/config.py",
+      "bytes": 502,
+      "source_bytes": 502,
+      "source_sha256": "65f66374177a9448cdbbc999568d9e2db12a82cb91cd4669d7d4b5902a34f9af",
+      "sha256": "65f66374177a9448cdbbc999568d9e2db12a82cb91cd4669d7d4b5902a34f9af",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/evaluate.py",
+      "bytes": 2065,
+      "source_bytes": 2065,
+      "source_sha256": "9175a32554571b93464326baf24fcfc884e89425107d892a2c8400f07910558b",
+      "sha256": "9175a32554571b93464326baf24fcfc884e89425107d892a2c8400f07910558b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/evaluate_current.py",
+      "bytes": 6876,
+      "source_bytes": 6876,
+      "source_sha256": "abaa8a569c3dfb682bc37d9298337f1ac5e0ae4f2cf21a0477791a314a5bfc0f",
+      "sha256": "abaa8a569c3dfb682bc37d9298337f1ac5e0ae4f2cf21a0477791a314a5bfc0f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/pretreat.py",
+      "bytes": 2556,
+      "source_bytes": 2556,
+      "source_sha256": "a2cd38dc77f7c2c709b78a90f36719f154b56c04b3f268f125a5458bbc530e52",
+      "sha256": "a2cd38dc77f7c2c709b78a90f36719f154b56c04b3f268f125a5458bbc530e52",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/sign_in.py",
+      "bytes": 2150,
+      "source_bytes": 2150,
+      "source_sha256": "1d198cb3c238fca31abd00d03c8d9a71461aeb327d385ea183eceb66c9f8ca5c",
+      "sha256": "1d198cb3c238fca31abd00d03c8d9a71461aeb327d385ea183eceb66c9f8ca5c",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/string.txt",
+      "bytes": 3789,
+      "source_bytes": 3789,
+      "source_sha256": "0847c7e66a4de396be807b85e6c1f4c97920acddb1dd2f02fff4d444dedd048a",
+      "sha256": "0847c7e66a4de396be807b85e6c1f4c97920acddb1dd2f02fff4d444dedd048a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/captcha/fpyzm/train.py",
+      "bytes": 2182,
+      "source_bytes": 2182,
+      "source_sha256": "0c495ec91ef9a7655e4f5620a6b8732aea9a33b3f4998903b427245a0efdc4a7",
+      "sha256": "0c495ec91ef9a7655e4f5620a6b8732aea9a33b3f4998903b427245a0efdc4a7",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/LICENSE",
+      "bytes": 1062,
+      "source_bytes": 1062,
+      "source_sha256": "6380d4636297f25b7bff27c7c9f366e383d837e4f99af60f3e4f85c01d80ef2b",
+      "sha256": "6380d4636297f25b7bff27c7c9f366e383d837e4f99af60f3e4f85c01d80ef2b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/assets/vocabulary.txt",
+      "bytes": 14331,
+      "source_bytes": 14331,
+      "source_sha256": "d651bb7a17ded71a01ddb9299d18d35501e3ab93b0573b95280e50054308ad44",
+      "sha256": "d651bb7a17ded71a01ddb9299d18d35501e3ab93b0573b95280e50054308ad44",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/main.py",
+      "bytes": 6188,
+      "source_bytes": 6188,
+      "source_sha256": "d443910d7fa32873bb132e5d7c730e70a33619d99b1a6cca763f11f08ab42cbd",
+      "sha256": "d443910d7fa32873bb132e5d7c730e70a33619d99b1a6cca763f11f08ab42cbd",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/__init__.py",
+      "bytes": 412,
+      "source_bytes": 412,
+      "source_sha256": "d0a60747ba2f18d1a26d9de285eaa77dafd40b84a7f68c3446bb6a2d641bf5ec",
+      "sha256": "d0a60747ba2f18d1a26d9de285eaa77dafd40b84a7f68c3446bb6a2d641bf5ec",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/app/__init__.py",
+      "bytes": 0,
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/app/app.py",
+      "bytes": 1525,
+      "source_bytes": 1525,
+      "source_sha256": "3d9b2aad012fd7fac84024c4ab7e30572801f4cb06c639e9ab28799a4a60b725",
+      "sha256": "3d9b2aad012fd7fac84024c4ab7e30572801f4cb06c639e9ab28799a4a60b725",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/app/predict.py",
+      "bytes": 1147,
+      "source_bytes": 1147,
+      "source_sha256": "e5d2203020c37213592b7522e2c0e12fdb32bf1f0ef97c9cab9b55a07db8ccba",
+      "sha256": "e5d2203020c37213592b7522e2c0e12fdb32bf1f0ef97c9cab9b55a07db8ccba",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/app/requirements.txt",
+      "bytes": 58,
+      "source_bytes": 58,
+      "source_sha256": "768f21e97c1980ae511ca57117364b447182bce7455f973ffe497b05517eba32",
+      "sha256": "768f21e97c1980ae511ca57117364b447182bce7455f973ffe497b05517eba32",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/__init__.py",
+      "bytes": 0,
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/dataset_manage.py",
+      "bytes": 2845,
+      "source_bytes": 2845,
+      "source_sha256": "281b6e998dcc127ae668c99f60a19b99c99bd3547c55ddd02efd2d1cb6c4e7a0",
+      "sha256": "281b6e998dcc127ae668c99f60a19b99c99bd3547c55ddd02efd2d1cb6c4e7a0",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/decoder.py",
+      "bytes": 1874,
+      "source_bytes": 1874,
+      "source_sha256": "f4a08395c45b545ca4d06c98228df6279922423c0b7414bb7d0d85c24ff84e26",
+      "sha256": "f4a08395c45b545ca4d06c98228df6279922423c0b7414bb7d0d85c24ff84e26",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/download_captcha.py",
+      "bytes": 9498,
+      "source_bytes": 9498,
+      "source_sha256": "2f12523e7d2793ce148be19211d88413d117dd1ec61ba3b4233369f88920049b",
+      "sha256": "2f12523e7d2793ce148be19211d88413d117dd1ec61ba3b4233369f88920049b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/generate_captcha.py",
+      "bytes": 12695,
+      "source_bytes": 12695,
+      "source_sha256": "edb3a4ceef506709e5cd0522e54366972729523c72c13e7904f26cd46b1ed6df",
+      "sha256": "edb3a4ceef506709e5cd0522e54366972729523c72c13e7904f26cd46b1ed6df",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/make_tag.py",
+      "bytes": 18684,
+      "source_bytes": 18684,
+      "source_sha256": "8ab84b3e37d6ac08861ac59f52bd0c42d1f42d30489659a1004d0f0faae6570f",
+      "sha256": "8ab84b3e37d6ac08861ac59f52bd0c42d1f42d30489659a1004d0f0faae6570f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/oss_util.py",
+      "bytes": 1588,
+      "source_bytes": 1587,
+      "source_sha256": "7bc1fea7db5956eab3d7a553df3090065d16d583bee6334baf1afc67d3517cd6",
+      "sha256": "a37da09e0a2bc826324aeb1e14e4d45e344d4fbacaebdefc9d66ccca0ead5ce4",
+      "transformations": [
+        "personal-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/prepare_data.py",
+      "bytes": 3183,
+      "source_bytes": 3183,
+      "source_sha256": "e1b838359218070a0d902452f67fa14a82c31eded083420390518d7cd0a973c7",
+      "sha256": "e1b838359218070a0d902452f67fa14a82c31eded083420390518d7cd0a973c7",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/requirements.txt",
+      "bytes": 76,
+      "source_bytes": 76,
+      "source_sha256": "68d1cf324821952542b356c935334b9c6fad76d9615cb02526edb69678ad4c79",
+      "sha256": "68d1cf324821952542b356c935334b9c6fad76d9615cb02526edb69678ad4c79",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/split_channel.py",
+      "bytes": 1082,
+      "source_bytes": 1082,
+      "source_sha256": "ab240e8a2cd78b39f675105c3fbe22bda16c7cb798e654b1e4920a5d9fffe06c",
+      "sha256": "ab240e8a2cd78b39f675105c3fbe22bda16c7cb798e654b1e4920a5d9fffe06c",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/stat_mean_std.py",
+      "bytes": 1922,
+      "source_bytes": 1922,
+      "source_sha256": "9aa1657e34dd4bdce47d6caa7182300ee5447192056aa4b3d8a82a543db71e06",
+      "sha256": "9aa1657e34dd4bdce47d6caa7182300ee5447192056aa4b3d8a82a543db71e06",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/util.py",
+      "bytes": 4662,
+      "source_bytes": 4662,
+      "source_sha256": "c6634080b815f764ade6200869c207959f3a2b1d42b14bddaa2d0e161edfe57d",
+      "sha256": "c6634080b815f764ade6200869c207959f3a2b1d42b14bddaa2d0e161edfe57d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/helper/viewer.py",
+      "bytes": 1870,
+      "source_bytes": 1870,
+      "source_sha256": "aefcc7021ca4dd475cc5f3af13402eca13a8192479cacb380aa207e0a7bfa613",
+      "sha256": "aefcc7021ca4dd475cc5f3af13402eca13a8192479cacb380aa207e0a7bfa613",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/train(deprecated)/__init__.py",
+      "bytes": 0,
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/train(deprecated)/dataset.py",
+      "bytes": 3222,
+      "source_bytes": 3222,
+      "source_sha256": "bcba91a96050449746125bfbba6e9cbdbf0a9d70a9013cc6c67c4e38af4f5df5",
+      "sha256": "bcba91a96050449746125bfbba6e9cbdbf0a9d70a9013cc6c67c4e38af4f5df5",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/train(deprecated)/loss.py",
+      "bytes": 585,
+      "source_bytes": 585,
+      "source_sha256": "59ea0ee35cf778fa4a4528aa93ead0de573e87c56060a623efa476688b8c3224",
+      "sha256": "59ea0ee35cf778fa4a4528aa93ead0de573e87c56060a623efa476688b8c3224",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/train(deprecated)/metric.py",
+      "bytes": 3351,
+      "source_bytes": 3351,
+      "source_sha256": "8c262ee2d72c2fc77fa88fe0daba3319713abc60d763a8d9b1a80877ffcc90e5",
+      "sha256": "8c262ee2d72c2fc77fa88fe0daba3319713abc60d763a8d9b1a80877ffcc90e5",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/train(deprecated)/model.py",
+      "bytes": 3579,
+      "source_bytes": 3579,
+      "source_sha256": "8405e7b6c3d94069842af43e1c9ea36f67c2d47e9cd440f7c68824b307a7e963",
+      "sha256": "8405e7b6c3d94069842af43e1c9ea36f67c2d47e9cd440f7c68824b307a7e963",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/train(deprecated)/requirements.txt",
+      "bytes": 111,
+      "source_bytes": 111,
+      "source_sha256": "9005858b0aa6e0ae3afe333610269b32860b9717a59ed063515b70e15067fb7d",
+      "sha256": "9005858b0aa6e0ae3afe333610269b32860b9717a59ed063515b70e15067fb7d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/src/train(deprecated)/train.py",
+      "bytes": 8394,
+      "source_bytes": 8394,
+      "source_sha256": "f623b58e3e1daf764b0b960f8385120797a3811f5f45c0f31359cf0ddb1007c9",
+      "sha256": "f623b58e3e1daf764b0b960f8385120797a3811f5f45c0f31359cf0ddb1007c9",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "captcha-workspace/ticket-captcha/tests/test_download_captcha.py",
+      "bytes": 11329,
+      "source_bytes": 11329,
+      "source_sha256": "20cf340276ff040c456bab7eb25f28cf72b2adf26ec951cb5e6f0fbe9802c3f9",
+      "sha256": "20cf340276ff040c456bab7eb25f28cf72b2adf26ec951cb5e6f0fbe9802c3f9",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/README.zh-CN.md",
+      "bytes": 8203,
+      "source_bytes": 8203,
+      "source_sha256": "9ad7879228350529f8add14cd688c747adcf8742334336a9851f81319f50da5e",
+      "sha256": "9ad7879228350529f8add14cd688c747adcf8742334336a9851f81319f50da5e",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/config.example.json",
+      "bytes": 128,
+      "source_bytes": 128,
+      "source_sha256": "414284c8cc73145b357490aa8a3108ef02594f2f7f21d751685e7053b8a84b0a",
+      "sha256": "414284c8cc73145b357490aa8a3108ef02594f2f7f21d751685e7053b8a84b0a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/invoice_verifier.py",
+      "bytes": 17812,
+      "source_bytes": 17812,
+      "source_sha256": "00fbeaee12ee2217ac68de5ae81b9f296e3ba67cc0dd7eefc5996ef2e3384b5a",
+      "sha256": "00fbeaee12ee2217ac68de5ae81b9f296e3ba67cc0dd7eefc5996ef2e3384b5a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/launcher.py",
+      "bytes": 1090,
+      "source_bytes": 1090,
+      "source_sha256": "ce4cc902c3eb6115bbc28bf04714b89d54cf39345c16e45d38d6f9cd71273f74",
+      "sha256": "ce4cc902c3eb6115bbc28bf04714b89d54cf39345c16e45d38d6f9cd71273f74",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/official-profile.example.json",
+      "bytes": 263,
+      "source_bytes": 263,
+      "source_sha256": "ba0b5a68bc9bc80151268b89138300db5c12b77a9419be58384145a67525f5e6",
+      "sha256": "ba0b5a68bc9bc80151268b89138300db5c12b77a9419be58384145a67525f5e6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/official_driver.py",
+      "bytes": 15844,
+      "source_bytes": 15844,
+      "source_sha256": "ea5110cad95b850eec3d4420d5cfed7b8a00501627fae7abc25ba8433f3be3f8",
+      "sha256": "ea5110cad95b850eec3d4420d5cfed7b8a00501627fae7abc25ba8433f3be3f8",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/run.cmd",
+      "bytes": 149,
+      "source_bytes": 149,
+      "source_sha256": "d836f503b8451061315e979d9deffa170a4cbff526cd8e0012d403b2d9b72832",
+      "sha256": "d836f503b8451061315e979d9deffa170a4cbff526cd8e0012d403b2d9b72832",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/run.sh",
+      "bytes": 452,
+      "source_bytes": 452,
+      "source_sha256": "3b9920c13b4557f2b26d50cb3e620a7a9a2d446ac013108c049c86f0698e5f98",
+      "sha256": "3b9920c13b4557f2b26d50cb3e620a7a9a2d446ac013108c049c86f0698e5f98",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/tests/test_official_driver.py",
+      "bytes": 7780,
+      "source_bytes": 7780,
+      "source_sha256": "0c9995d10b9b0b0f7ad60ac812bba5c7a30843fb7e52da1ac52dd73664a3d6cf",
+      "sha256": "0c9995d10b9b0b0f7ad60ac812bba5c7a30843fb7e52da1ac52dd73664a3d6cf",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/tests/test_verifier.py",
+      "bytes": 7440,
+      "source_bytes": 7440,
+      "source_sha256": "1d43ffcb299f1a4b8f214bb823527100f37d0af13ac17ec85625a0536daf1083",
+      "sha256": "1d43ffcb299f1a4b8f214bb823527100f37d0af13ac17ec85625a0536daf1083",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/invoice-verifier/启动本地验真.command",
+      "bytes": 117,
+      "source_bytes": 117,
+      "source_sha256": "64818d0f350f4f4ba800d948affc637e9f95913fd1898319f7da6d50f7daa7b2",
+      "sha256": "64818d0f350f4f4ba800d948affc637e9f95913fd1898319f7da6d50f7daa7b2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/NATIVE_LAYOUT_RESULTS.md",
+      "bytes": 6699,
+      "source_bytes": 6699,
+      "source_sha256": "46c0ccc143b5eb7c30d19bec9e319f5bac52ba7de267794afceb5ef22b61e8a5",
+      "sha256": "46c0ccc143b5eb7c30d19bec9e319f5bac52ba7de267794afceb5ef22b61e8a5",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/README.md",
+      "bytes": 11456,
+      "source_bytes": 11456,
+      "source_sha256": "36455ed8bdf795bed8ccb752422c46bb8ffcd7b2b7b4571b489cef6e78156473",
+      "sha256": "36455ed8bdf795bed8ccb752422c46bb8ffcd7b2b7b4571b489cef6e78156473",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/RESULTS.md",
+      "bytes": 8206,
+      "source_bytes": 8206,
+      "source_sha256": "1c6ae783ec608d3d0de3961dd0c93cbae2e45fe3ffcc2a7a8164869ca0e0a0ef",
+      "sha256": "1c6ae783ec608d3d0de3961dd0c93cbae2e45fe3ffcc2a7a8164869ca0e0a0ef",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/accelerator_guard.py",
+      "bytes": 2969,
+      "source_bytes": 2988,
+      "source_sha256": "8a85581f1524afeef8dd74d91695b6df677468a6fcd45067bb1cf543658efafa",
+      "sha256": "3ebcbba28f7aa4585a174be6ee9e917736a8ce6b2eb14093c256526fcaf1a7c4",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/compact_ctc.py",
+      "bytes": 2830,
+      "source_bytes": 2830,
+      "source_sha256": "15feefca93505a9c3000c20b0f872f54733b7842200a2d90a0fff4daa65bbc95",
+      "sha256": "15feefca93505a9c3000c20b0f872f54733b7842200a2d90a0fff4daa65bbc95",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/experiment.py",
+      "bytes": 29353,
+      "source_bytes": 29372,
+      "source_sha256": "aa7a59852fc494f5ef364a0f1ba3a41c95bdbd89c45610aa8fed530b486139d8",
+      "sha256": "b8fc9a6c739207c7214b82169dda17a4b25d8bc4eda433c1559c9bd4aab41434",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/metal_row_norm.py",
+      "bytes": 2015,
+      "source_bytes": 2015,
+      "source_sha256": "8fca11a0e5c9eacd5cf3fa99ff8db782fa87a1d60b9ba0e66fc747a2fb7be216",
+      "sha256": "8fca11a0e5c9eacd5cf3fa99ff8db782fa87a1d60b9ba0e66fc747a2fb7be216",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/native_layout_probe.py",
+      "bytes": 16761,
+      "source_bytes": 16780,
+      "source_sha256": "eec2acb82b9e6b91b7529eba6630b52692984f6f885e4d7ffd1f159167420aa6",
+      "sha256": "8edff280aefc1e002e025926dc73f4b250ae4aea5625dbb5cafbdf489a66e2d1",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/row_norm.metal",
+      "bytes": 5454,
+      "source_bytes": 5454,
+      "source_sha256": "088c309eba7bf2d7c24e18d40ce5e44e656b3093bb62276136326d4e8c54c931",
+      "sha256": "088c309eba7bf2d7c24e18d40ce5e44e656b3093bb62276136326d4e8c54c931",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/run_after_training.py",
+      "bytes": 3164,
+      "source_bytes": 3164,
+      "source_sha256": "aa7773ea99b41928d63051c7ea02be7f2bde296d573e0db67fa8cec98c980db4",
+      "sha256": "aa7773ea99b41928d63051c7ea02be7f2bde296d573e0db67fa8cec98c980db4",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/tests/test_compact_ctc.py",
+      "bytes": 4313,
+      "source_bytes": 4313,
+      "source_sha256": "a75a40321925b8d15a7106fed04904ccbbbbc040b9f43a55107fcad97b8205d2",
+      "sha256": "a75a40321925b8d15a7106fed04904ccbbbbc040b9f43a55107fcad97b8205d2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/tests/test_experiment.py",
+      "bytes": 3861,
+      "source_bytes": 3861,
+      "source_sha256": "b577b5cd57c885fd60faff818aa1551b4180b8ea85770e35a6a597d5f9606544",
+      "sha256": "b577b5cd57c885fd60faff818aa1551b4180b8ea85770e35a6a597d5f9606544",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/tests/test_metal_row_norm.py",
+      "bytes": 6086,
+      "source_bytes": 6086,
+      "source_sha256": "8d6f17ef457d598f452eededf33d897866c9b004a0eb051c480f941043b8547b",
+      "sha256": "8d6f17ef457d598f452eededf33d897866c9b004a0eb051c480f941043b8547b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/tests/test_native_layout_probe.py",
+      "bytes": 3139,
+      "source_bytes": 3139,
+      "source_sha256": "b589a81215084d46658f6da157a98d415e9ed6546ff39db09e61e7828b37b0c6",
+      "sha256": "b589a81215084d46658f6da157a98d415e9ed6546ff39db09e61e7828b37b0c6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/macos-acceleration/tests/test_training_isolation.py",
+      "bytes": 2676,
+      "source_bytes": 2676,
+      "source_sha256": "da5db86f9bfc14969ed2c551e21ce0a4b61246b06ca438fe1e9f5be7d56e3924",
+      "sha256": "da5db86f9bfc14969ed2c551e21ce0a4b61246b06ca438fe1e9f5be7d56e3924",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/reports/accuracy-goal/source-snapshots/mps-before-resume-review/ctc_tokens.py",
+      "bytes": 1025,
+      "source_bytes": 1025,
+      "source_sha256": "d5ea56f123bf54aa9c2a4e182303749bc4da328907ecd86e8df1c2292f78f5a7",
+      "sha256": "d5ea56f123bf54aa9c2a4e182303749bc4da328907ecd86e8df1c2292f78f5a7",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/accuracy-goal/source-snapshots/mps-before-resume-review/evaluation_data.py",
+      "bytes": 1313,
+      "source_bytes": 1313,
+      "source_sha256": "fb724cd70d5485fabd922f493a081c940ef7053c2ef71061056d7f22da335d14",
+      "sha256": "fb724cd70d5485fabd922f493a081c940ef7053c2ef71061056d7f22da335d14",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/accuracy-goal/source-snapshots/mps-before-resume-review/identity.py",
+      "bytes": 1380,
+      "source_bytes": 1380,
+      "source_sha256": "852c113f0a12fc41698bea8fb1fb8f9f71c0cbd2d7f9077181269b91416a60dc",
+      "sha256": "852c113f0a12fc41698bea8fb1fb8f9f71c0cbd2d7f9077181269b91416a60dc",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/accuracy-goal/source-snapshots/mps-before-resume-review/mps_ocr.py",
+      "bytes": 3308,
+      "source_bytes": 3308,
+      "source_sha256": "bb13088fd458aedcd434decd4b92502059c5eea23092a1ba8943fa720b6865ca",
+      "sha256": "bb13088fd458aedcd434decd4b92502059c5eea23092a1ba8943fa720b6865ca",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/accuracy-goal/source-snapshots/mps-before-resume-review/mps_train.py",
+      "bytes": 8192,
+      "source_bytes": 8192,
+      "source_sha256": "eb1f59d7eac3067943bb1dce309090ee08fbd5c5de3530e6e776df915bdbb79b",
+      "sha256": "eb1f59d7eac3067943bb1dce309090ee08fbd5c5de3530e6e776df915bdbb79b",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/annotation-navigation-fix-20261201/before-annotate.py",
+      "bytes": 5297,
+      "source_bytes": 5297,
+      "source_sha256": "4e59df7f8367b0f44465f4501d4aab604666cb0b068e21014acb9e4b5630dc24",
+      "sha256": "4e59df7f8367b0f44465f4501d4aab604666cb0b068e21014acb9e4b5630dc24",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/auto-review-v1/annotate.before.py",
+      "bytes": 7975,
+      "source_bytes": 7975,
+      "source_sha256": "5828ca5c7f9f21375755bfa0e600745dd62e87c8d6d6205e7c15f7f4ee589207",
+      "sha256": "5828ca5c7f9f21375755bfa0e600745dd62e87c8d6d6205e7c15f7f4ee589207",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-30-second-20261203-225549/before/scripts/collect_overnight.py",
+      "bytes": 17654,
+      "source_bytes": 17665,
+      "source_sha256": "a00652699f2cf52f25b4ce2521c8b4cda4c1160588a90a6c5f3159bb313eb2ee",
+      "sha256": "3bad207b74fe4220cc2e385d078ff586431c45b7331022efe930ea08ed811362",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-30-second-20261203-225549/before/tests/test_collect_overnight.py",
+      "bytes": 12990,
+      "source_bytes": 12990,
+      "source_sha256": "eb595f9a89313f1ccda9398439ca296886e8726bee5db4936d481e5ce0186ad4",
+      "sha256": "eb595f9a89313f1ccda9398439ca296886e8726bee5db4936d481e5ce0186ad4",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/scripts/collect_overnight.py",
+      "bytes": 17659,
+      "source_bytes": 17670,
+      "source_sha256": "18a5b5f914fa530a8e5ffac66ca81f25f9fd2b7a01947d845c3979eda658960a",
+      "sha256": "f0d87a7f6ef449852ad3bfe4056fd268d6679bd6c3b7c32162cb63e0ee56ffd5",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/scripts/collect_real_blind_test.py",
+      "bytes": 28217,
+      "source_bytes": 28217,
+      "source_sha256": "f1a2e1c337edf0543d1ef02311e9d56efd9ce900d0bc6f03486d4c180c79a2e4",
+      "sha256": "f1a2e1c337edf0543d1ef02311e9d56efd9ce900d0bc6f03486d4c180c79a2e4",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/tests/test_collect_overnight.py",
+      "bytes": 15515,
+      "source_bytes": 15515,
+      "source_sha256": "80454510762b266cf628d1f5f917ba6114663b07bb6d100b8d3c0462ffc1fd06",
+      "sha256": "80454510762b266cf628d1f5f917ba6114663b07bb6d100b8d3c0462ffc1fd06",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/collection-stall-diagnosis-20261204-002526/before/tests/test_collect_real_blind_test.py",
+      "bytes": 23964,
+      "source_bytes": 23964,
+      "source_sha256": "aa5a9a51d69e78457fc20cdb91a54513e36d9a71742088861122e2be0eac4200",
+      "sha256": "aa5a9a51d69e78457fc20cdb91a54513e36d9a71742088861122e2be0eac4200",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/fixes/20261130-annotation/annotate.before.py",
+      "bytes": 7707,
+      "source_bytes": 7707,
+      "source_sha256": "dcd5c1a404bcb64bf6ba4e073c517dd5f2a78f1f2cf702576b6b5f8dbba06c96",
+      "sha256": "dcd5c1a404bcb64bf6ba4e073c517dd5f2a78f1f2cf702576b6b5f8dbba06c96",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/assisted-test-review/completed-20261201-v1/audit.py",
+      "bytes": 6855,
+      "source_bytes": 6874,
+      "source_sha256": "03d65d13756af335932c40bf5eb2faa5721287ed1a56383e2a7a5600dd741cca",
+      "sha256": "f47fd1d3ebf243f92c20a1083294e21b5a4674cc6f5bf985ca2fc4227d6bb25f",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/averaging-candidate/averaging_candidate.py",
+      "bytes": 10563,
+      "source_bytes": 10563,
+      "source_sha256": "ab064e3264ff810985d803e5b0e536e782b686c3d90505d4ab2c73f5d4ad766a",
+      "sha256": "ab064e3264ff810985d803e5b0e536e782b686c3d90505d4ab2c73f5d4ad766a",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/averaging-candidate/export_weights_only.py",
+      "bytes": 3411,
+      "source_bytes": 3430,
+      "source_sha256": "f883475985d375ed5aa2d82805912232558ff5a78bebff6ea3b45df273328462",
+      "sha256": "e7d85da83a6ad6ebd2ddbb12a40f1bea155d62820c15a30223056c95f0cbbd7a",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/averaging-candidate/test_averaging_candidate.py",
+      "bytes": 2989,
+      "source_bytes": 2989,
+      "source_sha256": "cb6f23cfc3f85b22fe4fb6d8f7839ff2898dbf9e190cdac1543b240adb71a6f3",
+      "sha256": "cb6f23cfc3f85b22fe4fb6d8f7839ff2898dbf9e190cdac1543b240adb71a6f3",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/averaging-candidate/v2-followup/averaging_candidate_v2.py",
+      "bytes": 13654,
+      "source_bytes": 13654,
+      "source_sha256": "35b0d1b802d511b20f0cb809e1812fc6a2aa92afe5d3060fe204fa66e0a8afe5",
+      "sha256": "35b0d1b802d511b20f0cb809e1812fc6a2aa92afe5d3060fe204fa66e0a8afe5",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/averaging-candidate/v2-followup/test_averaging_candidate_v2.py",
+      "bytes": 4191,
+      "source_bytes": 4191,
+      "source_sha256": "3d948daf21c9fea937dec7c5e70356be2b8362491d0a536aa0356063b5a2a35e",
+      "sha256": "3d948daf21c9fea937dec7c5e70356be2b8362491d0a536aa0356063b5a2a35e",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/averaging-candidate/v2-followup/verify_existing_pair.py",
+      "bytes": 2554,
+      "source_bytes": 2554,
+      "source_sha256": "2addbb82ccccc7aadb7e47ca0b424c53a05f9db62da1ede1f967df0724eb73b2",
+      "sha256": "2addbb82ccccc7aadb7e47ca0b424c53a05f9db62da1ede1f967df0724eb73b2",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/balanced-replay/assemble_balanced.py",
+      "bytes": 6908,
+      "source_bytes": 6927,
+      "source_sha256": "a44792ecd9a86dd036f146277023b638719ec470d2ebfaf8367df4f75a9cf5de",
+      "sha256": "5bfd1ee4ee0f66f1feb7a3fdbe320ca400b8e3c85891a6e993f9d66f11c29e23",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/balanced-replay/verify_balanced.py",
+      "bytes": 6432,
+      "source_bytes": 6451,
+      "source_sha256": "2dad440e1493edfe6ea1f1ac8d84d8c806af1d06fb2cebb6c25bdccb69ba857e",
+      "sha256": "43bb4b30be9b6059150b256dd630b336d3b9ea5fc8b9ff43a39432fc1c6be9c8",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/data-audit/audit.py",
+      "bytes": 9080,
+      "source_bytes": 9080,
+      "source_sha256": "88c1a99c371ab25e313879078200e4d960f42b384eb2f273ddd54a757878e6fe",
+      "sha256": "88c1a99c371ab25e313879078200e4d960f42b384eb2f273ddd54a757878e6fe",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/data-audit/color-evidence.py",
+      "bytes": 2171,
+      "source_bytes": 2171,
+      "source_sha256": "2f72caa2db72d91a2c3e2e16bcde321871afaf8a084bd2f5270a8deada8972d2",
+      "sha256": "2f72caa2db72d91a2c3e2e16bcde321871afaf8a084bd2f5270a8deada8972d2",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/ensemble-probability-control-v1/certified_average.py",
+      "bytes": 2285,
+      "source_bytes": 2285,
+      "source_sha256": "2d79fef313a64b9bd5eb2324cc9649e57f8a9cf3d5574173595f6df59f64d616",
+      "sha256": "2d79fef313a64b9bd5eb2324cc9649e57f8a9cf3d5574173595f6df59f64d616",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/ensemble-probability-control-v1/run_control.py",
+      "bytes": 6768,
+      "source_bytes": 6787,
+      "source_sha256": "75fee01ad558cfe97d24603eb3760e68379642819e65dca9492539a45e3592b8",
+      "sha256": "7e85034a1642a512ee343a9ba674b6d2338ab5b8449a31a0b363767f9d701ad8",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/ensemble-probability-control-v1/test_certified_average.py",
+      "bytes": 2292,
+      "source_bytes": 2292,
+      "source_sha256": "be46c0192a1de9796371ce44cff367230e4d724104af3b636c23af07b2407d37",
+      "sha256": "be46c0192a1de9796371ce44cff367230e4d724104af3b636c23af07b2407d37",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/foreground-all-cpu-control-v1/foreground.py",
+      "bytes": 584,
+      "source_bytes": 584,
+      "source_sha256": "971d82991ba5cbcc1abf65c4b17d692e66945a4ac83ed2f8bc09aa920ef977e9",
+      "sha256": "971d82991ba5cbcc1abf65c4b17d692e66945a4ac83ed2f8bc09aa920ef977e9",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/foreground-all-cpu-control-v1/run_probe.py",
+      "bytes": 6737,
+      "source_bytes": 6756,
+      "source_sha256": "0654671f6df7c67dbd5d51f206216918dcd96017485667249efabfb2d07dae35",
+      "sha256": "50a2755a1c873a790fcd1c8a3f9dd8f815b75fa36b6bea740b60be540f2710c8",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/foreground-all-cpu-control-v1/test_foreground.py",
+      "bytes": 961,
+      "source_bytes": 961,
+      "source_sha256": "c9ef244a6a2f4682e2aa6957b6144c8f7f47a0717c1c54ac879a0045c6483241",
+      "sha256": "c9ef244a6a2f4682e2aa6957b6144c8f7f47a0717c1c54ac879a0045c6483241",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/monitor_cached_validation.py",
+      "bytes": 2141,
+      "source_bytes": 2141,
+      "source_sha256": "dcbbed84933dcaa010fb4d56d3c4c3f1cfbc175a7b6f93f15b4cb98ddbdeea16",
+      "sha256": "dcbbed84933dcaa010fb4d56d3c4c3f1cfbc175a7b6f93f15b4cb98ddbdeea16",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/novice-report-20261202-v1/build_report.py",
+      "bytes": 13505,
+      "source_bytes": 13505,
+      "source_sha256": "29f2bdc64cc6cf35f238b54b03a1f38dcb5a94ac9e211d58f26a3d844d878aeb",
+      "sha256": "29f2bdc64cc6cf35f238b54b03a1f38dcb5a94ac9e211d58f26a3d844d878aeb",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/novice-report-20261202-v1/close-existing-trial.py",
+      "bytes": 4735,
+      "source_bytes": 4789,
+      "source_sha256": "31d5fb903eefe176797e7de1d23285e5ba81499c5d325db7b8e5b99d40254970",
+      "sha256": "b63692d7ed7e96250d79f4dc87af5fce7c396d63ab454b4b940fa7cab1bad0ab",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/novice-report-20261202-v1/run-closure-evaluation.py",
+      "bytes": 823,
+      "source_bytes": 823,
+      "source_sha256": "774c66daa15ddf084d9343288d4d611ce5541c961a870d7b63d7f5282ddbad66",
+      "sha256": "774c66daa15ddf084d9343288d4d611ce5541c961a870d7b63d7f5282ddbad66",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/overnight-capture-v1/collect_overnight-before-dom-diagnostics.py",
+      "bytes": 15414,
+      "source_bytes": 15425,
+      "source_sha256": "23606f3a348a3da1431c5ce0ec37d9919b436ca90ad1c322b696b4ba4449d308",
+      "sha256": "0ef2fc79d6eafe2a17cf735e122906f9054df1aeebc63f443f9842edaa311d59",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/overnight-capture-v1/collect_overnight-before-pacing-fix.py",
+      "bytes": 14226,
+      "source_bytes": 14237,
+      "source_sha256": "45ecc0d7bb19885d617385716ff02a056307a3a55f8bca9ba3c3b35da8351b8f",
+      "sha256": "d94ea0b781143f30208f1eed376b5bc2b428e2f6fcdc374dee27222c2754a393",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/overnight-capture-v1/collect_real_blind_test-before-headless.py",
+      "bytes": 28161,
+      "source_bytes": 28161,
+      "source_sha256": "6d18431ad4eefa75b588b526633bab1d4ddf68cd94710ee94055b9fb7d89ac6a",
+      "sha256": "6d18431ad4eefa75b588b526633bab1d4ddf68cd94710ee94055b9fb7d89ac6a",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/overnight-capture-v1/review/pacing_review_probes.py",
+      "bytes": 8037,
+      "source_bytes": 8037,
+      "source_sha256": "262e2ca0bbccc78ee5739fc6a74c6c4cd6c6613285a8513d08e12cf1d4a9c01e",
+      "sha256": "262e2ca0bbccc78ee5739fc6a74c6c4cd6c6613285a8513d08e12cf1d4a9c01e",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/overnight-capture-v1/review/review_probes.py",
+      "bytes": 6403,
+      "source_bytes": 6403,
+      "source_sha256": "92fff3c5e0156e3fb824b82701786ef1e83436cd929034c706b87f1ecce6a812",
+      "sha256": "92fff3c5e0156e3fb824b82701786ef1e83436cd929034c706b87f1ecce6a812",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/relocate-completed-legacy-runs-v1.py",
+      "bytes": 2495,
+      "source_bytes": 2506,
+      "source_sha256": "fe184729f96bc858e9f5e3fd6978385bed5f1188e25d029ea12d1cdd70fbc332",
+      "sha256": "6174feef7ce5ec757f3a6b9cff75b985759dc5b67084283c42c501eb4611f20b",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/supplemental-tests/build_supplemental_synthetic_test.v1-frozen.py",
+      "bytes": 13222,
+      "source_bytes": 13222,
+      "source_sha256": "02e9fe3b6b7466213cbc38715d0ca844700d5b4676fb1c6e25914ddde39d4299",
+      "sha256": "02e9fe3b6b7466213cbc38715d0ca844700d5b4676fb1c6e25914ddde39d4299",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/supplemental-tests/generated-3000-canonical-v2/audit_correction.py",
+      "bytes": 5056,
+      "source_bytes": 5056,
+      "source_sha256": "41846afcb862df2ec1c3ecc7c1e6b3055c7715f5e5f215d2478a439602d368cd",
+      "sha256": "41846afcb862df2ec1c3ecc7c1e6b3055c7715f5e5f215d2478a439602d368cd",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/supplemental-tests/generated-3000/audit_output.py",
+      "bytes": 7032,
+      "source_bytes": 7032,
+      "source_sha256": "2bb4925ee642d1dd2575cc71c2b07760327a84b1ca09f38982c594ff03cd27ae",
+      "sha256": "2bb4925ee642d1dd2575cc71c2b07760327a84b1ca09f38982c594ff03cd27ae",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/synthetic-black-chinese4/audit_output.py",
+      "bytes": 4771,
+      "source_bytes": 4771,
+      "source_sha256": "786589f3049c39c5f6c625170db1a7beff7abab203169be59e9f1cfa07661ac9",
+      "sha256": "786589f3049c39c5f6c625170db1a7beff7abab203169be59e9f1cfa07661ac9",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/train-calibration-exclusion-v1.py",
+      "bytes": 6422,
+      "source_bytes": 6441,
+      "source_sha256": "4b9e902838eb87359d123c06a900ce66b3d7f4586098770a52e4665f0967e6b1",
+      "sha256": "61da9b770b066d83f2c0eaece5f3528a220dd9dc75425cbce7f62216d909b54d",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/tta-singlepixel-control/relocate_evidence.py",
+      "bytes": 2700,
+      "source_bytes": 2719,
+      "source_sha256": "91bdb3c9d9f1ff1997d859474653fbf8e3c237970e2772920602a09408695281",
+      "sha256": "453331da05dea58e84e71fc911bcd3f973dabe33952502a3a5d59d169b3942fc",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/tta-singlepixel-control/run_control.py",
+      "bytes": 11412,
+      "source_bytes": 11431,
+      "source_sha256": "ed79e6d5fc981a0b42ec36ba61bc67ceec4161b94434fec929772ddff1bd29b4",
+      "sha256": "a4886481e6f9dc56cba3c6685468439f2c222dbf0eddc671f7559f13ae0c502e",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/tta-singlepixel-control/verify_evidence.py",
+      "bytes": 3660,
+      "source_bytes": 3660,
+      "source_sha256": "5304b6fbf39614b6a4dfa2ee572b91c2b27270b9c6403aa020d585d84c43c781",
+      "sha256": "5304b6fbf39614b6a4dfa2ee572b91c2b27270b9c6403aa020d585d84c43c781",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/v6-balanced-replay-v1/run_pipeline.py",
+      "bytes": 2781,
+      "source_bytes": 2773,
+      "source_sha256": "b9c2a227422133c9f85b7ce8d4edaead2829803bc41132c5b1a1d28194e8e72a",
+      "sha256": "1fce27dbdbc06a9cb5697d19bbbe6758f014f23b8238af1d0a8f8a37a2d0a38b",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/v6-cpu-domain-probe/v6_cpu_domain_probe.py",
+      "bytes": 16561,
+      "source_bytes": 16545,
+      "source_sha256": "94dc6e32ed46636fbb652984c10d6b97cf14e1b6b1979cec19b190fc118a5876",
+      "sha256": "7c7ad40a8356ed6db5ce3a5b28a109356a51c3f9f1b8ea9e51ee84f8cdcaf43d",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/v6-mps-mask-trial-v1/serial_launcher.py",
+      "bytes": 3181,
+      "source_bytes": 3173,
+      "source_sha256": "495c32f87bf4f429a1c3a19f8432804bff94a3c5ff47163053407ed6c968a7a7",
+      "sha256": "0b1a1a88563d8dcbb6a58eef782f4c51d85b13ad4ff611bc125b664cd6bf9160",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/weighted-replay-real5/assemble_real5.py",
+      "bytes": 4710,
+      "source_bytes": 4729,
+      "source_sha256": "f7a7b2fb678ca30ae29dc24a724dd792430fae40a11fb98c27cf0eb58ef1d63c",
+      "sha256": "c91dff2869d8d2e9a4ebfcea0d41609cdac5b98ee68796c7fcf0c2a9ac97ec3b",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/full-data-goal-20261201/weighted-replay-real5/verify_real5.py",
+      "bytes": 4441,
+      "source_bytes": 4460,
+      "source_sha256": "25bc41d3ec1a361b3650109ed009da86821a8584abaabc2066bdeb52bf337d32",
+      "sha256": "e44da0765eddfeae3318f116de88c73d3995b5aac3c854cb031112e2f16571fb",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/data-audit/source-code/prepare_reviewed3291.py",
+      "bytes": 17205,
+      "source_bytes": 17224,
+      "source_sha256": "26f3ef76669c1e36476ed7e97e199af8f1f24d5d0296697a9a83a41000fe2ce4",
+      "sha256": "1067cf0f1af2ab59e6dbb831add8aa23367ded68f8f1ec9e5e705f65d748ed5a",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/data-audit/source-code/test_prepare_reviewed3291.py",
+      "bytes": 5885,
+      "source_bytes": 5885,
+      "source_sha256": "58e632788ba3e9919048d6a98e4e5aaa4f34462a9795409389d2ec3bcadef966",
+      "sha256": "58e632788ba3e9919048d6a98e4e5aaa4f34462a9795409389d2ec3bcadef966",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/decoder-controls-epoch002-v1/cpu_decode_entry.py",
+      "bytes": 384,
+      "source_bytes": 384,
+      "source_sha256": "fbca92411ffdcb333d8fc0c63e64039a32233e3c23dbc495b50dc711257f8c47",
+      "sha256": "fbca92411ffdcb333d8fc0c63e64039a32233e3c23dbc495b50dc711257f8c47",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/decoder-controls-epoch002-v1/run_controls.py",
+      "bytes": 4864,
+      "source_bytes": 4883,
+      "source_sha256": "f200303b92749a876ff7a3ea024d36913929484a0efd4dcea7122e21f9bed5af",
+      "sha256": "cc14aa2811ea37446a82b6af53cd8abd96c233c085122d631742f96ce89d4e8e",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/evaluate-average-controls.py",
+      "bytes": 4384,
+      "source_bytes": 4384,
+      "source_sha256": "0e0be0901fe21bacb58fda411ae1ce9b73eb3e5b5a25f986fbb7ef61148f9d26",
+      "sha256": "0e0be0901fe21bacb58fda411ae1ce9b73eb3e5b5a25f986fbb7ef61148f9d26",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/evaluate-finished-checkpoints.py",
+      "bytes": 5669,
+      "source_bytes": 5688,
+      "source_sha256": "654f87e0e0a4b81e874860f40ab8693005534f77c7490e24e410c5c89814f445",
+      "sha256": "56c803621b3793dc594008b07a12fd505234dfc1039b0ac8cfe87b4feca986a8",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/finalize-selected-model.py",
+      "bytes": 6835,
+      "source_bytes": 6854,
+      "source_sha256": "0d5afc2a272684925dc04a59d4d2f6d699ee7e79dc364a3bcca10b4493b3f4b6",
+      "sha256": "cae85530f0ecc8b9287148bbb0a98f40ccf8e3a6a1bddad2568119750f5bc86f",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/macos-acceleration/implementation-manifest.json",
+      "bytes": 1606,
+      "source_bytes": 1885,
+      "source_sha256": "9d7e2402e1a124c8d131968a2e89da1ba88efe7f3b1d4e62ae647f8bb6a71273",
+      "sha256": "856e4f5affda2212e002bb77a3b2d8f98825843bd6a79838531ae6bc1c56f8e7",
+      "transformations": [
+        "source-hash-version-projection"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/model-card-final-v1/build_cards.py",
+      "bytes": 23945,
+      "source_bytes": 23945,
+      "source_sha256": "c7db5c65cfbff2a9e2778173de65737c8cde0b460bd3b93733fb9dbf8ef94774",
+      "sha256": "c7db5c65cfbff2a9e2778173de65737c8cde0b460bd3b93733fb9dbf8ef94774",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/build_audit.py",
+      "bytes": 14877,
+      "source_bytes": 14877,
+      "source_sha256": "b5fd0dd45f8af4b28ed04f34476d12e6c43493ab9386231789fc604156c9585f",
+      "sha256": "b5fd0dd45f8af4b28ed04f34476d12e6c43493ab9386231789fc604156c9585f",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/stage/complete_unindexed_delta.py",
+      "bytes": 3844,
+      "source_bytes": 3863,
+      "source_sha256": "49ec7e1ec954fbc1d7a157cc780a4a72d41d66554a5839ca0975746c7bca5d8a",
+      "sha256": "bf8330f2427a60ec6d578df0a8bf64f5c95693a98382836fe9a54b774a7245e9",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/stage/finalize_package.py",
+      "bytes": 3477,
+      "source_bytes": 3496,
+      "source_sha256": "e0a275491e82e5df3b681698fdc2b0d04571ce0d817812d0e024e7a221c668bb",
+      "sha256": "0e37f2e365c4e8996f8c8612c1e7a6c95fbf1cddb5de5dff0576ae9fc19ccbe5",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/stage/imagefolder_semantics_v2_smoke.py",
+      "bytes": 2736,
+      "source_bytes": 2755,
+      "source_sha256": "ece7c947d430406ae8f0d1b0a2fa1dda58d20e56891c7df0216f78d2c741a352",
+      "sha256": "b4b68a0538ac7efe32f1a105caec19a08cc37114d286b0848cb5e4a9db070b76",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/stage/imagefolder_smoke.py",
+      "bytes": 1497,
+      "source_bytes": 1516,
+      "source_sha256": "1307180bd877d93836f12dec231cec85d0cb9e5ae49e0b066943b0937b032dd6",
+      "sha256": "e8148b5a39a83b8103df792d7919d811a3845b1ac6cb1006399f9a0fc8226524",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/stage/reproject_semantics_v2.py",
+      "bytes": 9679,
+      "source_bytes": 9717,
+      "source_sha256": "aa7abaa1c1ee152a9a27ecda307d1ff76a02f5d36692073346f942c8b80c652e",
+      "sha256": "451dcb16682581bc34394b816d2629cd0c152236d0a242a882c9b7aa40aea0b3",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/stage/seal_semantics_v2.py",
+      "bytes": 5349,
+      "source_bytes": 5368,
+      "source_sha256": "f8cd3067ea4fedc2be8a1074a38a0aa59d9df562b3a999db45cfe6de7bda10ff",
+      "sha256": "d60dce98f9a845183514412187d932ad9f0758289312ce5448d8b3bc72ae7b74",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/stage_card_fragment.py",
+      "bytes": 18221,
+      "source_bytes": 18221,
+      "source_sha256": "627fcd2ebaf68133216e86f8d3894fa31a4b7c1d7606d724684f1ec3908522b0",
+      "sha256": "627fcd2ebaf68133216e86f8d3894fa31a4b7c1d7606d724684f1ec3908522b0",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/transport/complete_transport_v2_readmes.py",
+      "bytes": 4937,
+      "source_bytes": 4956,
+      "source_sha256": "4ebcf8afdd64718712b8a5f276bb12f501f69e7a7ed7f5c69d5c6defcac61476",
+      "sha256": "2608d38235f4bf66c4d8026ff535a67e64ca0c2ca69ecaf9bf29876e4a755be8",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/publication-audit/transport/prepare_transport_v2.py",
+      "bytes": 4393,
+      "source_bytes": 4431,
+      "source_sha256": "224c0ce1e7655d21c4fd8685dfbc287e8aedd733055060d16bc792f673d335a1",
+      "sha256": "43c6a37112beb91c94b5b3a29e2107d6d335b9aa3df23594e856235305df460e",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/run-first-training.py",
+      "bytes": 1336,
+      "source_bytes": 1336,
+      "source_sha256": "4434cad7749c12df2c3d1575057c69693bf6547c30c961d4aa147fd525e9da73",
+      "sha256": "4434cad7749c12df2c3d1575057c69693bf6547c30c961d4aa147fd525e9da73",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/upload-dataset-correction-v2.py",
+      "bytes": 5828,
+      "source_bytes": 5847,
+      "source_sha256": "18905c790fc44fbd6ff4b9d53a31d53b975dbd48da6d861b276065df20a6fcf8",
+      "sha256": "6364b59baa6de54b5e6ee9d7195c57d7f40e2978ad012b0b4e7c7ac2ca833dbc",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/upload-dataset-transport.py",
+      "bytes": 5705,
+      "source_bytes": 5724,
+      "source_sha256": "f4576759e4d58d408433a4c92a84538b1f4bb068c67bd5be3209985563044070",
+      "sha256": "b7e49d5e91bbd30ee4efb83ecb0d9e6b2e836c7bb96aeeacec61c83c5d4d4a65",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/upload-historical-models.py",
+      "bytes": 5855,
+      "source_bytes": 5893,
+      "source_sha256": "3955cb79e76c973cbf590bc5550b7037fac91b052b157acf56f990bad7b4c4ab",
+      "sha256": "37434e34076cf27874c76e3057266f623cea1ba602ef593c63e8e8cf70b67a56",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/upload-history-models-v2.py",
+      "bytes": 5454,
+      "source_bytes": 5473,
+      "source_sha256": "4c9b133c5a004fd98dc9bd6748ce858784f70e9a03e53cca04b6ead826b14fc3",
+      "sha256": "2251dc1bf1200a10de908553901025e8912b787209cfd5bbd6d5444ff952306d",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/new3291-20261206/upload-standard-model-v1.py",
+      "bytes": 3159,
+      "source_bytes": 3178,
+      "source_sha256": "fccafa763cff488767e276778cd8da2ad5984b4648a68315e9bcde881ca2656c",
+      "sha256": "60a872b60dfbd4d65e5118a4a8db08bb23b26479bb95a4b5be8877c61255682c",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/real-20261201/launch.before.py",
+      "bytes": 7005,
+      "source_bytes": 7005,
+      "source_sha256": "1fc88c97e2d568f02d4e0e9d58de274a766f2ac48bf4e2e7d178b0c80067d533",
+      "sha256": "1fc88c97e2d568f02d4e0e9d58de274a766f2ac48bf4e2e7d178b0c80067d533",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/source-tree-complete.json",
+      "bytes": 406875,
+      "source_bytes": 746118,
+      "source_sha256": "151415c77dbacaa9609c1e1dab3a960c543fe6acc1915d03eb937b79f9ea17f4",
+      "sha256": "85f26df6659a040d6c008b1f591abe49f03fb5140d43415b730c06334f224798",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/original/src/helper/download_captcha.py",
+      "bytes": 9095,
+      "source_bytes": 9095,
+      "source_sha256": "036a17f24244b4e46ea3c04a5c2ecc8ad2c6dc0de5dce29df6f8f5ba4da60fdf",
+      "sha256": "036a17f24244b4e46ea3c04a5c2ecc8ad2c6dc0de5dce29df6f8f5ba4da60fdf",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/original/tests/test_download_captcha.py",
+      "bytes": 10418,
+      "source_bytes": 10418,
+      "source_sha256": "a6a7f69c4467fd0e00356effac68ecb1a0b6d9d0b60bdea445fe544be77acdb7",
+      "sha256": "a6a7f69c4467fd0e00356effac68ecb1a0b6d9d0b60bdea445fe544be77acdb7",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/adaptation.py",
+      "bytes": 550,
+      "source_bytes": 550,
+      "source_sha256": "d683800785c2fa55305df0c8dee3501ab4b3f99a45b5dc2b4ca1b02151498a43",
+      "sha256": "d683800785c2fa55305df0c8dee3501ab4b3f99a45b5dc2b4ca1b02151498a43",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/annotate.py",
+      "bytes": 5124,
+      "source_bytes": 5124,
+      "source_sha256": "40ab28a1e62698cb617bf26f4b7786158ab16f196fec31a05610ecb9d791acaa",
+      "sha256": "40ab28a1e62698cb617bf26f4b7786158ab16f196fec31a05610ecb9d791acaa",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/asset_registry.py",
+      "bytes": 8995,
+      "source_bytes": 8995,
+      "source_sha256": "81a6923418e63402f42c24ccd2eff1eaabd3ef629be31a763e794c0eb4aa4893",
+      "sha256": "81a6923418e63402f42c24ccd2eff1eaabd3ef629be31a763e794c0eb4aa4893",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/audit_real_run.py",
+      "bytes": 2591,
+      "source_bytes": 2591,
+      "source_sha256": "b75e9bf1e084f7da8317cfc65e7a37848dd9cce151f1ddb45a816327197cf2b4",
+      "sha256": "b75e9bf1e084f7da8317cfc65e7a37848dd9cce151f1ddb45a816327197cf2b4",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/backup.py",
+      "bytes": 9357,
+      "source_bytes": 9360,
+      "source_sha256": "50f76166bea5fb25efdc9bd196343b046227a263d13060bd73c6ab2ff38d788c",
+      "sha256": "be1d258db9a73fa645d46915c78cf35f99a064bfd38054fa27cbaf1b83fd786e",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/build_accuracy_report.py",
+      "bytes": 60580,
+      "source_bytes": 60637,
+      "source_sha256": "da9365520c8b450bc134ebdf8b9b3400c32c9749c46c704637749e02eaee8496",
+      "sha256": "ee5c9fc740e99b6dc15c856d76304a3481cb8057c811edb621b59ab95d687835",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/check_export.py",
+      "bytes": 1931,
+      "source_bytes": 1931,
+      "source_sha256": "fab2ad615d28d58775a4ffb7da165d4a5822ad0629adc5efa3494a01f206df0b",
+      "sha256": "fab2ad615d28d58775a4ffb7da165d4a5822ad0629adc5efa3494a01f206df0b",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/check_mps_backend.py",
+      "bytes": 1816,
+      "source_bytes": 1816,
+      "source_sha256": "25831d1de2810446689fbddf197600989e7be6f19ce61605b0c4f0ff2fa22286",
+      "sha256": "25831d1de2810446689fbddf197600989e7be6f19ce61605b0c4f0ff2fa22286",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/check_training_operators.py",
+      "bytes": 3136,
+      "source_bytes": 3136,
+      "source_sha256": "ff109455920cb742d2a83974a9a8d76bced4e0de504042b97f6efb0be6e9e89b",
+      "sha256": "ff109455920cb742d2a83974a9a8d76bced4e0de504042b97f6efb0be6e9e89b",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_batch.py",
+      "bytes": 6625,
+      "source_bytes": 6625,
+      "source_sha256": "241f8a4ef8819e97af53d1f4a702dd5f691f461559c0d115f514f7b1c463bfda",
+      "sha256": "241f8a4ef8819e97af53d1f4a702dd5f691f461559c0d115f514f7b1c463bfda",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_candidate_plan.py",
+      "bytes": 7768,
+      "source_bytes": 7787,
+      "source_sha256": "85178b554211c486b7d360d62fc14c8b540b9d5f376f465099ac996e9e78c44d",
+      "sha256": "1589c3e2c6e68080edd556b8f56724e29bc3f98b8ab9609f84e5089476327391",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_error_analysis.py",
+      "bytes": 5483,
+      "source_bytes": 5483,
+      "source_sha256": "5959c0632eba596e7e177879f8ea7b6c839ce88e9f89728a4c4d337ae553aace",
+      "sha256": "5959c0632eba596e7e177879f8ea7b6c839ce88e9f89728a4c4d337ae553aace",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_fusion.py",
+      "bytes": 2314,
+      "source_bytes": 2314,
+      "source_sha256": "ba8d5da60c66919ecacb1104cb76b5ea2c9b2b3c60c4d9cfd667fbffe3f53ab0",
+      "sha256": "ba8d5da60c66919ecacb1104cb76b5ea2c9b2b3c60c4d9cfd667fbffe3f53ab0",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_generic.py",
+      "bytes": 10425,
+      "source_bytes": 10425,
+      "source_sha256": "5824bbe4a3b029d4a987aabce168fccf8d882eb575667a1b218bc975151eb067",
+      "sha256": "5824bbe4a3b029d4a987aabce168fccf8d882eb575667a1b218bc975151eb067",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_localize.py",
+      "bytes": 3292,
+      "source_bytes": 3292,
+      "source_sha256": "7f892f262f5ba6a4bc5dfb538eb1d78f11209d4675a7b6e6b77711a90ccc5ef0",
+      "sha256": "7f892f262f5ba6a4bc5dfb538eb1d78f11209d4675a7b6e6b77711a90ccc5ef0",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_multiview.py",
+      "bytes": 2900,
+      "source_bytes": 2900,
+      "source_sha256": "8c14a34b4cba89dcb1a52998b413c9ef1b868c20c5f3eab3a70205081aa12001",
+      "sha256": "8c14a34b4cba89dcb1a52998b413c9ef1b868c20c5f3eab3a70205081aa12001",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_padding.py",
+      "bytes": 1793,
+      "source_bytes": 1793,
+      "source_sha256": "fe889f798faea8aad7ec9920749410a2983bb1696dbf6943b758de3c9a03f89d",
+      "sha256": "fe889f798faea8aad7ec9920749410a2983bb1696dbf6943b758de3c9a03f89d",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_reference_errors.py",
+      "bytes": 3860,
+      "source_bytes": 3860,
+      "source_sha256": "1cddaa172a5ed47133afe0c34dd84ed971a3d3fde7457655030dd42cfc5a0498",
+      "sha256": "1cddaa172a5ed47133afe0c34dd84ed971a3d3fde7457655030dd42cfc5a0498",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_selected.py",
+      "bytes": 2491,
+      "source_bytes": 2491,
+      "source_sha256": "49a8b73b38503ed1beb5731f7cf69e5d3559d9efbc956fd5f353719b92d24ae2",
+      "sha256": "49a8b73b38503ed1beb5731f7cf69e5d3559d9efbc956fd5f353719b92d24ae2",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/color_experiments_v1.py",
+      "bytes": 4232,
+      "source_bytes": 4232,
+      "source_sha256": "2b790c762ca33491c9b02f3bb7aa4b0e2a5e00697b9c67108d05c2cbb7dd15a3",
+      "sha256": "2b790c762ca33491c9b02f3bb7aa4b0e2a5e00697b9c67108d05c2cbb7dd15a3",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/colors.py",
+      "bytes": 915,
+      "source_bytes": 915,
+      "source_sha256": "8e3771b7750b078f52092df8e7619f64253029a2ad2131c51630c0e86fd24171",
+      "sha256": "8e3771b7750b078f52092df8e7619f64253029a2ad2131c51630c0e86fd24171",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/ctc_tokens.py",
+      "bytes": 1025,
+      "source_bytes": 1025,
+      "source_sha256": "d5ea56f123bf54aa9c2a4e182303749bc4da328907ecd86e8df1c2292f78f5a7",
+      "sha256": "d5ea56f123bf54aa9c2a4e182303749bc4da328907ecd86e8df1c2292f78f5a7",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/derive.py",
+      "bytes": 3998,
+      "source_bytes": 3998,
+      "source_sha256": "50602ae874eaca6e21aa0e8fb8daeec514afda7a47c1b6b2d87f8deb30e650dd",
+      "sha256": "50602ae874eaca6e21aa0e8fb8daeec514afda7a47c1b6b2d87f8deb30e650dd",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/evaluate_real.py",
+      "bytes": 2138,
+      "source_bytes": 2138,
+      "source_sha256": "cfa6d31251799382ec277e7c8dde041232e03bfe69b79cd9b23b212359a33905",
+      "sha256": "cfa6d31251799382ec277e7c8dde041232e03bfe69b79cd9b23b212359a33905",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/evaluation_data.py",
+      "bytes": 1313,
+      "source_bytes": 1313,
+      "source_sha256": "fb724cd70d5485fabd922f493a081c940ef7053c2ef71061056d7f22da335d14",
+      "sha256": "fb724cd70d5485fabd922f493a081c940ef7053c2ef71061056d7f22da335d14",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/experiment_lock.py",
+      "bytes": 4083,
+      "source_bytes": 4083,
+      "source_sha256": "7000cf2914fd6ab43a744720ee865a732041d59e12b64beb318f0bfbf3dd49dd",
+      "sha256": "7000cf2914fd6ab43a744720ee865a732041d59e12b64beb318f0bfbf3dd49dd",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/fetch_source.py",
+      "bytes": 2319,
+      "source_bytes": 2319,
+      "source_sha256": "e7ae69f96e6cc7d2ebec63df1bfe12ba71c45967a3f10d24a6a82e2f21bfd6e2",
+      "sha256": "e7ae69f96e6cc7d2ebec63df1bfe12ba71c45967a3f10d24a6a82e2f21bfd6e2",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/generate_mps_proposals.py",
+      "bytes": 10883,
+      "source_bytes": 10883,
+      "source_sha256": "1d08ac87c06677bdd85db628e5bc31cd3a9423372d6aebed90b212f9c1cf61d0",
+      "sha256": "1d08ac87c06677bdd85db628e5bc31cd3a9423372d6aebed90b212f9c1cf61d0",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/generate_proposals.py",
+      "bytes": 5165,
+      "source_bytes": 5165,
+      "source_sha256": "925bc5c50ba81b11991eaa14099a558fe0e35a699b9db1c1a488c2128ea6e47f",
+      "sha256": "925bc5c50ba81b11991eaa14099a558fe0e35a699b9db1c1a488c2128ea6e47f",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/identity.py",
+      "bytes": 1380,
+      "source_bytes": 1380,
+      "source_sha256": "852c113f0a12fc41698bea8fb1fb8f9f71c0cbd2d7f9077181269b91416a60dc",
+      "sha256": "852c113f0a12fc41698bea8fb1fb8f9f71c0cbd2d7f9077181269b91416a60dc",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/infer.py",
+      "bytes": 5180,
+      "source_bytes": 5180,
+      "source_sha256": "8f32ed4dc5f1f8e89e0273a8dd16ba8a03cb317dc897a2405ea2a5bb71f8d6ec",
+      "sha256": "8f32ed4dc5f1f8e89e0273a8dd16ba8a03cb317dc897a2405ea2a5bb71f8d6ec",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/launch.py",
+      "bytes": 7758,
+      "source_bytes": 7742,
+      "source_sha256": "638feb8420c0851e4f2b417319ccb4f8090f5791ea830eca294c6bf5ba564e02",
+      "sha256": "a54f7c6e66ecea402685b89f1544ae09b18a22c44b5e7ae1aec50d0963df535a",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_benchmark.py",
+      "bytes": 4725,
+      "source_bytes": 4725,
+      "source_sha256": "03ce2cb9c3547e2a79e67fc43348df527960dfec5020cb274254f6616f71baa8",
+      "sha256": "03ce2cb9c3547e2a79e67fc43348df527960dfec5020cb274254f6616f71baa8",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_export_bundle.py",
+      "bytes": 7273,
+      "source_bytes": 7273,
+      "source_sha256": "98ea84d070e486c2645c75e39fc8b8924cd7383b31984b917a51e930c0567d95",
+      "sha256": "98ea84d070e486c2645c75e39fc8b8924cd7383b31984b917a51e930c0567d95",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_export_bundle_v2.py",
+      "bytes": 7503,
+      "source_bytes": 7503,
+      "source_sha256": "c05903f672fdc915eb4e35ad02c42697a19ce8119d49e5947b4465e298a7040e",
+      "sha256": "c05903f672fdc915eb4e35ad02c42697a19ce8119d49e5947b4465e298a7040e",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_export_predictions.py",
+      "bytes": 11459,
+      "source_bytes": 11459,
+      "source_sha256": "838d05ca9e9fded8a22c9401fbcbb878341a199fe6a8114e7fc9297108bd1ef2",
+      "sha256": "838d05ca9e9fded8a22c9401fbcbb878341a199fe6a8114e7fc9297108bd1ef2",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_locked_evaluate.py",
+      "bytes": 8282,
+      "source_bytes": 8282,
+      "source_sha256": "201181eedebcd6e5ddaf19c85067400ae77b7cd8018cc9043300d9b3bb127ff6",
+      "sha256": "201181eedebcd6e5ddaf19c85067400ae77b7cd8018cc9043300d9b3bb127ff6",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_migrate_check.py",
+      "bytes": 3459,
+      "source_bytes": 3459,
+      "source_sha256": "6864ea856f358f3734bd1e4e194dbff044f317f8c22ba4885897091216f54d7d",
+      "sha256": "6864ea856f358f3734bd1e4e194dbff044f317f8c22ba4885897091216f54d7d",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_ocr.py",
+      "bytes": 3308,
+      "source_bytes": 3308,
+      "source_sha256": "bb13088fd458aedcd434decd4b92502059c5eea23092a1ba8943fa720b6865ca",
+      "sha256": "bb13088fd458aedcd434decd4b92502059c5eea23092a1ba8943fa720b6865ca",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_predict.py",
+      "bytes": 7815,
+      "source_bytes": 7815,
+      "source_sha256": "00c9c0a8d52a8bc889d48c54bfcc704dad8d766ccf8c76301175c499d008585e",
+      "sha256": "00c9c0a8d52a8bc889d48c54bfcc704dad8d766ccf8c76301175c499d008585e",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_resume.py",
+      "bytes": 13384,
+      "source_bytes": 13384,
+      "source_sha256": "b8d0db05fe17717dd0d5bb301b681ada19d70bfb40b59d68db59f9fd3946bc72",
+      "sha256": "b8d0db05fe17717dd0d5bb301b681ada19d70bfb40b59d68db59f9fd3946bc72",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_resume_probe.py",
+      "bytes": 6577,
+      "source_bytes": 6577,
+      "source_sha256": "11f8a7c95d5c1bf3342730762e6f0502163cebc03804e43d20fe78815997a04a",
+      "sha256": "11f8a7c95d5c1bf3342730762e6f0502163cebc03804e43d20fe78815997a04a",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_train.py",
+      "bytes": 9312,
+      "source_bytes": 9312,
+      "source_sha256": "0a057c96ad50ab1872820d3e7f4e0c37fc2d777f8c436d742b8f4d7eaa1cb1d4",
+      "sha256": "0a057c96ad50ab1872820d3e7f4e0c37fc2d777f8c436d742b8f4d7eaa1cb1d4",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/mps_warmstart.py",
+      "bytes": 1344,
+      "source_bytes": 1344,
+      "source_sha256": "755035ae7473ba6e6619bf3cab52f189ed97987a4aef3e6ff17560bbf166cf5e",
+      "sha256": "755035ae7473ba6e6619bf3cab52f189ed97987a4aef3e6ff17560bbf166cf5e",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/pipeline.py",
+      "bytes": 5970,
+      "source_bytes": 5970,
+      "source_sha256": "171acf659adc7fd0a98426c76fa7a3d117eb50e19ada9454f4e20bb7b19f7346",
+      "sha256": "171acf659adc7fd0a98426c76fa7a3d117eb50e19ada9454f4e20bb7b19f7346",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/proposals.py",
+      "bytes": 3619,
+      "source_bytes": 3619,
+      "source_sha256": "0dbea22e5bb64823ae82d09ec4027d5ac4bb6684eefd92327e6f9f831137f966",
+      "sha256": "0dbea22e5bb64823ae82d09ec4027d5ac4bb6684eefd92327e6f9f831137f966",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/real_metrics.py",
+      "bytes": 994,
+      "source_bytes": 994,
+      "source_sha256": "6e65adef69311feadd1ac06a173ebdc9aebda7c4f2ca23484813d7db6f61921f",
+      "sha256": "6e65adef69311feadd1ac06a173ebdc9aebda7c4f2ca23484813d7db6f61921f",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/report_real.py",
+      "bytes": 5471,
+      "source_bytes": 5471,
+      "source_sha256": "1069407ff245f40e8bc5ccb55e289fe63f1f1e2c8d1caefa51134510b5debb59",
+      "sha256": "1069407ff245f40e8bc5ccb55e289fe63f1f1e2c8d1caefa51134510b5debb59",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/resume_check.py",
+      "bytes": 3697,
+      "source_bytes": 3697,
+      "source_sha256": "647e3da2ec20089bacca897497194a1e40ce53a4d6b5ce67db88dea8cd3011b3",
+      "sha256": "647e3da2ec20089bacca897497194a1e40ce53a4d6b5ce67db88dea8cd3011b3",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/retention.py",
+      "bytes": 747,
+      "source_bytes": 747,
+      "source_sha256": "ca7c70c71014df18e8ac34a72b74028ce20d2a4ec7a0bbdfe96dc643441643c8",
+      "sha256": "ca7c70c71014df18e8ac34a72b74028ce20d2a4ec7a0bbdfe96dc643441643c8",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/run_registry.py",
+      "bytes": 1300,
+      "source_bytes": 1300,
+      "source_sha256": "3b7e2428f0b96d421ed0a3efb82fed3361986a2c263e1db66312d1fee21cbf08",
+      "sha256": "3b7e2428f0b96d421ed0a3efb82fed3361986a2c263e1db66312d1fee21cbf08",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/select_real_checkpoint.py",
+      "bytes": 2855,
+      "source_bytes": 2855,
+      "source_sha256": "618e66960e99bc2a9e961812361e45de9854040bbb74c05ffe72563b72ffb34b",
+      "sha256": "618e66960e99bc2a9e961812361e45de9854040bbb74c05ffe72563b72ffb34b",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/synthetic.py",
+      "bytes": 4327,
+      "source_bytes": 4327,
+      "source_sha256": "fe1496c45aa89b3ca32650786d5897c7db668beb783716d9ccff22bedc1aab5c",
+      "sha256": "fe1496c45aa89b3ca32650786d5897c7db668beb783716d9ccff22bedc1aab5c",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/synthetic_original.py",
+      "bytes": 10910,
+      "source_bytes": 10910,
+      "source_sha256": "4c715ebe8ca5f24179be1837204b22dc63f2191e4239107e4196d1cc191f23cd",
+      "sha256": "4c715ebe8ca5f24179be1837204b22dc63f2191e4239107e4196d1cc191f23cd",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/train_bootstrap.py",
+      "bytes": 3695,
+      "source_bytes": 3695,
+      "source_sha256": "79602080649345c1b3bc131358504b3ca055c7a81a16c476ada361c35a5e4a7b",
+      "sha256": "79602080649345c1b3bc131358504b3ca055c7a81a16c476ada361c35a5e4a7b",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/scripts/verify_artifacts.py",
+      "bytes": 10059,
+      "source_bytes": 10059,
+      "source_sha256": "c462022b0fc0080092b586d13b1a1980132bcc0920b5d46e3fe943450ad815e8",
+      "sha256": "c462022b0fc0080092b586d13b1a1980132bcc0920b5d46e3fe943450ad815e8",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_annotation_connections.py",
+      "bytes": 1879,
+      "source_bytes": 1879,
+      "source_sha256": "d6c61ca8fa2fe13dbc92c8503fc087750dd68cc0fd8b17a8cc02699f9438a368",
+      "sha256": "d6c61ca8fa2fe13dbc92c8503fc087750dd68cc0fd8b17a8cc02699f9438a368",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_asset_registry.py",
+      "bytes": 14376,
+      "source_bytes": 14376,
+      "source_sha256": "544474d21a49a3400132252eecb07a05911c0bc7353a8498f8f0330e0bff96e2",
+      "sha256": "544474d21a49a3400132252eecb07a05911c0bc7353a8498f8f0330e0bff96e2",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_backup.py",
+      "bytes": 860,
+      "source_bytes": 860,
+      "source_sha256": "5d21166cfec6ea8a42b2708d7658b608d38bd79ccccb6f3cdce4dde05168444d",
+      "sha256": "5d21166cfec6ea8a42b2708d7658b608d38bd79ccccb6f3cdce4dde05168444d",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_bn.py",
+      "bytes": 872,
+      "source_bytes": 872,
+      "source_sha256": "5e775f038d9883de9678af0cdba81fb6013c9fc23c36115c8880299dcb86d5d6",
+      "sha256": "5e775f038d9883de9678af0cdba81fb6013c9fc23c36115c8880299dcb86d5d6",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_color_business_metrics.py",
+      "bytes": 1094,
+      "source_bytes": 1094,
+      "source_sha256": "d9416cab013c816074771f78eaa78a3166231c48c79da78fe6bcbec7c5549d25",
+      "sha256": "d9416cab013c816074771f78eaa78a3166231c48c79da78fe6bcbec7c5549d25",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_colors.py",
+      "bytes": 1138,
+      "source_bytes": 1138,
+      "source_sha256": "56af449b9392cb95ceb3219fbe61e7f439d71ab9c15a6a2e8edaa2b2e6e7d4dd",
+      "sha256": "56af449b9392cb95ceb3219fbe61e7f439d71ab9c15a6a2e8edaa2b2e6e7d4dd",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_ctc_tokens.py",
+      "bytes": 1087,
+      "source_bytes": 1087,
+      "source_sha256": "8ae626bc86c09b29e899d66a9b7104804b4a3abbc324823d3b971eee514a602d",
+      "sha256": "8ae626bc86c09b29e899d66a9b7104804b4a3abbc324823d3b971eee514a602d",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_derive.py",
+      "bytes": 1897,
+      "source_bytes": 1897,
+      "source_sha256": "22afdbc1b4f88fc4ccd13517bdbfd99571c8dfa827635faf173962924b971ada",
+      "sha256": "22afdbc1b4f88fc4ccd13517bdbfd99571c8dfa827635faf173962924b971ada",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_evaluation_data.py",
+      "bytes": 1329,
+      "source_bytes": 1329,
+      "source_sha256": "fa2bd56eee5eb77329f0c9caafccaa7c53a211a340ae4f1f23cfcdb6660c5e3e",
+      "sha256": "fa2bd56eee5eb77329f0c9caafccaa7c53a211a340ae4f1f23cfcdb6660c5e3e",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_experiment_lock.py",
+      "bytes": 4456,
+      "source_bytes": 4456,
+      "source_sha256": "5808ea2ac4047fed5f874dae0be406d859823a53fd167913b65d7bba7354e38c",
+      "sha256": "5808ea2ac4047fed5f874dae0be406d859823a53fd167913b65d7bba7354e38c",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_external_backup.py",
+      "bytes": 2016,
+      "source_bytes": 2016,
+      "source_sha256": "0b02aa80b8e56b8a4116da4c6173537fb6e39610f333a57a063170dc63ec8413",
+      "sha256": "0b02aa80b8e56b8a4116da4c6173537fb6e39610f333a57a063170dc63ec8413",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_generate_mps_proposals.py",
+      "bytes": 4750,
+      "source_bytes": 4750,
+      "source_sha256": "f93adcec92d56c23ae5eb8ec3e1624ae3985b411c2e440b46a19a364e0914787",
+      "sha256": "f93adcec92d56c23ae5eb8ec3e1624ae3985b411c2e440b46a19a364e0914787",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_identity.py",
+      "bytes": 1897,
+      "source_bytes": 1897,
+      "source_sha256": "3e9cc2960513c757022c3d42c69ba84bd8139a51a8eed8bd5380809224e4618d",
+      "sha256": "3e9cc2960513c757022c3d42c69ba84bd8139a51a8eed8bd5380809224e4618d",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_mps_export_predictions.py",
+      "bytes": 7391,
+      "source_bytes": 7391,
+      "source_sha256": "3582f0687680f571f303485175f854c41fc31b22f723d55652ba8d2ff1aeba71",
+      "sha256": "3582f0687680f571f303485175f854c41fc31b22f723d55652ba8d2ff1aeba71",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_mps_predict.py",
+      "bytes": 3887,
+      "source_bytes": 3887,
+      "source_sha256": "3c0754c676b5779427d6a74ee9876aea6b9b4e28a7919fc967fb0be958903a70",
+      "sha256": "3c0754c676b5779427d6a74ee9876aea6b9b4e28a7919fc967fb0be958903a70",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_mps_resume.py",
+      "bytes": 17467,
+      "source_bytes": 17467,
+      "source_sha256": "38cea1c692ca89c5f386df71f3d8120c8a97c46b8fe1cf392f3db1808869b773",
+      "sha256": "38cea1c692ca89c5f386df71f3d8120c8a97c46b8fe1cf392f3db1808869b773",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_mps_warmstart.py",
+      "bytes": 2651,
+      "source_bytes": 2651,
+      "source_sha256": "ad6c728b5a79285000b75fe7c5cd45f87a350c9992cd65e5812ccdd0d10e201d",
+      "sha256": "ad6c728b5a79285000b75fe7c5cd45f87a350c9992cd65e5812ccdd0d10e201d",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_pipeline.py",
+      "bytes": 3041,
+      "source_bytes": 3041,
+      "source_sha256": "3b8a6dfb3c2acbd0d87160994ffbb580143720ade60b1dc3d67d3954720686d8",
+      "sha256": "3b8a6dfb3c2acbd0d87160994ffbb580143720ade60b1dc3d67d3954720686d8",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_proposals.py",
+      "bytes": 2150,
+      "source_bytes": 2150,
+      "source_sha256": "dda4da06378bbee1b667b60f284bb377ae11a2a6d99794034cff89955fb3a252",
+      "sha256": "dda4da06378bbee1b667b60f284bb377ae11a2a6d99794034cff89955fb3a252",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_real_metrics.py",
+      "bytes": 1343,
+      "source_bytes": 1343,
+      "source_sha256": "e88b587ad3a608bfe8ac41c1ca020001df7cd54f76aea8ce03ceb38e95b2e114",
+      "sha256": "e88b587ad3a608bfe8ac41c1ca020001df7cd54f76aea8ce03ceb38e95b2e114",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_retention.py",
+      "bytes": 1134,
+      "source_bytes": 1134,
+      "source_sha256": "24d976d9d69f65d46044844cafcebdd8347a5423ff113bfc3020b5d955c0e919",
+      "sha256": "24d976d9d69f65d46044844cafcebdd8347a5423ff113bfc3020b5d955c0e919",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_run_storage.py",
+      "bytes": 874,
+      "source_bytes": 874,
+      "source_sha256": "db9677f31980e3c0cf62d4c28fb2a680f1081b7cb7c614fbd4b60e73cc23a855",
+      "sha256": "db9677f31980e3c0cf62d4c28fb2a680f1081b7cb7c614fbd4b60e73cc23a855",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_schedule.py",
+      "bytes": 798,
+      "source_bytes": 798,
+      "source_sha256": "f15f93977c02d9899a2d9465ac898142cedfe100db2a40ba0ea6294901101d3e",
+      "sha256": "f15f93977c02d9899a2d9465ac898142cedfe100db2a40ba0ea6294901101d3e",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/reports/tax-captcha-fix-20261201/before/tests/test_synthetic_original.py",
+      "bytes": 4748,
+      "source_bytes": 4748,
+      "source_sha256": "1c20f11bbcbde5ceb3e6999a3686c859404707dc7d12c3c0fd81ce3ea732d27a",
+      "sha256": "1c20f11bbcbde5ceb3e6999a3686c859404707dc7d12c3c0fd81ce3ea732d27a",
+      "transformations": [],
+      "source_role": "historical-reference",
+      "compile_status": "passed",
+      "reference_only": true
+    },
+    {
+      "path": "local-finetune/requirements-data.txt",
+      "bytes": 126,
+      "source_bytes": 126,
+      "source_sha256": "aa7c422e3d8c676d3883ca05d62a40c7d8ebfb1dd5a36652f8b842c687a6de8a",
+      "sha256": "aa7c422e3d8c676d3883ca05d62a40c7d8ebfb1dd5a36652f8b842c687a6de8a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/requirements-macos.lock.txt",
+      "bytes": 952,
+      "source_bytes": 952,
+      "source_sha256": "1183bb14e6e079a62ec682db2b2e4d0356be2b265b36ae05a0c2ac2ad29dcbc3",
+      "sha256": "1183bb14e6e079a62ec682db2b2e4d0356be2b265b36ae05a0c2ac2ad29dcbc3",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/requirements-mps.lock.txt",
+      "bytes": 859,
+      "source_bytes": 859,
+      "source_sha256": "3431f0e13759f0cbdd4d5500aa200f6771391d86cac95897e8d9f2428f95c7c7",
+      "sha256": "3431f0e13759f0cbdd4d5500aa200f6771391d86cac95897e8d9f2428f95c7c7",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/requirements-training.txt",
+      "bytes": 461,
+      "source_bytes": 461,
+      "source_sha256": "90ec250c9745fa9ab8b85e74cb169134b696d3966a60ea75cd8756d15ffd7193",
+      "sha256": "90ec250c9745fa9ab8b85e74cb169134b696d3966a60ea75cd8756d15ffd7193",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/adaptation.py",
+      "bytes": 550,
+      "source_bytes": 550,
+      "source_sha256": "d683800785c2fa55305df0c8dee3501ab4b3f99a45b5dc2b4ca1b02151498a43",
+      "sha256": "d683800785c2fa55305df0c8dee3501ab4b3f99a45b5dc2b4ca1b02151498a43",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/annotate.py",
+      "bytes": 5307,
+      "source_bytes": 5307,
+      "source_sha256": "27423ea84a8f44c68a4704b10b402f0f763eec5164b35f15fb69cf5bca4ec34b",
+      "sha256": "27423ea84a8f44c68a4704b10b402f0f763eec5164b35f15fb69cf5bca4ec34b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/annotate_assisted_test.py",
+      "bytes": 10387,
+      "source_bytes": 10387,
+      "source_sha256": "479b570a32e0ef91e54a4916132549400ce3a4d6e7ca4b0f32efb2fd727aba27",
+      "sha256": "479b570a32e0ef91e54a4916132549400ce3a4d6e7ca4b0f32efb2fd727aba27",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/annotate_blind_test.py",
+      "bytes": 7991,
+      "source_bytes": 7991,
+      "source_sha256": "eab3a7c63f375016a85c6d242f5d9173a9662a83cd6d430729ece2d7944b2286",
+      "sha256": "eab3a7c63f375016a85c6d242f5d9173a9662a83cd6d430729ece2d7944b2286",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/annotation.html",
+      "bytes": 7630,
+      "source_bytes": 7630,
+      "source_sha256": "3338cb3f0588a5e9af672b23a144a2389aa64cee6a20a397e0293f9ac9dff81f",
+      "sha256": "3338cb3f0588a5e9af672b23a144a2389aa64cee6a20a397e0293f9ac9dff81f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/asset_registry.py",
+      "bytes": 9165,
+      "source_bytes": 9165,
+      "source_sha256": "cc03e0bce228fcf88dcb1794be78f4b5db0fe11515f6480085b9b9a9c3619267",
+      "sha256": "cc03e0bce228fcf88dcb1794be78f4b5db0fe11515f6480085b9b9a9c3619267",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/assisted_test_annotation.html",
+      "bytes": 10777,
+      "source_bytes": 10777,
+      "source_sha256": "82150c8dc939e023873318f6b5fbda9bdb188b22bbffe536b5b14c99074ccc58",
+      "sha256": "82150c8dc939e023873318f6b5fbda9bdb188b22bbffe536b5b14c99074ccc58",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/audit_real_run.py",
+      "bytes": 2591,
+      "source_bytes": 2591,
+      "source_sha256": "b75e9bf1e084f7da8317cfc65e7a37848dd9cce151f1ddb45a816327197cf2b4",
+      "sha256": "b75e9bf1e084f7da8317cfc65e7a37848dd9cce151f1ddb45a816327197cf2b4",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/average_ocr_checkpoints.py",
+      "bytes": 23186,
+      "source_bytes": 23186,
+      "source_sha256": "00bda1ae5242121140fe0790f1d04c450c45e206c83d235036e097a3f351bb05",
+      "sha256": "00bda1ae5242121140fe0790f1d04c450c45e206c83d235036e097a3f351bb05",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/backup.py",
+      "bytes": 9357,
+      "source_bytes": 9360,
+      "source_sha256": "50f76166bea5fb25efdc9bd196343b046227a263d13060bd73c6ab2ff38d788c",
+      "sha256": "be1d258db9a73fa645d46915c78cf35f99a064bfd38054fa27cbaf1b83fd786e",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/blind_test_annotation.html",
+      "bytes": 7053,
+      "source_bytes": 7053,
+      "source_sha256": "0ac3df83518d632fcfd1eaad640a3a95ddf51009ed5a7d13f7beb2c0d61811ec",
+      "sha256": "0ac3df83518d632fcfd1eaad640a3a95ddf51009ed5a7d13f7beb2c0d61811ec",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/build_accuracy_report.py",
+      "bytes": 60580,
+      "source_bytes": 60637,
+      "source_sha256": "da9365520c8b450bc134ebdf8b9b3400c32c9749c46c704637749e02eaee8496",
+      "sha256": "ee5c9fc740e99b6dc15c856d76304a3481cb8057c811edb621b59ab95d687835",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/build_full_data_masked.py",
+      "bytes": 11329,
+      "source_bytes": 11329,
+      "source_sha256": "3b3aa9c28cdbd9afe6e1f9e94ec2dbbb97356be74ece01350aed75699a364567",
+      "sha256": "3b3aa9c28cdbd9afe6e1f9e94ec2dbbb97356be74ece01350aed75699a364567",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/build_full_data_replay.py",
+      "bytes": 10119,
+      "source_bytes": 10119,
+      "source_sha256": "256711df8581c537f2541ddf52d8435f7418327457d3f33a6694869eb0852636",
+      "sha256": "256711df8581c537f2541ddf52d8435f7418327457d3f33a6694869eb0852636",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/build_supplemental_synthetic_test.py",
+      "bytes": 21965,
+      "source_bytes": 21965,
+      "source_sha256": "329854b1abc23c2a437233af80c143238d834eb6de07f23931e21d79e4a09de9",
+      "sha256": "329854b1abc23c2a437233af80c143238d834eb6de07f23931e21d79e4a09de9",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/bundle_runtime.py",
+      "bytes": 755,
+      "source_bytes": 755,
+      "source_sha256": "99d389ee35d05b8158f6b08300d165edcfe2d36b21625a9e426edfd108881fcf",
+      "sha256": "99d389ee35d05b8158f6b08300d165edcfe2d36b21625a9e426edfd108881fcf",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/check_export.py",
+      "bytes": 1931,
+      "source_bytes": 1931,
+      "source_sha256": "fab2ad615d28d58775a4ffb7da165d4a5822ad0629adc5efa3494a01f206df0b",
+      "sha256": "fab2ad615d28d58775a4ffb7da165d4a5822ad0629adc5efa3494a01f206df0b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/check_mps_backend.py",
+      "bytes": 1816,
+      "source_bytes": 1816,
+      "source_sha256": "25831d1de2810446689fbddf197600989e7be6f19ce61605b0c4f0ff2fa22286",
+      "sha256": "25831d1de2810446689fbddf197600989e7be6f19ce61605b0c4f0ff2fa22286",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/check_training_operators.py",
+      "bytes": 3136,
+      "source_bytes": 3136,
+      "source_sha256": "ff109455920cb742d2a83974a9a8d76bced4e0de504042b97f6efb0be6e9e89b",
+      "sha256": "ff109455920cb742d2a83974a9a8d76bced4e0de504042b97f6efb0be6e9e89b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/collect_overnight.py",
+      "bytes": 18445,
+      "source_bytes": 18456,
+      "source_sha256": "d656ee5c550bd00b9de56c33bfa9824dd1ead040855bfec2160f6ffe384a3eb8",
+      "sha256": "605411e120c0929cbd5661fa144fc15ac434ad756b05c002f028b239eccf3432",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/collect_real_blind_test.py",
+      "bytes": 28690,
+      "source_bytes": 28690,
+      "source_sha256": "5b3111d9efc99dae7822ffbab941506b7b95e63160ded7fc88fd20457f2f79f0",
+      "sha256": "5b3111d9efc99dae7822ffbab941506b7b95e63160ded7fc88fd20457f2f79f0",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_batch.py",
+      "bytes": 6625,
+      "source_bytes": 6625,
+      "source_sha256": "241f8a4ef8819e97af53d1f4a702dd5f691f461559c0d115f514f7b1c463bfda",
+      "sha256": "241f8a4ef8819e97af53d1f4a702dd5f691f461559c0d115f514f7b1c463bfda",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_candidate_plan.py",
+      "bytes": 7768,
+      "source_bytes": 7787,
+      "source_sha256": "85178b554211c486b7d360d62fc14c8b540b9d5f376f465099ac996e9e78c44d",
+      "sha256": "1589c3e2c6e68080edd556b8f56724e29bc3f98b8ab9609f84e5089476327391",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_error_analysis.py",
+      "bytes": 5483,
+      "source_bytes": 5483,
+      "source_sha256": "5959c0632eba596e7e177879f8ea7b6c839ce88e9f89728a4c4d337ae553aace",
+      "sha256": "5959c0632eba596e7e177879f8ea7b6c839ce88e9f89728a4c4d337ae553aace",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_fusion.py",
+      "bytes": 2314,
+      "source_bytes": 2314,
+      "source_sha256": "ba8d5da60c66919ecacb1104cb76b5ea2c9b2b3c60c4d9cfd667fbffe3f53ab0",
+      "sha256": "ba8d5da60c66919ecacb1104cb76b5ea2c9b2b3c60c4d9cfd667fbffe3f53ab0",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_generic.py",
+      "bytes": 10735,
+      "source_bytes": 10735,
+      "source_sha256": "16a9619d03e49b35bed7014ce3456bb4a4297e1cdd4faeecdcc3f58432f6dcc6",
+      "sha256": "16a9619d03e49b35bed7014ce3456bb4a4297e1cdd4faeecdcc3f58432f6dcc6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_localize.py",
+      "bytes": 3292,
+      "source_bytes": 3292,
+      "source_sha256": "7f892f262f5ba6a4bc5dfb538eb1d78f11209d4675a7b6e6b77711a90ccc5ef0",
+      "sha256": "7f892f262f5ba6a4bc5dfb538eb1d78f11209d4675a7b6e6b77711a90ccc5ef0",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_multiview.py",
+      "bytes": 2900,
+      "source_bytes": 2900,
+      "source_sha256": "8c14a34b4cba89dcb1a52998b413c9ef1b868c20c5f3eab3a70205081aa12001",
+      "sha256": "8c14a34b4cba89dcb1a52998b413c9ef1b868c20c5f3eab3a70205081aa12001",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_padding.py",
+      "bytes": 1793,
+      "source_bytes": 1793,
+      "source_sha256": "fe889f798faea8aad7ec9920749410a2983bb1696dbf6943b758de3c9a03f89d",
+      "sha256": "fe889f798faea8aad7ec9920749410a2983bb1696dbf6943b758de3c9a03f89d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_reference_errors.py",
+      "bytes": 3860,
+      "source_bytes": 3860,
+      "source_sha256": "1cddaa172a5ed47133afe0c34dd84ed971a3d3fde7457655030dd42cfc5a0498",
+      "sha256": "1cddaa172a5ed47133afe0c34dd84ed971a3d3fde7457655030dd42cfc5a0498",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_selected.py",
+      "bytes": 2491,
+      "source_bytes": 2491,
+      "source_sha256": "49a8b73b38503ed1beb5731f7cf69e5d3559d9efbc956fd5f353719b92d24ae2",
+      "sha256": "49a8b73b38503ed1beb5731f7cf69e5d3559d9efbc956fd5f353719b92d24ae2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/color_experiments_v1.py",
+      "bytes": 4232,
+      "source_bytes": 4232,
+      "source_sha256": "2b790c762ca33491c9b02f3bb7aa4b0e2a5e00697b9c67108d05c2cbb7dd15a3",
+      "sha256": "2b790c762ca33491c9b02f3bb7aa4b0e2a5e00697b9c67108d05c2cbb7dd15a3",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/colors.py",
+      "bytes": 972,
+      "source_bytes": 972,
+      "source_sha256": "f171fe501e778a1be69501ff7c287381924bb9408bbdc0b82212ec3f266811a3",
+      "sha256": "f171fe501e778a1be69501ff7c287381924bb9408bbdc0b82212ec3f266811a3",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/ctc_beam_candidate.py",
+      "bytes": 7449,
+      "source_bytes": 7449,
+      "source_sha256": "8b61d28a15ebffb083a984f801d63dc8f08c7f56f9eefc73a33eea825402ee4c",
+      "sha256": "8b61d28a15ebffb083a984f801d63dc8f08c7f56f9eefc73a33eea825402ee4c",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/ctc_compact_cache.py",
+      "bytes": 5766,
+      "source_bytes": 5766,
+      "source_sha256": "71b0a637b71d43d01df3324d1e980ca408792c3960b857e740be2c2a45e1e472",
+      "sha256": "71b0a637b71d43d01df3324d1e980ca408792c3960b857e740be2c2a45e1e472",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/ctc_force_align_candidate.py",
+      "bytes": 5301,
+      "source_bytes": 5301,
+      "source_sha256": "91f1a31a6aa8d136a8e5c3809c814a63226006a2827653911ee14897f8638c24",
+      "sha256": "91f1a31a6aa8d136a8e5c3809c814a63226006a2827653911ee14897f8638c24",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/ctc_tokens.py",
+      "bytes": 1025,
+      "source_bytes": 1025,
+      "source_sha256": "d5ea56f123bf54aa9c2a4e182303749bc4da328907ecd86e8df1c2292f78f5a7",
+      "sha256": "d5ea56f123bf54aa9c2a4e182303749bc4da328907ecd86e8df1c2292f78f5a7",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/derive.py",
+      "bytes": 3998,
+      "source_bytes": 3998,
+      "source_sha256": "50602ae874eaca6e21aa0e8fb8daeec514afda7a47c1b6b2d87f8deb30e650dd",
+      "sha256": "50602ae874eaca6e21aa0e8fb8daeec514afda7a47c1b6b2d87f8deb30e650dd",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/domain_head_candidate.py",
+      "bytes": 9088,
+      "source_bytes": 9088,
+      "source_sha256": "ae855404b2842e27dcaa157b4d072a7b831acdc95b98405d68ee33938774f7a0",
+      "sha256": "ae855404b2842e27dcaa157b4d072a7b831acdc95b98405d68ee33938774f7a0",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/evaluate_real.py",
+      "bytes": 2138,
+      "source_bytes": 2138,
+      "source_sha256": "cfa6d31251799382ec277e7c8dde041232e03bfe69b79cd9b23b212359a33905",
+      "sha256": "cfa6d31251799382ec277e7c8dde041232e03bfe69b79cd9b23b212359a33905",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/evaluation_data.py",
+      "bytes": 1313,
+      "source_bytes": 1313,
+      "source_sha256": "fb724cd70d5485fabd922f493a081c940ef7053c2ef71061056d7f22da335d14",
+      "sha256": "fb724cd70d5485fabd922f493a081c940ef7053c2ef71061056d7f22da335d14",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/expand_reviewed_head.py",
+      "bytes": 3842,
+      "source_bytes": 3842,
+      "source_sha256": "b0001c7702dd59e03d694dc05c2160aa7003d974f5b9b2ac260173410123e41d",
+      "sha256": "b0001c7702dd59e03d694dc05c2160aa7003d974f5b9b2ac260173410123e41d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/experiment_lock.py",
+      "bytes": 4083,
+      "source_bytes": 4083,
+      "source_sha256": "7000cf2914fd6ab43a744720ee865a732041d59e12b64beb318f0bfbf3dd49dd",
+      "sha256": "7000cf2914fd6ab43a744720ee865a732041d59e12b64beb318f0bfbf3dd49dd",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/fetch_source.py",
+      "bytes": 2319,
+      "source_bytes": 2319,
+      "source_sha256": "e7ae69f96e6cc7d2ebec63df1bfe12ba71c45967a3f10d24a6a82e2f21bfd6e2",
+      "sha256": "e7ae69f96e6cc7d2ebec63df1bfe12ba71c45967a3f10d24a6a82e2f21bfd6e2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/full_data_eval_core.py",
+      "bytes": 11878,
+      "source_bytes": 11878,
+      "source_sha256": "439b9c295110dbd37e25b6d1d1a7b2993ac98086f6d09aaa6b3dd974f9c1f505",
+      "sha256": "439b9c295110dbd37e25b6d1d1a7b2993ac98086f6d09aaa6b3dd974f9c1f505",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/full_data_evaluate.py",
+      "bytes": 15085,
+      "source_bytes": 15085,
+      "source_sha256": "b18d5d1bda08993c8bc55f1ee6f191a46fd9134e40f5a46aa3ba3a2d241f0d18",
+      "sha256": "b18d5d1bda08993c8bc55f1ee6f191a46fd9134e40f5a46aa3ba3a2d241f0d18",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/full_data_export.py",
+      "bytes": 15413,
+      "source_bytes": 15413,
+      "source_sha256": "2ac096f62fa5c53be4fef41db730ba02945e5e086ab8c2c5cf15df183a4e3865",
+      "sha256": "2ac096f62fa5c53be4fef41db730ba02945e5e086ab8c2c5cf15df183a4e3865",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/full_data_final.py",
+      "bytes": 13182,
+      "source_bytes": 13182,
+      "source_sha256": "62961845953ac03b8ebebb73e4eea049f483574bee1b07ed3574301ab01be905",
+      "sha256": "62961845953ac03b8ebebb73e4eea049f483574bee1b07ed3574301ab01be905",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/full_data_postprocess.py",
+      "bytes": 2422,
+      "source_bytes": 2422,
+      "source_sha256": "a7eae8ddbcab4b855c7a8984108d920aafe744d1c890266d4c706b62f25b33d1",
+      "sha256": "a7eae8ddbcab4b855c7a8984108d920aafe744d1c890266d4c706b62f25b33d1",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/full_data_predict.py",
+      "bytes": 7150,
+      "source_bytes": 7150,
+      "source_sha256": "6f61634d49398e4495e156cdc637527925dae61de26e3e758aad1778d5b7b846",
+      "sha256": "6f61634d49398e4495e156cdc637527925dae61de26e3e758aad1778d5b7b846",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/full_data_synthetic_locked_evaluate.py",
+      "bytes": 12662,
+      "source_bytes": 12662,
+      "source_sha256": "bace6e36959f0ec2e209c9231c6de3eadb0e7f7358c05c6b3eb8c7d8de70ef7c",
+      "sha256": "bace6e36959f0ec2e209c9231c6de3eadb0e7f7358c05c6b3eb8c7d8de70ef7c",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/generate_full_data_proposals.py",
+      "bytes": 19604,
+      "source_bytes": 19604,
+      "source_sha256": "6998e898d331982cc26d0865250ee4c9ad1cff0aff791317a379311c44842c51",
+      "sha256": "6998e898d331982cc26d0865250ee4c9ad1cff0aff791317a379311c44842c51",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/generate_mps_proposals.py",
+      "bytes": 10865,
+      "source_bytes": 10865,
+      "source_sha256": "e51187279afc21af0c54b700e2e8470fe28249fce44688ce476ac282e76fdb79",
+      "sha256": "e51187279afc21af0c54b700e2e8470fe28249fce44688ce476ac282e76fdb79",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/generate_proposals.py",
+      "bytes": 5165,
+      "source_bytes": 5165,
+      "source_sha256": "925bc5c50ba81b11991eaa14099a558fe0e35a699b9db1c1a488c2128ea6e47f",
+      "sha256": "925bc5c50ba81b11991eaa14099a558fe0e35a699b9db1c1a488c2128ea6e47f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/identity.py",
+      "bytes": 1380,
+      "source_bytes": 1380,
+      "source_sha256": "852c113f0a12fc41698bea8fb1fb8f9f71c0cbd2d7f9077181269b91416a60dc",
+      "sha256": "852c113f0a12fc41698bea8fb1fb8f9f71c0cbd2d7f9077181269b91416a60dc",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/infer.py",
+      "bytes": 5180,
+      "source_bytes": 5180,
+      "source_sha256": "8f32ed4dc5f1f8e89e0273a8dd16ba8a03cb317dc897a2405ea2a5bb71f8d6ec",
+      "sha256": "8f32ed4dc5f1f8e89e0273a8dd16ba8a03cb317dc897a2405ea2a5bb71f8d6ec",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/launch.py",
+      "bytes": 7758,
+      "source_bytes": 7742,
+      "source_sha256": "638feb8420c0851e4f2b417319ccb4f8090f5791ea830eca294c6bf5ba564e02",
+      "sha256": "a54f7c6e66ecea402685b89f1544ae09b18a22c44b5e7ae1aec50d0963df535a",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/model_probability_adapter.py",
+      "bytes": 966,
+      "source_bytes": 966,
+      "source_sha256": "a17564d2ce8bd77c2471004216f104da49482ba29c8dad81555d1aa64403813f",
+      "sha256": "a17564d2ce8bd77c2471004216f104da49482ba29c8dad81555d1aa64403813f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_benchmark.py",
+      "bytes": 4725,
+      "source_bytes": 4725,
+      "source_sha256": "03ce2cb9c3547e2a79e67fc43348df527960dfec5020cb274254f6616f71baa8",
+      "sha256": "03ce2cb9c3547e2a79e67fc43348df527960dfec5020cb274254f6616f71baa8",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_export_bundle.py",
+      "bytes": 7052,
+      "source_bytes": 7052,
+      "source_sha256": "720f173993956c37e6e2392f77e03c1af8df0594d47e230a7131651a1150c988",
+      "sha256": "720f173993956c37e6e2392f77e03c1af8df0594d47e230a7131651a1150c988",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_export_bundle_v2.py",
+      "bytes": 7266,
+      "source_bytes": 7266,
+      "source_sha256": "d4d6588d9fd417744a85fc1254b899293174128688c1271e14a689e433890aa9",
+      "sha256": "d4d6588d9fd417744a85fc1254b899293174128688c1271e14a689e433890aa9",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_export_predictions.py",
+      "bytes": 11459,
+      "source_bytes": 11459,
+      "source_sha256": "838d05ca9e9fded8a22c9401fbcbb878341a199fe6a8114e7fc9297108bd1ef2",
+      "sha256": "838d05ca9e9fded8a22c9401fbcbb878341a199fe6a8114e7fc9297108bd1ef2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_locked_evaluate.py",
+      "bytes": 8282,
+      "source_bytes": 8282,
+      "source_sha256": "201181eedebcd6e5ddaf19c85067400ae77b7cd8018cc9043300d9b3bb127ff6",
+      "sha256": "201181eedebcd6e5ddaf19c85067400ae77b7cd8018cc9043300d9b3bb127ff6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_migrate_check.py",
+      "bytes": 3459,
+      "source_bytes": 3459,
+      "source_sha256": "6864ea856f358f3734bd1e4e194dbff044f317f8c22ba4885897091216f54d7d",
+      "sha256": "6864ea856f358f3734bd1e4e194dbff044f317f8c22ba4885897091216f54d7d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_ocr.py",
+      "bytes": 3314,
+      "source_bytes": 3314,
+      "source_sha256": "9500f0b23467cd34feed1f4ee588e0f2137940cbe14c2ef78a7da4b3d89ada31",
+      "sha256": "9500f0b23467cd34feed1f4ee588e0f2137940cbe14c2ef78a7da4b3d89ada31",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_predict.py",
+      "bytes": 8953,
+      "source_bytes": 8953,
+      "source_sha256": "11477635cc008b11e0c95801c1f908012d7ec3790b657e1fb58d4375306fff9d",
+      "sha256": "11477635cc008b11e0c95801c1f908012d7ec3790b657e1fb58d4375306fff9d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_resume.py",
+      "bytes": 13384,
+      "source_bytes": 13384,
+      "source_sha256": "b8d0db05fe17717dd0d5bb301b681ada19d70bfb40b59d68db59f9fd3946bc72",
+      "sha256": "b8d0db05fe17717dd0d5bb301b681ada19d70bfb40b59d68db59f9fd3946bc72",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_resume_probe.py",
+      "bytes": 6577,
+      "source_bytes": 6577,
+      "source_sha256": "11f8a7c95d5c1bf3342730762e6f0502163cebc03804e43d20fe78815997a04a",
+      "sha256": "11f8a7c95d5c1bf3342730762e6f0502163cebc03804e43d20fe78815997a04a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_train.py",
+      "bytes": 9312,
+      "source_bytes": 9312,
+      "source_sha256": "0a057c96ad50ab1872820d3e7f4e0c37fc2d777f8c436d742b8f4d7eaa1cb1d4",
+      "sha256": "0a057c96ad50ab1872820d3e7f4e0c37fc2d777f8c436d742b8f4d7eaa1cb1d4",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/mps_warmstart.py",
+      "bytes": 1344,
+      "source_bytes": 1344,
+      "source_sha256": "755035ae7473ba6e6619bf3cab52f189ed97987a4aef3e6ff17560bbf166cf5e",
+      "sha256": "755035ae7473ba6e6619bf3cab52f189ed97987a4aef3e6ff17560bbf166cf5e",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/pipeline.py",
+      "bytes": 6988,
+      "source_bytes": 6988,
+      "source_sha256": "7dd4c24d8c84dfd99ac17976f886cbbd7fa219f0fda206de3045e26a4e45c268",
+      "sha256": "7dd4c24d8c84dfd99ac17976f886cbbd7fa219f0fda206de3045e26a4e45c268",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/prepare_reviewed3291.py",
+      "bytes": 17205,
+      "source_bytes": 17224,
+      "source_sha256": "26f3ef76669c1e36476ed7e97e199af8f1f24d5d0296697a9a83a41000fe2ce4",
+      "sha256": "1067cf0f1af2ab59e6dbb831add8aa23367ded68f8f1ec9e5e705f65d748ed5a",
+      "transformations": [
+        "machine-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/proposals.py",
+      "bytes": 3592,
+      "source_bytes": 3592,
+      "source_sha256": "6ba4d6db93cffeaa5a50f259198fc1bee33ced0040db1ba306e71d320e7b6581",
+      "sha256": "6ba4d6db93cffeaa5a50f259198fc1bee33ced0040db1ba306e71d320e7b6581",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/public_captcha_archive.py",
+      "bytes": 12546,
+      "source_bytes": 12546,
+      "source_sha256": "6d983fd36443cb5faa3bb62f073dd82ba0f0725bf14869923823901a0684172a",
+      "sha256": "6d983fd36443cb5faa3bb62f073dd82ba0f0725bf14869923823901a0684172a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/real_metrics.py",
+      "bytes": 994,
+      "source_bytes": 994,
+      "source_sha256": "6e65adef69311feadd1ac06a173ebdc9aebda7c4f2ca23484813d7db6f61921f",
+      "sha256": "6e65adef69311feadd1ac06a173ebdc9aebda7c4f2ca23484813d7db6f61921f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/report_real.py",
+      "bytes": 5471,
+      "source_bytes": 5471,
+      "source_sha256": "1069407ff245f40e8bc5ccb55e289fe63f1f1e2c8d1caefa51134510b5debb59",
+      "sha256": "1069407ff245f40e8bc5ccb55e289fe63f1f1e2c8d1caefa51134510b5debb59",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/restore_current_captcha_dataset.py",
+      "bytes": 6120,
+      "source_bytes": 6120,
+      "source_sha256": "138355d8e581b8f4e08cdebf50d932445c1c86210932a2d9c60620ee06a126fe",
+      "sha256": "138355d8e581b8f4e08cdebf50d932445c1c86210932a2d9c60620ee06a126fe",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/resume_check.py",
+      "bytes": 3697,
+      "source_bytes": 3697,
+      "source_sha256": "647e3da2ec20089bacca897497194a1e40ce53a4d6b5ce67db88dea8cd3011b3",
+      "sha256": "647e3da2ec20089bacca897497194a1e40ce53a4d6b5ce67db88dea8cd3011b3",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/retention.py",
+      "bytes": 747,
+      "source_bytes": 747,
+      "source_sha256": "ca7c70c71014df18e8ac34a72b74028ce20d2a4ec7a0bbdfe96dc643441643c8",
+      "sha256": "ca7c70c71014df18e8ac34a72b74028ce20d2a4ec7a0bbdfe96dc643441643c8",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/run_registry.py",
+      "bytes": 1300,
+      "source_bytes": 1300,
+      "source_sha256": "3b7e2428f0b96d421ed0a3efb82fed3361986a2c263e1db66312d1fee21cbf08",
+      "sha256": "3b7e2428f0b96d421ed0a3efb82fed3361986a2c263e1db66312d1fee21cbf08",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/select_real_checkpoint.py",
+      "bytes": 2855,
+      "source_bytes": 2855,
+      "source_sha256": "618e66960e99bc2a9e961812361e45de9854040bbb74c05ffe72563b72ffb34b",
+      "sha256": "618e66960e99bc2a9e961812361e45de9854040bbb74c05ffe72563b72ffb34b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/stage_public_captcha_datasets.py",
+      "bytes": 51185,
+      "source_bytes": 51185,
+      "source_sha256": "8783856aa5ad2d7f68947fdcb023e51985624895b029b67013d74a22dc806883",
+      "sha256": "8783856aa5ad2d7f68947fdcb023e51985624895b029b67013d74a22dc806883",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/stage_public_captcha_models.py",
+      "bytes": 31771,
+      "source_bytes": 31771,
+      "source_sha256": "4fe536b540621987f5232078701d2f5a07609ce9a610f2fd9070652091546bbe",
+      "sha256": "4fe536b540621987f5232078701d2f5a07609ce9a610f2fd9070652091546bbe",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/stage_public_captcha_transport.py",
+      "bytes": 21659,
+      "source_bytes": 21659,
+      "source_sha256": "b84ec04a161dcbff1ec3546aa988ae339b0dfdf269991945717981abd5cf5def",
+      "sha256": "b84ec04a161dcbff1ec3546aa988ae339b0dfdf269991945717981abd5cf5def",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/stage_public_code.py",
+      "bytes": 25053,
+      "source_bytes": 25053,
+      "source_sha256": "8795713c47e09ffe1737a6b73c0c871ca6a80125b61a3e14fddbaf66e25e0f00",
+      "sha256": "8795713c47e09ffe1737a6b73c0c871ca6a80125b61a3e14fddbaf66e25e0f00",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/synthetic.py",
+      "bytes": 4327,
+      "source_bytes": 4327,
+      "source_sha256": "fe1496c45aa89b3ca32650786d5897c7db668beb783716d9ccff22bedc1aab5c",
+      "sha256": "fe1496c45aa89b3ca32650786d5897c7db668beb783716d9ccff22bedc1aab5c",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/synthetic_black_chinese4.py",
+      "bytes": 11186,
+      "source_bytes": 11186,
+      "source_sha256": "f082c3cd03c680aa38854e4e291aea588939d517aac28bce94e4df0f9b91c1b9",
+      "sha256": "f082c3cd03c680aa38854e4e291aea588939d517aac28bce94e4df0f9b91c1b9",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/synthetic_original.py",
+      "bytes": 10910,
+      "source_bytes": 10910,
+      "source_sha256": "4c715ebe8ca5f24179be1837204b22dc63f2191e4239107e4196d1cc191f23cd",
+      "sha256": "4c715ebe8ca5f24179be1837204b22dc63f2191e4239107e4196d1cc191f23cd",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/tax_captcha.py",
+      "bytes": 1563,
+      "source_bytes": 1563,
+      "source_sha256": "5a9416a35908254a6da0598b937e3ceb1632263d307ca100247ce20349e41703",
+      "sha256": "5a9416a35908254a6da0598b937e3ceb1632263d307ca100247ce20349e41703",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/train_bootstrap.py",
+      "bytes": 3695,
+      "source_bytes": 3695,
+      "source_sha256": "79602080649345c1b3bc131358504b3ca055c7a81a16c476ada361c35a5e4a7b",
+      "sha256": "79602080649345c1b3bc131358504b3ca055c7a81a16c476ada361c35a5e4a7b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/scripts/verify_artifacts.py",
+      "bytes": 10059,
+      "source_bytes": 10059,
+      "source_sha256": "c462022b0fc0080092b586d13b1a1980132bcc0920b5d46e3fe943450ad815e8",
+      "sha256": "c462022b0fc0080092b586d13b1a1980132bcc0920b5d46e3fe943450ad815e8",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_annotate_assisted_test.py",
+      "bytes": 22644,
+      "source_bytes": 22644,
+      "source_sha256": "9703e417d92a608e0edda173bbec63507e9faa6b744b5492f34b88fdd159e4fe",
+      "sha256": "9703e417d92a608e0edda173bbec63507e9faa6b744b5492f34b88fdd159e4fe",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_annotate_blind_test.py",
+      "bytes": 10375,
+      "source_bytes": 10375,
+      "source_sha256": "93cc9071cc59db5aa16113661126d3692150670f2e2696adcec3992767ec4c99",
+      "sha256": "93cc9071cc59db5aa16113661126d3692150670f2e2696adcec3992767ec4c99",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_annotation_connections.py",
+      "bytes": 1879,
+      "source_bytes": 1879,
+      "source_sha256": "d6c61ca8fa2fe13dbc92c8503fc087750dd68cc0fd8b17a8cc02699f9438a368",
+      "sha256": "d6c61ca8fa2fe13dbc92c8503fc087750dd68cc0fd8b17a8cc02699f9438a368",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_annotation_save_timeout.py",
+      "bytes": 4226,
+      "source_bytes": 4226,
+      "source_sha256": "d9242014169fbe24eb64643f98b3721519a17e4b31257703e16ebb3cee20039d",
+      "sha256": "d9242014169fbe24eb64643f98b3721519a17e4b31257703e16ebb3cee20039d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_asset_registry.py",
+      "bytes": 15175,
+      "source_bytes": 15175,
+      "source_sha256": "01b7525e2739ee20275a7719d7904360e7071cf029ceaa99baa4043a1f2e3528",
+      "sha256": "01b7525e2739ee20275a7719d7904360e7071cf029ceaa99baa4043a1f2e3528",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_average_ocr_checkpoints.py",
+      "bytes": 8774,
+      "source_bytes": 8774,
+      "source_sha256": "9605a3846fe0c614da5fa56d7c794a92fb17574fdeea239c1763cf23f259ef06",
+      "sha256": "9605a3846fe0c614da5fa56d7c794a92fb17574fdeea239c1763cf23f259ef06",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_backup.py",
+      "bytes": 860,
+      "source_bytes": 860,
+      "source_sha256": "5d21166cfec6ea8a42b2708d7658b608d38bd79ccccb6f3cdce4dde05168444d",
+      "sha256": "5d21166cfec6ea8a42b2708d7658b608d38bd79ccccb6f3cdce4dde05168444d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_bn.py",
+      "bytes": 872,
+      "source_bytes": 872,
+      "source_sha256": "5e775f038d9883de9678af0cdba81fb6013c9fc23c36115c8880299dcb86d5d6",
+      "sha256": "5e775f038d9883de9678af0cdba81fb6013c9fc23c36115c8880299dcb86d5d6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_build_full_data_masked.py",
+      "bytes": 8426,
+      "source_bytes": 8426,
+      "source_sha256": "7e13c664ae591f050ce2a3a759fe0978287aa76cc7bf370b2a294354903b202d",
+      "sha256": "7e13c664ae591f050ce2a3a759fe0978287aa76cc7bf370b2a294354903b202d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_build_full_data_replay.py",
+      "bytes": 5811,
+      "source_bytes": 5811,
+      "source_sha256": "964e314febe83d66903bea3b57a215daa2e064c4fbb3c2b64d61f8570a914e2a",
+      "sha256": "964e314febe83d66903bea3b57a215daa2e064c4fbb3c2b64d61f8570a914e2a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_build_supplemental_synthetic_test.py",
+      "bytes": 9135,
+      "source_bytes": 9135,
+      "source_sha256": "918c4448c09daeb40fd65f13c7812c3125cdccec428942b30ef6ba1abfa2bcfa",
+      "sha256": "918c4448c09daeb40fd65f13c7812c3125cdccec428942b30ef6ba1abfa2bcfa",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_bundle_runtime.py",
+      "bytes": 878,
+      "source_bytes": 878,
+      "source_sha256": "05eda7a60335ea8e9cf18ceabd56eb7d0f4d412c7f66be1a4870fb9757d51a05",
+      "sha256": "05eda7a60335ea8e9cf18ceabd56eb7d0f4d412c7f66be1a4870fb9757d51a05",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_collect_overnight.py",
+      "bytes": 16879,
+      "source_bytes": 16879,
+      "source_sha256": "ecb6e952d7b52993f7ffb5decff11e63d946fd00b51c399ef58e4707de417afd",
+      "sha256": "ecb6e952d7b52993f7ffb5decff11e63d946fd00b51c399ef58e4707de417afd",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_collect_real_blind_test.py",
+      "bytes": 25106,
+      "source_bytes": 25106,
+      "source_sha256": "b05e002b619d6e110ee82027ea6d1cbe2bf976408ed36b7fad554b998b30f822",
+      "sha256": "b05e002b619d6e110ee82027ea6d1cbe2bf976408ed36b7fad554b998b30f822",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_color_business_metrics.py",
+      "bytes": 1094,
+      "source_bytes": 1094,
+      "source_sha256": "d9416cab013c816074771f78eaa78a3166231c48c79da78fe6bcbec7c5549d25",
+      "sha256": "d9416cab013c816074771f78eaa78a3166231c48c79da78fe6bcbec7c5549d25",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_colors.py",
+      "bytes": 1138,
+      "source_bytes": 1138,
+      "source_sha256": "56af449b9392cb95ceb3219fbe61e7f439d71ab9c15a6a2e8edaa2b2e6e7d4dd",
+      "sha256": "56af449b9392cb95ceb3219fbe61e7f439d71ab9c15a6a2e8edaa2b2e6e7d4dd",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_ctc_beam_candidate.py",
+      "bytes": 6541,
+      "source_bytes": 6541,
+      "source_sha256": "51984d0e493a104b8fad4790b1310e635599a5badd9e99b47413b724bc6a9fd3",
+      "sha256": "51984d0e493a104b8fad4790b1310e635599a5badd9e99b47413b724bc6a9fd3",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_ctc_compact_cache.py",
+      "bytes": 7019,
+      "source_bytes": 7019,
+      "source_sha256": "35b2b2213a7fc5fb2af4f02f7e81b4da0b671f9feaf8c2b27ecf409142b60725",
+      "sha256": "35b2b2213a7fc5fb2af4f02f7e81b4da0b671f9feaf8c2b27ecf409142b60725",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_ctc_force_align_candidate.py",
+      "bytes": 6136,
+      "source_bytes": 6136,
+      "source_sha256": "c20a213d14efc9c5b508c2a659778fabd40c6a5053a23069ef600d8071f8190b",
+      "sha256": "c20a213d14efc9c5b508c2a659778fabd40c6a5053a23069ef600d8071f8190b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_ctc_tokens.py",
+      "bytes": 1087,
+      "source_bytes": 1087,
+      "source_sha256": "8ae626bc86c09b29e899d66a9b7104804b4a3abbc324823d3b971eee514a602d",
+      "sha256": "8ae626bc86c09b29e899d66a9b7104804b4a3abbc324823d3b971eee514a602d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_derive.py",
+      "bytes": 1897,
+      "source_bytes": 1897,
+      "source_sha256": "22afdbc1b4f88fc4ccd13517bdbfd99571c8dfa827635faf173962924b971ada",
+      "sha256": "22afdbc1b4f88fc4ccd13517bdbfd99571c8dfa827635faf173962924b971ada",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_domain_head_candidate.py",
+      "bytes": 5878,
+      "source_bytes": 5878,
+      "source_sha256": "6bbee5b512740aba55e664df852a5473da7b0f0a87eb2356f00bfaa8eb2e733f",
+      "sha256": "6bbee5b512740aba55e664df852a5473da7b0f0a87eb2356f00bfaa8eb2e733f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_evaluation_data.py",
+      "bytes": 1329,
+      "source_bytes": 1329,
+      "source_sha256": "fa2bd56eee5eb77329f0c9caafccaa7c53a211a340ae4f1f23cfcdb6660c5e3e",
+      "sha256": "fa2bd56eee5eb77329f0c9caafccaa7c53a211a340ae4f1f23cfcdb6660c5e3e",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_expand_reviewed_head.py",
+      "bytes": 1501,
+      "source_bytes": 1501,
+      "source_sha256": "7f5b3adc5792f74232a3d95649d77a11f8b6675e21b258fa2e6292d8bcf553ea",
+      "sha256": "7f5b3adc5792f74232a3d95649d77a11f8b6675e21b258fa2e6292d8bcf553ea",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_experiment_lock.py",
+      "bytes": 4456,
+      "source_bytes": 4456,
+      "source_sha256": "5808ea2ac4047fed5f874dae0be406d859823a53fd167913b65d7bba7354e38c",
+      "sha256": "5808ea2ac4047fed5f874dae0be406d859823a53fd167913b65d7bba7354e38c",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_external_backup.py",
+      "bytes": 2016,
+      "source_bytes": 2016,
+      "source_sha256": "0b02aa80b8e56b8a4116da4c6173537fb6e39610f333a57a063170dc63ec8413",
+      "sha256": "0b02aa80b8e56b8a4116da4c6173537fb6e39610f333a57a063170dc63ec8413",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_full_data_eval_core.py",
+      "bytes": 9776,
+      "source_bytes": 9776,
+      "source_sha256": "0b7967416fed4ece9ed91bf2d83cd5900aee2cee36563074877f7a22425fee5f",
+      "sha256": "0b7967416fed4ece9ed91bf2d83cd5900aee2cee36563074877f7a22425fee5f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_full_data_evaluate_cli.py",
+      "bytes": 4462,
+      "source_bytes": 4462,
+      "source_sha256": "4b0d50c943f7d09d961fe88f30c9cd82dc08cd0a1bafe79d2017114dbc3bdee6",
+      "sha256": "4b0d50c943f7d09d961fe88f30c9cd82dc08cd0a1bafe79d2017114dbc3bdee6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_full_data_export.py",
+      "bytes": 7186,
+      "source_bytes": 7186,
+      "source_sha256": "6c08bedcaf6bcbe84e5cc6ad7627d8ddfcbcdb670805624d64d41b03b76077b2",
+      "sha256": "6c08bedcaf6bcbe84e5cc6ad7627d8ddfcbcdb670805624d64d41b03b76077b2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_full_data_final.py",
+      "bytes": 9631,
+      "source_bytes": 9631,
+      "source_sha256": "dc7fc5b080c3a6ee867da318da816b5afcf7965307f443a21e5baaee3d2ebedb",
+      "sha256": "dc7fc5b080c3a6ee867da318da816b5afcf7965307f443a21e5baaee3d2ebedb",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_full_data_postprocess.py",
+      "bytes": 4207,
+      "source_bytes": 4207,
+      "source_sha256": "e2910590bc2b15862b71e911693b5afe873bd1884c3c28209b9c42014338ec0b",
+      "sha256": "e2910590bc2b15862b71e911693b5afe873bd1884c3c28209b9c42014338ec0b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_full_data_predict.py",
+      "bytes": 2883,
+      "source_bytes": 2883,
+      "source_sha256": "ff86db657750ceb76799b970d0924cc6f32d1a18bbff67cceec680ed4fc72084",
+      "sha256": "ff86db657750ceb76799b970d0924cc6f32d1a18bbff67cceec680ed4fc72084",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_full_data_synthetic_locked_evaluate.py",
+      "bytes": 10911,
+      "source_bytes": 10911,
+      "source_sha256": "7dd18d0cda21adac3d5ed233af8b271e5955e2d86bfcd74c740e7770355a8a85",
+      "sha256": "7dd18d0cda21adac3d5ed233af8b271e5955e2d86bfcd74c740e7770355a8a85",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_generate_full_data_proposals.py",
+      "bytes": 13625,
+      "source_bytes": 13625,
+      "source_sha256": "a62025a054a16e287701ea4aee6ef8326f74ffc9ffe45803edd86ee9be4a62bb",
+      "sha256": "a62025a054a16e287701ea4aee6ef8326f74ffc9ffe45803edd86ee9be4a62bb",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_generate_mps_proposals.py",
+      "bytes": 5491,
+      "source_bytes": 5491,
+      "source_sha256": "057eaa298bf6b2ce1566444eca2de35a8490246e3be2ad50f0edb880a8259eda",
+      "sha256": "057eaa298bf6b2ce1566444eca2de35a8490246e3be2ad50f0edb880a8259eda",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_identity.py",
+      "bytes": 1897,
+      "source_bytes": 1897,
+      "source_sha256": "3e9cc2960513c757022c3d42c69ba84bd8139a51a8eed8bd5380809224e4618d",
+      "sha256": "3e9cc2960513c757022c3d42c69ba84bd8139a51a8eed8bd5380809224e4618d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_model_probability_adapter.py",
+      "bytes": 1453,
+      "source_bytes": 1453,
+      "source_sha256": "c6ce8f67f3bf1e8a4c3f231896d750679bec97c270dae990e0aa4b5207a06ca0",
+      "sha256": "c6ce8f67f3bf1e8a4c3f231896d750679bec97c270dae990e0aa4b5207a06ca0",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_mps_export_predictions.py",
+      "bytes": 7391,
+      "source_bytes": 7391,
+      "source_sha256": "3582f0687680f571f303485175f854c41fc31b22f723d55652ba8d2ff1aeba71",
+      "sha256": "3582f0687680f571f303485175f854c41fc31b22f723d55652ba8d2ff1aeba71",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_mps_predict.py",
+      "bytes": 3887,
+      "source_bytes": 3887,
+      "source_sha256": "3c0754c676b5779427d6a74ee9876aea6b9b4e28a7919fc967fb0be958903a70",
+      "sha256": "3c0754c676b5779427d6a74ee9876aea6b9b4e28a7919fc967fb0be958903a70",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_mps_resume.py",
+      "bytes": 17467,
+      "source_bytes": 17467,
+      "source_sha256": "38cea1c692ca89c5f386df71f3d8120c8a97c46b8fe1cf392f3db1808869b773",
+      "sha256": "38cea1c692ca89c5f386df71f3d8120c8a97c46b8fe1cf392f3db1808869b773",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_mps_warmstart.py",
+      "bytes": 2651,
+      "source_bytes": 2651,
+      "source_sha256": "ad6c728b5a79285000b75fe7c5cd45f87a350c9992cd65e5812ccdd0d10e201d",
+      "sha256": "ad6c728b5a79285000b75fe7c5cd45f87a350c9992cd65e5812ccdd0d10e201d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_pipeline.py",
+      "bytes": 3041,
+      "source_bytes": 3041,
+      "source_sha256": "3b8a6dfb3c2acbd0d87160994ffbb580143720ade60b1dc3d67d3954720686d8",
+      "sha256": "3b8a6dfb3c2acbd0d87160994ffbb580143720ade60b1dc3d67d3954720686d8",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_prepare_reviewed3291.py",
+      "bytes": 5885,
+      "source_bytes": 5885,
+      "source_sha256": "58e632788ba3e9919048d6a98e4e5aaa4f34462a9795409389d2ec3bcadef966",
+      "sha256": "58e632788ba3e9919048d6a98e4e5aaa4f34462a9795409389d2ec3bcadef966",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_proposals.py",
+      "bytes": 2150,
+      "source_bytes": 2150,
+      "source_sha256": "dda4da06378bbee1b667b60f284bb377ae11a2a6d99794034cff89955fb3a252",
+      "sha256": "dda4da06378bbee1b667b60f284bb377ae11a2a6d99794034cff89955fb3a252",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_public_captcha_transport.py",
+      "bytes": 9058,
+      "source_bytes": 9058,
+      "source_sha256": "6d47149c6d52e47a753c5f49d03e3173368f5b64fc70bad8408ac7b0c389b642",
+      "sha256": "6d47149c6d52e47a753c5f49d03e3173368f5b64fc70bad8408ac7b0c389b642",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_real_metrics.py",
+      "bytes": 1343,
+      "source_bytes": 1343,
+      "source_sha256": "e88b587ad3a608bfe8ac41c1ca020001df7cd54f76aea8ce03ceb38e95b2e114",
+      "sha256": "e88b587ad3a608bfe8ac41c1ca020001df7cd54f76aea8ce03ceb38e95b2e114",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_restore_current_captcha_dataset.py",
+      "bytes": 2809,
+      "source_bytes": 2809,
+      "source_sha256": "384dc66eeffc899deab1ba455ab86630a6908c373c383fe0c1c0630850f060f2",
+      "sha256": "384dc66eeffc899deab1ba455ab86630a6908c373c383fe0c1c0630850f060f2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_retention.py",
+      "bytes": 1134,
+      "source_bytes": 1134,
+      "source_sha256": "24d976d9d69f65d46044844cafcebdd8347a5423ff113bfc3020b5d955c0e919",
+      "sha256": "24d976d9d69f65d46044844cafcebdd8347a5423ff113bfc3020b5d955c0e919",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_run_storage.py",
+      "bytes": 874,
+      "source_bytes": 874,
+      "source_sha256": "db9677f31980e3c0cf62d4c28fb2a680f1081b7cb7c614fbd4b60e73cc23a855",
+      "sha256": "db9677f31980e3c0cf62d4c28fb2a680f1081b7cb7c614fbd4b60e73cc23a855",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_schedule.py",
+      "bytes": 798,
+      "source_bytes": 798,
+      "source_sha256": "f15f93977c02d9899a2d9465ac898142cedfe100db2a40ba0ea6294901101d3e",
+      "sha256": "f15f93977c02d9899a2d9465ac898142cedfe100db2a40ba0ea6294901101d3e",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_stage_public_captcha_datasets.py",
+      "bytes": 14849,
+      "source_bytes": 14848,
+      "source_sha256": "e33cf964620b9e792e9f62e5b0f865675bd86995cbe0fa32d1df10dbdc151ca8",
+      "sha256": "cd6b1b4edbfc514e2c5e0460d3a725954b21eee1a8f4fc4fa7d01b58790f0c02",
+      "transformations": [
+        "personal-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_stage_public_captcha_models.py",
+      "bytes": 6132,
+      "source_bytes": 6133,
+      "source_sha256": "cc12a0de11a43f601a8c08d9e692d5fd54fc7c028c7349231665f2032eb36425",
+      "sha256": "9669d527025d02f9e63b446f4ec4a710ec3a25d4039af94de2e6552aaf1403b3",
+      "transformations": [
+        "personal-path-placeholder"
+      ],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_stage_public_code.py",
+      "bytes": 17844,
+      "source_bytes": 17844,
+      "source_sha256": "e90e55a9b42ecd1fa659d187684a26482437b6baf4518770d7a33180766f18b2",
+      "sha256": "e90e55a9b42ecd1fa659d187684a26482437b6baf4518770d7a33180766f18b2",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_synthetic_black_chinese4.py",
+      "bytes": 6315,
+      "source_bytes": 6315,
+      "source_sha256": "6318a792c72597d3151c951441c36dce5a50d56af572beaf8bccd82f6aff3308",
+      "sha256": "6318a792c72597d3151c951441c36dce5a50d56af572beaf8bccd82f6aff3308",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_synthetic_original.py",
+      "bytes": 4748,
+      "source_bytes": 4748,
+      "source_sha256": "1c20f11bbcbde5ceb3e6999a3686c859404707dc7d12c3c0fd81ce3ea732d27a",
+      "sha256": "1c20f11bbcbde5ceb3e6999a3686c859404707dc7d12c3c0fd81ce3ea732d27a",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/tests/test_tax_captcha.py",
+      "bytes": 5144,
+      "source_bytes": 5144,
+      "source_sha256": "177d2f2c1a36b629294287f560002b2ee382530ad7e64636c32affda877770b6",
+      "sha256": "177d2f2c1a36b629294287f560002b2ee382530ad7e64636c32affda877770b6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "local-finetune/vendor/PaddleOCR-src/LICENSE",
+      "bytes": 11376,
+      "source_bytes": 11376,
+      "source_sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e",
+      "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "测试记录/scripts/prepare.py",
+      "bytes": 3386,
+      "source_bytes": 3386,
+      "source_sha256": "d2e24f8ec33cf70480b548f37fae5ac28eea68c6bac443be061d346fd23d97d0",
+      "sha256": "d2e24f8ec33cf70480b548f37fae5ac28eea68c6bac443be061d346fd23d97d0",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "测试记录/scripts/report.py",
+      "bytes": 18401,
+      "source_bytes": 18401,
+      "source_sha256": "ae1ca7006987ad0737999f3c9a4a4ffb1a4af0a759e6772bfcf683ccca4a5300",
+      "sha256": "ae1ca7006987ad0737999f3c9a4a4ffb1a4af0a759e6772bfcf683ccca4a5300",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "测试记录/scripts/run.py",
+      "bytes": 3251,
+      "source_bytes": 3251,
+      "source_sha256": "7b3196883e0329ce988da5c0f87d1ff3cf156d55558da482e328afe0c62dd382",
+      "sha256": "7b3196883e0329ce988da5c0f87d1ff3cf156d55558da482e328afe0c62dd382",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "测试记录/scripts/validate_artifacts.py",
+      "bytes": 2494,
+      "source_bytes": 2494,
+      "source_sha256": "87e51d4b9f90183ab9ba1ce9febb37a864e6650c60bf6b1a868fa8ec8b33932f",
+      "sha256": "87e51d4b9f90183ab9ba1ce9febb37a864e6650c60bf6b1a868fa8ec8b33932f",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "测试记录/scripts/verify.py",
+      "bytes": 4045,
+      "source_bytes": 4045,
+      "source_sha256": "4150236dec7225b8424905be4a20a3b27db928bd346b7110af5e72d476581db7",
+      "sha256": "4150236dec7225b8424905be4a20a3b27db928bd346b7110af5e72d476581db7",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "测试记录/scripts/worker-v1.py",
+      "bytes": 7110,
+      "source_bytes": 7110,
+      "source_sha256": "b74e1a02b95eb29d454490ad8b90726700ae8c3479912822fa5f67df6d166970",
+      "sha256": "b74e1a02b95eb29d454490ad8b90726700ae8c3479912822fa5f67df6d166970",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "测试记录/scripts/worker.py",
+      "bytes": 7352,
+      "source_bytes": 7352,
+      "source_sha256": "72aac32c2552ab5fc14ea3d12c4f9f5ae2c542b5e4025eae20cfe1eacd0fdff3",
+      "sha256": "72aac32c2552ab5fc14ea3d12c4f9f5ae2c542b5e4025eae20cfe1eacd0fdff3",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/build_report.py",
+      "bytes": 37916,
+      "source_bytes": 37916,
+      "source_sha256": "0c8447017cc7b1474c4f95be67029c52732fae1a71e9c0fa7c289a1906e13776",
+      "sha256": "0c8447017cc7b1474c4f95be67029c52732fae1a71e9c0fa7c289a1906e13776",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/evaluate-v1.py",
+      "bytes": 5791,
+      "source_bytes": 5791,
+      "source_sha256": "5df8901221f2b194a522e3689ad433b9519ff0052eb09c2534994ed7517b88e9",
+      "sha256": "5df8901221f2b194a522e3689ad433b9519ff0052eb09c2534994ed7517b88e9",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/evaluate.py",
+      "bytes": 6366,
+      "source_bytes": 6366,
+      "source_sha256": "8c7096c3960f4c75486fc7a282d452c6fbe87af95a347da2d4fe621e64f572f4",
+      "sha256": "8c7096c3960f4c75486fc7a282d452c6fbe87af95a347da2d4fe621e64f572f4",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/prepare_public.py",
+      "bytes": 5430,
+      "source_bytes": 5430,
+      "source_sha256": "bdaf158d95ff09253131505c089363b2d3fe3bc10e1e013a2dec644d8b431568",
+      "sha256": "bdaf158d95ff09253131505c089363b2d3fe3bc10e1e013a2dec644d8b431568",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/run.py",
+      "bytes": 3276,
+      "source_bytes": 3276,
+      "source_sha256": "eb67a09d7210505b0acb6a8643123c3f3e5b49965de5311fdbc5dd3112f2d998",
+      "sha256": "eb67a09d7210505b0acb6a8643123c3f3e5b49965de5311fdbc5dd3112f2d998",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/validate_report.py",
+      "bytes": 3229,
+      "source_bytes": 3229,
+      "source_sha256": "a1649092b3ede7c6cc1fab498366181c22a6cecc6eaa49913a9475c4ba4d4c87",
+      "sha256": "a1649092b3ede7c6cc1fab498366181c22a6cecc6eaa49913a9475c4ba4d4c87",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/__init__.py",
+      "bytes": 96,
+      "source_bytes": 96,
+      "source_sha256": "66ffd5d6557cfee3a07f39b18e9861591d9cb58bfc65f58a40ad094d8368a004",
+      "sha256": "66ffd5d6557cfee3a07f39b18e9861591d9cb58bfc65f58a40ad094d8368a004",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/__main__.py",
+      "bytes": 5623,
+      "source_bytes": 5623,
+      "source_sha256": "5d0bdddb29a96f853ede7953bcfc9b9befcefded1e4b864704268ef57e2447c3",
+      "sha256": "5d0bdddb29a96f853ede7953bcfc9b9befcefded1e4b864704268ef57e2447c3",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/all_possible_mappings_ted.py",
+      "bytes": 7466,
+      "source_bytes": 7466,
+      "source_sha256": "b22527822205a34eb4c3defd92ea07cd5d9ec8726a76b206f5aea73063f18f02",
+      "sha256": "b22527822205a34eb4c3defd92ea07cd5d9ec8726a76b206f5aea73063f18f02",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/apted.py",
+      "bytes": 17041,
+      "source_bytes": 17041,
+      "source_sha256": "63b173d26db1c48062b0911e3c8df294935aa71447b3606d81d6050ada09a582",
+      "sha256": "63b173d26db1c48062b0911e3c8df294935aa71447b3606d81d6050ada09a582",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/config.py",
+      "bytes": 11835,
+      "source_bytes": 11835,
+      "source_sha256": "deca4418d140f523a7781df8aff5964b30d1ec22d67edb2f3b63e5a4d80aaed1",
+      "sha256": "deca4418d140f523a7781df8aff5964b30d1ec22d67edb2f3b63e5a4d80aaed1",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/helpers.py",
+      "bytes": 3993,
+      "source_bytes": 3993,
+      "source_sha256": "159f27c2bd72a52bbeac59cc48ea2453038b22223315513911910865689d39d6",
+      "sha256": "159f27c2bd72a52bbeac59cc48ea2453038b22223315513911910865689d39d6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/node_indexer.py",
+      "bytes": 12660,
+      "source_bytes": 12660,
+      "source_sha256": "efcd5c85b284998861eaeb5d03ad219eb0fce5e6c7f4aa3b8761521f5804ebbb",
+      "sha256": "efcd5c85b284998861eaeb5d03ad219eb0fce5e6c7f4aa3b8761521f5804ebbb",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/resources/correctness_test_cases.json",
+      "bytes": 9160,
+      "source_bytes": 9160,
+      "source_sha256": "151ff58af760bcd11aabe7dcc69f9bb0737ee5c6d2649b2ba31adbd253564eaa",
+      "sha256": "151ff58af760bcd11aabe7dcc69f9bb0737ee5c6d2649b2ba31adbd253564eaa",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/resources/mini.json",
+      "bytes": 8856,
+      "source_bytes": 8856,
+      "source_sha256": "4b8c5c6c1d5a04805e2f51a76966eb014700bcc0f041ec00ed8e4207ad45688d",
+      "sha256": "4b8c5c6c1d5a04805e2f51a76966eb014700bcc0f041ec00ed8e4207ad45688d",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "not-python",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/single_path_functions.py",
+      "bytes": 26904,
+      "source_bytes": 26904,
+      "source_sha256": "60000178b999dd01736f87d910bc367d31a8108c9027226366c2c0f0c0db87f7",
+      "sha256": "60000178b999dd01736f87d910bc367d31a8108c9027226366c2c0f0c0db87f7",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/tests/__init__.py",
+      "bytes": 1301,
+      "source_bytes": 1301,
+      "source_sha256": "b551fd9d26f30263d0f4904fd66fc25b62c406a256f85b70624a7d9a54aee906",
+      "sha256": "b551fd9d26f30263d0f4904fd66fc25b62c406a256f85b70624a7d9a54aee906",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/tests/test_chained.py",
+      "bytes": 3425,
+      "source_bytes": 3425,
+      "source_sha256": "15e322b73eab3ed06f9ff2a8af4311662717fe0efe6b258d7b80d11c746ffbe6",
+      "sha256": "15e322b73eab3ed06f9ff2a8af4311662717fe0efe6b258d7b80d11c746ffbe6",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/tests/test_correctness.py",
+      "bytes": 3378,
+      "source_bytes": 3378,
+      "source_sha256": "180b71ef0e760c206a541a3dd9327e5d8bc7c7207b0261d1c2bb94074206a51b",
+      "sha256": "180b71ef0e760c206a541a3dd9327e5d8bc7c7207b0261d1c2bb94074206a51b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/vendor/apted/tests/test_per_edit_operation_correctness.py",
+      "bytes": 2708,
+      "source_bytes": 2708,
+      "source_sha256": "ecb94e42d0c76299467144de2b089e17a3ef3963ef26b11030586458c5aa3676",
+      "sha256": "ecb94e42d0c76299467144de2b089e17a3ef3963ef26b11030586458c5aa3676",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/verify.py",
+      "bytes": 6002,
+      "source_bytes": 6002,
+      "source_sha256": "6ea6192db04d1cbc3aa21004d15814270f4a18d28e85a10c4d7ff8d738488ad5",
+      "sha256": "6ea6192db04d1cbc3aa21004d15814270f4a18d28e85a10c4d7ff8d738488ad5",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/worker-main.py",
+      "bytes": 7475,
+      "source_bytes": 7475,
+      "source_sha256": "7b20ce84b77c5375585420ccc2e71535ca3b7a93d9e4963e07ff8656ff72918b",
+      "sha256": "7b20ce84b77c5375585420ccc2e71535ca3b7a93d9e4963e07ff8656ff72918b",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/scripts/worker.py",
+      "bytes": 7587,
+      "source_bytes": 7587,
+      "source_sha256": "1044307ab704a57cd7db6156b67b816f337040710732389e68358fad4b688d22",
+      "sha256": "1044307ab704a57cd7db6156b67b816f337040710732389e68358fad4b688d22",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/sources/table_metric.py",
+      "bytes": 6230,
+      "source_bytes": 6230,
+      "source_sha256": "5694f070d87ffb0a919b326ec293abb70fd9eae00b3a1dc00983dd4e8b20216e",
+      "sha256": "5694f070d87ffb0a919b326ec293abb70fd9eae00b3a1dc00983dd4e8b20216e",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/sources/table_postprocess.py",
+      "bytes": 4100,
+      "source_bytes": 4100,
+      "source_sha256": "6aa7e91b3f52371cd5e62bcc30bb5bbc8c3d7c7dd5c80862024bbae8929b7762",
+      "sha256": "6aa7e91b3f52371cd5e62bcc30bb5bbc8c3d7c7dd5c80862024bbae8929b7762",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    },
+    {
+      "path": "研究与实测记录/sources/table_utils.py",
+      "bytes": 8420,
+      "source_bytes": 8420,
+      "source_sha256": "febb662ee1be4e97343833c3844321e8ac3d4f29452fd2ceeef5f965add9b731",
+      "sha256": "febb662ee1be4e97343833c3844321e8ac3d4f29452fd2ceeef5f965add9b731",
+      "transformations": [],
+      "source_role": "current-source-or-support",
+      "compile_status": "passed",
+      "reference_only": false
+    }
+  ]
+}

@@ -1,0 +1,3042 @@
+{
+  "schema": 2,
+  "generated_utc": "2026-12-06T08:15:53.624516+00:00",
+  "status": "final local bilingual learning report; remote model root/dataset verified; explicit remaining boundaries retained",
+  "source_access": "small structured local receipts and source code only; no model inference, weights rehash or raw network logs",
+  "privacy": {
+    "positive_field_projection_only": true,
+    "private_absolute_paths_included": false,
+    "raw_network_responses_included": false,
+    "credentials_server_ips_invoice_fields_included": false
+  },
+  "locator_roots": {
+    "project-relative": "repository/workspace root",
+    "asset-root-relative": "CAPTCHA_ASSET_ROOT configured privately; physical mount/user prefix omitted"
+  },
+  "entries": [
+    {
+      "id": "E01",
+      "title": "Frozen originals, annotation status, split and exposure",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/data-audit/audit.json",
+          "path_kind": "project-relative",
+          "bytes": 26260,
+          "sha256": "a7c5b852d5e45e30b18c49fdaddb6fd3e93a1eaf4bd89c5ff36e29225d5f3853",
+          "json_pointers": [
+            "/source_image_count",
+            "/latest_status_counts",
+            "/counts",
+            "/new_reviewed_counts",
+            "/exposed61_reviewed_splits",
+            "/cross_split_pixel_groups"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/data-audit/freeze-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 1473,
+          "sha256": "9e0c1cf46e16f3e782f16eec517be5d8293261f0c27b991d4b49ba2e6717b664",
+          "json_pointers": [
+            "/full_counts",
+            "/verified"
+          ],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "originals": 4773,
+        "reviewed": 4750,
+        "unreadable": 23,
+        "new_originals": 3291,
+        "new_reviewed": 3279,
+        "old_originals": 1482,
+        "old_reviewed": 1471,
+        "split_counts": {
+          "train": 3501,
+          "val": 594,
+          "test": 655
+        },
+        "new_split_counts": {
+          "train": 2313,
+          "test": 483,
+          "val": 483
+        },
+        "old_split_counts": {
+          "train": 1188,
+          "val": 111,
+          "test": 172
+        },
+        "latest_status_counts": {
+          "live": {
+            "reviewed": 3279,
+            "unreadable": 12
+          },
+          "old": {
+            "reviewed": 1471,
+            "unreadable": 11
+          },
+          "exposed61": {
+            "reviewed": 61
+          }
+        },
+        "split_seed": 20261206,
+        "evaluation_label": "model-assisted human reviewed",
+        "assisted61_splits": {
+          "train": 61
+        },
+        "id_overlap_groups": 0,
+        "pixel_overlap_groups": 0,
+        "cross_split_pixel_groups": 0,
+        "audit_unique_original_count_scope": "4750 included reviewed originals, excludes23 unreadable"
+      }
+    },
+    {
+      "id": "E02",
+      "title": "Canonical and raw question semantics",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/publication-audit/stage/semantic-audit-v2.json",
+          "path_kind": "project-relative",
+          "bytes": 46544,
+          "sha256": "7c0596915adce4b96116ff9f0b6430eb04c6e8b82c771aeea9ee21c45806f1bd",
+          "json_pointers": [
+            "/verified",
+            "/mode_counts",
+            "/mode_changes",
+            "/requested_modes_changed",
+            "/answer_changes",
+            "/literal_black_current"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/stage_public_captcha_datasets.py",
+          "path_kind": "project-relative",
+          "bytes": 51185,
+          "sha256": "8783856aa5ad2d7f68947fdcb023e51985624895b029b67013d74a22dc806883",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/tax_captcha.py",
+          "path_kind": "project-relative",
+          "bytes": 1563,
+          "sha256": "5a9416a35908254a6da0598b937e3ceb1632263d307ca100247ce20349e41703",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "verified": true,
+        "current_rows": 4750,
+        "mode_counts": {
+          "all": 2192,
+          "blue": 1495,
+          "red": 1036,
+          "yellow": 27
+        },
+        "mode_changes": {
+          "black->all": 506
+        },
+        "requested_modes_changed": 677,
+        "answer_changes": 0,
+        "literal_black_current": 0,
+        "all_answers_match_canonical": true,
+        "prompt_vs_explicit_conflicts": 0,
+        "requested_modes_changed_explanation": "506 rows changed derived target black to all;171 already had target all but requested_modes incorrectly retained black. All677 raw requested_colors remain black."
+      }
+    },
+    {
+      "id": "E03",
+      "title": "TRAIN-only derived view construction",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/data-audit/freeze-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 1473,
+          "sha256": "9e0c1cf46e16f3e782f16eec517be5d8293261f0c27b991d4b49ba2e6717b664",
+          "json_pointers": [
+            "/masked_counts",
+            "/all_masks_train_only"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/data-audit/masked/exclusions.json",
+          "path_kind": "project-relative",
+          "bytes": 1377,
+          "sha256": "59e8e2f6d61f9f61fc73b4b625ee0f1039dc541f6bc6a7078ec96be69c42d750",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/build_full_data_masked.py",
+          "path_kind": "project-relative",
+          "bytes": 11329,
+          "sha256": "3b3aa9c28cdbd9afe6e1f9e94ec2dbbb97356be74ece01350aed75699a364567",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/evaluation_data.py",
+          "path_kind": "project-relative",
+          "bytes": 1313,
+          "sha256": "fb724cd70d5485fabd922f493a081c940ef7053c2ef71061056d7f22da335d14",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/prepare_reviewed3291.py",
+          "path_kind": "project-relative",
+          "bytes": 17224,
+          "sha256": "26f3ef76669c1e36476ed7e97e199af8f1f24d5d0296697a9a83a41000fe2ce4",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "training_views": 6998,
+        "original_train_parents": 3501,
+        "admitted_mask_views": 3497,
+        "validation_originals": 594,
+        "test_supervision_rows": 0,
+        "exclusion_counts": {
+          "empty_target": 4
+        },
+        "masks_independently_human_reviewed": false,
+        "test_annotations_json_decoded_by_mask_builder": false,
+        "all_masks_train_only": true
+      }
+    },
+    {
+      "id": "E04",
+      "title": "Actual new3291 training configuration, trajectory and stop",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/first-training-plan.json",
+          "path_kind": "project-relative",
+          "bytes": 2215,
+          "sha256": "57ee90eb27fd62547e89d3738b538ecf549a6bf7103f8d04bed1fbe1f145eb3f",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/train-exit.json",
+          "path_kind": "project-relative",
+          "bytes": 59,
+          "sha256": "a794df179e6ecd450eee630b9b638dda32d97b81b7b12de2b4c51a415fbe3db8",
+          "json_pointers": [
+            "/exit_code"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "$CAPTCHA_ASSET_ROOT/new3291-goal-20261206/runs/v5-average-expanded-real-mask-lr1e5-v1/config.json",
+          "path_kind": "asset-root-relative",
+          "bytes": 694,
+          "sha256": "ca9d4bbc3782513e57157b27272afd81b88d1c097db6e127cc418d349931cf33",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "$CAPTCHA_ASSET_ROOT/new3291-goal-20261206/runs/v5-average-expanded-real-mask-lr1e5-v1/history.json",
+          "path_kind": "asset-root-relative",
+          "bytes": 19994,
+          "sha256": "aa7e6cb2cbed6a3a6653834f048f6485d83e0c31bed24a106e8882f1a5870a0b",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "$CAPTCHA_ASSET_ROOT/new3291-goal-20261206/runs/v5-average-expanded-real-mask-lr1e5-v1/summary.json",
+          "path_kind": "asset-root-relative",
+          "bytes": 185,
+          "sha256": "a3459ac7f7733eded0af75da907310a16ec78dfd940b4d5f690f27c6f2df4c1e",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "$CAPTCHA_ASSET_ROOT/new3291-goal-20261206/runs/v5-average-expanded-real-mask-lr1e5-v1/baseline-metrics.json",
+          "path_kind": "asset-root-relative",
+          "bytes": 1622,
+          "sha256": "61788b0760fe74c85ba434746f47e2236d0212b0278877bc4adf565ece1d13b0",
+          "json_pointers": [
+            "/samples",
+            "/accepted_exact",
+            "/cer"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "$CAPTCHA_ASSET_ROOT/new3291-goal-20261206/runs/v5-average-expanded-real-mask-lr1e5-v1/baseline-target-metrics.json",
+          "path_kind": "asset-root-relative",
+          "bytes": 1619,
+          "sha256": "d5289851d307d48f1f466d37d1eaf44e4763d442f8b8a6adf7ad33a43fdfde6e",
+          "json_pointers": [
+            "/samples",
+            "/accepted_exact"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/mps_train.py",
+          "path_kind": "project-relative",
+          "bytes": 9312,
+          "sha256": "0a057c96ad50ab1872820d3e7f4e0c37fc2d777f8c436d742b8f4d7eaa1cb1d4",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/mps_ocr.py",
+          "path_kind": "project-relative",
+          "bytes": 3314,
+          "sha256": "9500f0b23467cd34feed1f4ee588e0f2137940cbe14c2ef78a7da4b3d89ada31",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "run_logical_id": "v5-average-expanded-real-mask-lr1e5-v1",
+        "config": {
+          "device": "mps",
+          "epochs": 8,
+          "batch": 8,
+          "lr": 1e-05,
+          "patience": 3,
+          "channel_order": "bgr",
+          "data_kind": "reviewed",
+          "checkpoint_schema": 2,
+          "seed": 20261201,
+          "loss": "raw logits -> log_softmax -> torch CTCLoss",
+          "freeze_bn_statistics": true
+        },
+        "summary": {
+          "completed_epochs": 5,
+          "best_epoch": 2,
+          "best_validation_exact": 544,
+          "best_validation_cer": 0.016613418530351438,
+          "elapsed_seconds": 2885.7824897500004,
+          "device": "mps"
+        },
+        "normal_exit": 0,
+        "baseline_full": {
+          "samples": 594,
+          "accepted_exact": 519,
+          "cer": 0.027476038338658148
+        },
+        "baseline_target": {
+          "samples": 594,
+          "accepted_exact": 540
+        },
+        "epochs": [
+          {
+            "epoch": 1,
+            "mean_ctc_loss": 0.23403288890370536,
+            "full_exact": 533,
+            "full_cer": 0.021086261980830672,
+            "target_proxy_exact": 551,
+            "learning_rate_last_batch": 4.848016655794737e-06,
+            "max_grad_norm_before_clip": 1055.8841552734375
+          },
+          {
+            "epoch": 2,
+            "mean_ctc_loss": 0.13249631692134634,
+            "full_exact": 544,
+            "full_cer": 0.016613418530351438,
+            "target_proxy_exact": 561,
+            "learning_rate_last_batch": 8.82937928284245e-06,
+            "max_grad_norm_before_clip": 419.44378662109375
+          },
+          {
+            "epoch": 3,
+            "mean_ctc_loss": 0.07447344989552637,
+            "full_exact": 541,
+            "full_cer": 0.018210862619808307,
+            "target_proxy_exact": 560,
+            "learning_rate_last_batch": 7.531977906669727e-06,
+            "max_grad_norm_before_clip": 675.78125
+          },
+          {
+            "epoch": 4,
+            "mean_ctc_loss": 0.038056898187638584,
+            "full_exact": 539,
+            "full_cer": 0.020127795527156548,
+            "target_proxy_exact": 557,
+            "learning_rate_last_batch": 6.0013467816208495e-06,
+            "max_grad_norm_before_clip": 200.38070678710938
+          },
+          {
+            "epoch": 5,
+            "mean_ctc_loss": 0.017111133837312602,
+            "full_exact": 537,
+            "full_cer": 0.019488817891373803,
+            "target_proxy_exact": 558,
+            "learning_rate_last_batch": 4.470510621278801e-06,
+            "max_grad_norm_before_clip": 415.40386962890625
+          }
+        ],
+        "optimizer": "AdamW(all model parameters), weight_decay=1e-4",
+        "clip_norm": 5.0,
+        "lr_formula": "base_lr*(.2+.8*.5*(1+cos(pi*((epoch-1+batch_start/N)/planned_epochs))))*min(1,epoch/2)",
+        "final_winner_inferred_from_training_summary": false
+      }
+    },
+    {
+      "id": "E05",
+      "title": "TRAIN-only classifier-row expansion",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/head-expansion-lineage.json",
+          "path_kind": "project-relative",
+          "bytes": 770,
+          "sha256": "2e2269a02a6f9444a3c743f54183721311fb71490dc1b99303f570fab97889f1",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/expand_reviewed_head.py",
+          "path_kind": "project-relative",
+          "bytes": 3842,
+          "sha256": "b0001c7702dd59e03d694dc05c2160aa7003d974f5b9b2ac260173410123e41d",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "source_classes": 3634,
+        "new_classes": 3635,
+        "added_characters": [
+          "抉"
+        ],
+        "train_records": 3501,
+        "heldout_texts_used": false,
+        "trained_existing_rows_retained": true,
+        "non_head_state_identical": true,
+        "full_export_reload_identical": true,
+        "optimizer": "fresh on next training run; HF weights are the initialized trained parent"
+      }
+    },
+    {
+      "id": "E06",
+      "title": "All bounded canonical candidates and two completed decoder controls",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/checkpoint-canonical/selection.json",
+          "path_kind": "project-relative",
+          "bytes": 13133,
+          "sha256": "46321de1b675534a42920dc52b52658ac7241630d220c155c089157701982cad",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/average-canonical/selection.json",
+          "path_kind": "project-relative",
+          "bytes": 17564,
+          "sha256": "5b2175b67bde88865064e05932f82de1b98293d41709ec73113afc339e8c4c17",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/decoder-controls-epoch002-v1/controls-summary.json",
+          "path_kind": "project-relative",
+          "bytes": 10177,
+          "sha256": "8fce7e32e64a366cb5fac22b99e7193c7dd304faddeed1bc6c119c478a9cf678",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/decoder-controls-epoch002-v1/controls-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 1518,
+          "sha256": "bc4a05409c49e8657ca2e927ab0c286dfd11fa9387610e4b6bfa608e3ce06cc5",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/decoder-controls-epoch002-v1/tax-greedy-noop-proof.json",
+          "path_kind": "project-relative",
+          "bytes": 300,
+          "sha256": "bfb13f8e49e0d1e1e1ea5048feba2233974931e5f9be3400d6264eaa3a66b109",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "candidates": [
+          {
+            "candidate": "retained-v5-average",
+            "kind": "retained-floor",
+            "val": {
+              "n": 594,
+              "full_exact": 520,
+              "full_cer": 0.027156549520766772,
+              "business_exact": 557,
+              "accepted_exact": 557,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 264,
+                  "full_cer": 0.015103338632750398,
+                  "business_exact": 264,
+                  "accepted_exact": 264,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 147,
+                  "full_cer": 0.037037037037037035,
+                  "business_exact": 172,
+                  "accepted_exact": 172,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 106,
+                  "full_cer": 0.03359173126614987,
+                  "business_exact": 118,
+                  "accepted_exact": 118,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          },
+          {
+            "candidate": "epoch-001",
+            "kind": "new-finetune",
+            "val": {
+              "n": 594,
+              "full_exact": 533,
+              "full_cer": 0.021086261980830672,
+              "business_exact": 562,
+              "accepted_exact": 562,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 267,
+                  "full_cer": 0.01192368839427663,
+                  "business_exact": 267,
+                  "accepted_exact": 267,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 155,
+                  "full_cer": 0.026851851851851852,
+                  "business_exact": 172,
+                  "accepted_exact": 172,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 108,
+                  "full_cer": 0.028423772609819122,
+                  "business_exact": 120,
+                  "accepted_exact": 120,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          },
+          {
+            "candidate": "epoch-002",
+            "kind": "new-finetune",
+            "val": {
+              "n": 594,
+              "full_exact": 544,
+              "full_cer": 0.016613418530351438,
+              "business_exact": 572,
+              "accepted_exact": 572,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 272,
+                  "full_cer": 0.00794912559618442,
+                  "business_exact": 272,
+                  "accepted_exact": 272,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 159,
+                  "full_cer": 0.021296296296296296,
+                  "business_exact": 175,
+                  "accepted_exact": 175,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 110,
+                  "full_cer": 0.02454780361757106,
+                  "business_exact": 122,
+                  "accepted_exact": 122,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          },
+          {
+            "candidate": "epoch-003",
+            "kind": "new-finetune",
+            "val": {
+              "n": 594,
+              "full_exact": 541,
+              "full_cer": 0.018210862619808307,
+              "business_exact": 569,
+              "accepted_exact": 569,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 271,
+                  "full_cer": 0.009538950715421303,
+                  "business_exact": 271,
+                  "accepted_exact": 271,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 162,
+                  "full_cer": 0.017592592592592594,
+                  "business_exact": 172,
+                  "accepted_exact": 172,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 105,
+                  "full_cer": 0.03359173126614987,
+                  "business_exact": 123,
+                  "accepted_exact": 123,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          },
+          {
+            "candidate": "epoch-004",
+            "kind": "new-finetune",
+            "val": {
+              "n": 594,
+              "full_exact": 539,
+              "full_cer": 0.020127795527156548,
+              "business_exact": 569,
+              "accepted_exact": 569,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 270,
+                  "full_cer": 0.010333863275039745,
+                  "business_exact": 270,
+                  "accepted_exact": 270,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 161,
+                  "full_cer": 0.023148148148148147,
+                  "business_exact": 173,
+                  "accepted_exact": 173,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 105,
+                  "full_cer": 0.03229974160206718,
+                  "business_exact": 123,
+                  "accepted_exact": 123,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          },
+          {
+            "candidate": "epoch-005",
+            "kind": "new-finetune",
+            "val": {
+              "n": 594,
+              "full_exact": 537,
+              "full_cer": 0.019488817891373803,
+              "business_exact": 566,
+              "accepted_exact": 566,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 270,
+                  "full_cer": 0.011128775834658187,
+                  "business_exact": 270,
+                  "accepted_exact": 270,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 156,
+                  "full_cer": 0.023148148148148147,
+                  "business_exact": 172,
+                  "accepted_exact": 172,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 108,
+                  "full_cer": 0.028423772609819122,
+                  "business_exact": 121,
+                  "accepted_exact": 121,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          },
+          {
+            "candidate": "reviewed3291-average-e01-e02-v1",
+            "kind": "equal-adjacent-checkpoint-mean",
+            "val": {
+              "n": 594,
+              "full_exact": 536,
+              "full_cer": 0.019488817891373803,
+              "business_exact": 566,
+              "accepted_exact": 566,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 268,
+                  "full_cer": 0.011128775834658187,
+                  "business_exact": 268,
+                  "accepted_exact": 268,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 157,
+                  "full_cer": 0.023148148148148147,
+                  "business_exact": 175,
+                  "accepted_exact": 175,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 108,
+                  "full_cer": 0.028423772609819122,
+                  "business_exact": 120,
+                  "accepted_exact": 120,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          },
+          {
+            "candidate": "reviewed3291-average-e02-e03-v1",
+            "kind": "equal-adjacent-checkpoint-mean",
+            "val": {
+              "n": 594,
+              "full_exact": 544,
+              "full_cer": 0.016293929712460065,
+              "business_exact": 572,
+              "accepted_exact": 572,
+              "coverage": 1.0,
+              "empty_truth_count": 1,
+              "by_mode": {
+                "all": {
+                  "n": 282,
+                  "full_exact": 270,
+                  "full_cer": 0.009538950715421303,
+                  "business_exact": 270,
+                  "accepted_exact": 270,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "blue": {
+                  "n": 180,
+                  "full_exact": 163,
+                  "full_cer": 0.016666666666666666,
+                  "business_exact": 175,
+                  "accepted_exact": 175,
+                  "coverage": 1.0,
+                  "empty_truth_count": 1
+                },
+                "red": {
+                  "n": 129,
+                  "full_exact": 108,
+                  "full_cer": 0.027131782945736434,
+                  "business_exact": 124,
+                  "accepted_exact": 124,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                },
+                "yellow": {
+                  "n": 3,
+                  "full_exact": 3,
+                  "full_cer": 0.0,
+                  "business_exact": 3,
+                  "accepted_exact": 3,
+                  "coverage": 1.0,
+                  "empty_truth_count": 0
+                }
+              }
+            }
+          }
+        ],
+        "own_train_calibration": true,
+        "train_rows": 3501,
+        "val_rows": 594,
+        "test_used_for_controls": false,
+        "controls": {
+          "tax_greedy": {
+            "train_full": 3468,
+            "train_business": 3478,
+            "val_full": 544,
+            "val_business": 572,
+            "exit": 0,
+            "seconds": 135.567
+          },
+          "tax_beam_length": {
+            "beam_width": 8,
+            "top_k": 16,
+            "length_prior": [
+              4,
+              6
+            ],
+            "train_full": 3468,
+            "train_business": 3478,
+            "val_full": 544,
+            "val_business": 572,
+            "exit": 0,
+            "seconds": 213.513
+          }
+        },
+        "allowed_indices_equal_ordered_range_3635": true,
+        "additional_classes_excluded": 0,
+        "blank_id_0_retained": true,
+        "tax_greedy_prediction_bytes_identical": true
+      }
+    },
+    {
+      "id": "E07",
+      "title": "CTC, prompt semantics, raw-logit interfaces and canonical scoring",
+      "sources": [
+        {
+          "path": "local-finetune/scripts/ctc_tokens.py",
+          "path_kind": "project-relative",
+          "bytes": 1025,
+          "sha256": "d5ea56f123bf54aa9c2a4e182303749bc4da328907ecd86e8df1c2292f78f5a7",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/tax_captcha.py",
+          "path_kind": "project-relative",
+          "bytes": 1563,
+          "sha256": "5a9416a35908254a6da0598b937e3ceb1632263d307ca100247ce20349e41703",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/full_data_eval_core.py",
+          "path_kind": "project-relative",
+          "bytes": 11878,
+          "sha256": "439b9c295110dbd37e25b6d1d1a7b2993ac98086f6d09aaa6b3dd974f9c1f505",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/full_data_postprocess.py",
+          "path_kind": "project-relative",
+          "bytes": 2422,
+          "sha256": "a7eae8ddbcab4b855c7a8984108d920aafe744d1c890266d4c706b62f25b33d1",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/full_data_evaluate.py",
+          "path_kind": "project-relative",
+          "bytes": 15085,
+          "sha256": "b18d5d1bda08993c8bc55f1ee6f191a46fd9134e40f5a46aa3ba3a2d241f0d18",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "blank_id": 0,
+        "unknown_prompt_policy": "fail closed",
+        "legacy_question_black": "all",
+        "literal_character_black_preserved": true,
+        "canonical_question_priority": "verified prompt > explicit requested_modes > compatible legacy requested_colors",
+        "canonical_accepted_policy": "nonempty correct answer with accepted status; all rows remain in denominator",
+        "ctc_training": "raw classifier logits -> log_softmax -> ctc_loss, zero_infinity=False"
+      }
+    },
+    {
+      "id": "E08",
+      "title": "Production inference architecture and preprocessing contract",
+      "sources": [
+        {
+          "path": "local-finetune/scripts/full_data_predict.py",
+          "path_kind": "project-relative",
+          "bytes": 7150,
+          "sha256": "6f61634d49398e4495e156cdc637527925dae61de26e3e758aad1778d5b7b846",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/model_probability_adapter.py",
+          "path_kind": "project-relative",
+          "bytes": 966,
+          "sha256": "a17564d2ce8bd77c2471004216f104da49482ba29c8dad81555d1aa64403813f",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/colors.py",
+          "path_kind": "project-relative",
+          "bytes": 972,
+          "sha256": "f171fe501e778a1be69501ff7c287381924bb9408bbdc0b82212ec3f266811a3",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/mps_ocr.py",
+          "path_kind": "project-relative",
+          "bytes": 3314,
+          "sha256": "9500f0b23467cd34feed1f4ee588e0f2137940cbe14c2ef78a7da4b3d89ada31",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "task": "OCR CTC + prompt/color business postprocessing, not an LLM or LoRA",
+        "preprocess": "BGR uint8 input -> height48, width<=320, divide127.5 subtract1, zero padding to320",
+        "beam_and_full_probability_consumers_not_replaced_by_compact": true,
+        "confidence_is_calibrated_correctness_probability": false
+      }
+    },
+    {
+      "id": "E09",
+      "title": "Historical experiments and exposure limits; not cross-dataset improvement evidence",
+      "sources": [
+        {
+          "path": "local-finetune/reports/full-data-goal-20261201/novice-report-20261202-v1/parts/experiments-evidence.json",
+          "path_kind": "project-relative",
+          "bytes": 156204,
+          "sha256": "045d84ad1f0433be67228a663d97f2429d9786a0da8dae9a4eaa02c79289b102",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "historical_training_summaries": [
+          {
+            "id": "mps-ctc-lr1e4-v1",
+            "phase": "328审核阶段",
+            "decision": "18轮完成，best epoch12 full17/22；仅历史对照",
+            "summary": {
+              "completed_epochs": 18,
+              "best_epoch": 12,
+              "best_validation_exact": 17,
+              "best_validation_cer": 0.11206896551724138,
+              "elapsed_seconds": 381.7794504589983,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "mps-server-ctc-lr1e4-v1",
+            "phase": "328审核阶段",
+            "decision": "17轮完成，best epoch11 full17/22；仅历史对照",
+            "summary": {
+              "completed_epochs": 17,
+              "best_epoch": 11,
+              "best_validation_exact": 17,
+              "best_validation_cer": 0.09482758620689655,
+              "elapsed_seconds": 232.87550958299835,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "mps-server-original-synthetic-v1",
+            "phase": "328审核阶段",
+            "decision": "3轮完成；合成VAL71/128不能当真实验证码准确率",
+            "summary": {
+              "completed_epochs": 3,
+              "best_epoch": 3,
+              "best_validation_exact": 71,
+              "best_validation_cer": 0.12612612612612611,
+              "elapsed_seconds": 373.14831825000147,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "mps-server-synthetic-then-real-v1",
+            "phase": "328审核阶段",
+            "decision": "19轮完成，best epoch13 full17/22；与低LR做有界比较",
+            "summary": {
+              "completed_epochs": 19,
+              "best_epoch": 13,
+              "best_validation_exact": 17,
+              "best_validation_cer": 0.07758620689655173,
+              "elapsed_seconds": 289.39341658299963,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "mps-server-synthetic-then-real-lr3e5-v1",
+            "phase": "328审核阶段",
+            "decision": "13轮完成，best epoch7 full18/22；旧整条CLI target19/22由final-model独立记录",
+            "summary": {
+              "completed_epochs": 13,
+              "best_epoch": 7,
+              "best_validation_exact": 18,
+              "best_validation_cer": 0.0603448275862069,
+              "elapsed_seconds": 184.42886675000045,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "full-data-server-pretrained-lr1e4-v1",
+            "phase": "全量阶段",
+            "decision": "20轮完成；epoch19 full86/111；自有TRAIN校准业务92/111",
+            "summary": {
+              "completed_epochs": 20,
+              "best_epoch": 19,
+              "best_validation_exact": 86,
+              "best_validation_cer": 0.06228373702422145,
+              "elapsed_seconds": 1209.4499015420006,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "full-data-server-synthetic6000-prewarm-v1",
+            "phase": "全量阶段",
+            "decision": "3轮完成，合成VAL176/256；作为下一真实阶段初始化",
+            "summary": {
+              "completed_epochs": 3,
+              "best_epoch": 3,
+              "best_validation_exact": 176,
+              "best_validation_cer": 0.07207207207207207,
+              "elapsed_seconds": 1043.7952854579926,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "synthetic6000-then-real-full-mask-lr3e5-v1",
+            "phase": "全量阶段",
+            "decision": "20轮完成，epoch14 full95/111；canonical100/111；epoch9 canonical同100",
+            "summary": {
+              "completed_epochs": 20,
+              "best_epoch": 14,
+              "best_validation_exact": 95,
+              "best_validation_cer": 0.03460207612456748,
+              "elapsed_seconds": 3478.8779989579925,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "domain-e14-balanced12000-replay-lr3e5-v1",
+            "phase": "全量阶段",
+            "decision": "5轮完成；epoch3 canonical102/111；epoch5 full96但canonical101，未替换最佳",
+            "summary": {
+              "completed_epochs": 5,
+              "best_epoch": 5,
+              "best_validation_exact": 96,
+              "best_validation_cer": 0.02768166089965398,
+              "elapsed_seconds": 4582.911731125001,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "average-e03-e04-real5-balanced-replay-lr1e5-v1",
+            "phase": "全量阶段",
+            "decision": "4轮完成；raw full90/94/90/93；初始化full96仍为best epoch0；无新canonical提升证明",
+            "summary": {
+              "completed_epochs": 4,
+              "best_epoch": 0,
+              "best_validation_exact": 96,
+              "best_validation_cer": 0.02768166089965398,
+              "elapsed_seconds": 6810.00143995801,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "v6-domain-original-train-cpu-e01-lr1e5-v1",
+            "phase": "全量阶段",
+            "decision": "1轮完成；full44→68/111；mask-only72是代理，不是最终共享校准canonical",
+            "summary": {
+              "completed_epochs": 1,
+              "best_epoch": 1,
+              "best_validation_exact": 68,
+              "best_validation_cer": 0.11591695501730104,
+              "elapsed_seconds": 1412.7460547500086,
+              "device": "cpu"
+            }
+          },
+          {
+            "id": "v6-cpu-e01-then-real-full-mask-mps-lr3e5-v1",
+            "phase": "全量阶段",
+            "decision": "12轮完成；epoch9 full90/111；独立TRAIN校准canonical98/111；未提升102基准",
+            "summary": {
+              "completed_epochs": 12,
+              "best_epoch": 9,
+              "best_validation_exact": 90,
+              "best_validation_cer": 0.04498269896193772,
+              "elapsed_seconds": 1469.9553545420058,
+              "device": "mps"
+            }
+          },
+          {
+            "id": "v6-real-mask-best-then-balanced12000-replay-lr3e5-v1",
+            "phase": "停止边界",
+            "decision": "配置8轮仅为计划；本审计仅看到epoch1/2已写指标，不声称完成8轮；停止事实由总报告收尾补充",
+            "summary": null
+          }
+        ],
+        "controls": [
+          {
+            "label": "水平单像素TTA",
+            "conditions": "CPU；同一平均模型；-1/0/+1像素；三视图概率同时间格均值；沿用TRAIN颜色配置；111VAL",
+            "result": {
+              "n": 111,
+              "full_exact": 95,
+              "full_cer": 0.029411764705882353,
+              "business_exact": 100,
+              "accepted_exact": 100,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "decision": "canonical100/111，修复1例但回归3例；不采用。monitor-only，未注册生产推理缓存"
+          },
+          {
+            "label": "三模型概率集成",
+            "conditions": "epoch3、epoch3/4参数平均、epoch5概率各1/3；TRAIN1188重新拟合颜色；VAL111",
+            "result": {
+              "n": 111,
+              "full_exact": 95,
+              "full_cer": 0.029411764705882353,
+              "business_exact": 100,
+              "accepted_exact": 100,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "decision": "canonical100/111、full95；比基准少2；未晋升，生产实现未交付"
+          },
+          {
+            "label": "ALL模式前景清理",
+            "conditions": "CPU；只改58个ALL模式，保留深色及已有彩色mask前景，其余白底；固定TRAIN配置",
+            "result": {
+              "n": 111,
+              "full_exact": 93,
+              "full_cer": 0.03633217993079585,
+              "business_exact": 99,
+              "accepted_exact": 99,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "decision": "canonical99/111、full93；比基准少3；未晋升，原型保留"
+          },
+          {
+            "label": "排除3条争议TRAIN校准记录",
+            "conditions": "只从颜色参数拟合暂排3条TRAIN；训练权重/标签/全部1299评分行均不删除",
+            "result": {
+              "n": 111,
+              "full_exact": 96,
+              "full_cer": 0.02768166089965398,
+              "business_exact": 102,
+              "accepted_exact": 102,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "decision": "canonical仍102/111、full96；配置与111预测全相同；说明这一项敏感性检查没有改善"
+          }
+        ],
+        "historical_comparisons": [
+          {
+            "id": "eval-domain-balanced-average-e03-e04-greedy-colorfix-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 96,
+              "full_cer": 0.02768166089965398,
+              "business_exact": 102,
+              "accepted_exact": 102,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-domain-balanced-average-tax-beam-length-colorfix-v2",
+            "method": "tax_beam_length",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 97,
+              "full_cer": 0.025951557093425604,
+              "business_exact": 102,
+              "accepted_exact": 102,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-domain-balanced-e03-greedy-colorfix-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 93,
+              "full_cer": 0.03460207612456748,
+              "business_exact": 102,
+              "accepted_exact": 102,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-domain-balanced-e03-tax-beam-colorfix-v2",
+            "method": "tax_beam",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 93,
+              "full_cer": 0.03460207612456748,
+              "business_exact": 102,
+              "accepted_exact": 102,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-domain-balanced-e03-tax-beam-length-colorfix-v2",
+            "method": "tax_beam_length",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 94,
+              "full_cer": 0.0328719723183391,
+              "business_exact": 102,
+              "accepted_exact": 102,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-domain-balanced-e05-greedy-colorfix-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 96,
+              "full_cer": 0.02768166089965398,
+              "business_exact": 101,
+              "accepted_exact": 101,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-domain-balanced-e05-tax-beam-colorfix-v2",
+            "method": "tax_beam",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 96,
+              "full_cer": 0.02768166089965398,
+              "business_exact": 101,
+              "accepted_exact": 101,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-mixed-e09-greedy-colorfix-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 94,
+              "full_cer": 0.0328719723183391,
+              "business_exact": 100,
+              "accepted_exact": 100,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-mixed-e09-tax-beam-colorfix-v2",
+            "method": "tax_beam",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 94,
+              "full_cer": 0.0328719723183391,
+              "business_exact": 100,
+              "accepted_exact": 100,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-mixed-e14-greedy-colorfix-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 95,
+              "full_cer": 0.03460207612456748,
+              "business_exact": 100,
+              "accepted_exact": 100,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-old-v3-greedy-confirmed-F-v3",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 87,
+              "full_cer": 0.058823529411764705,
+              "business_exact": 96,
+              "accepted_exact": 96,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-old-v3-greedy-normalized-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 87,
+              "full_cer": 0.058823529411764705,
+              "business_exact": 95,
+              "accepted_exact": 95,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-pretrained-e19-greedy-shared-runtime-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 86,
+              "full_cer": 0.06228373702422145,
+              "business_exact": 92,
+              "accepted_exact": 92,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-pretrained-e19-greedy-v1",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 86,
+              "full_cer": 0.06228373702422145,
+              "business_exact": 92,
+              "accepted_exact": 92,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-pretrained-e19-tax-beam-length-v1",
+            "method": "tax_beam_length",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 86,
+              "full_cer": 0.06228373702422145,
+              "business_exact": 92,
+              "accepted_exact": 92,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-pretrained-e19-tax-beam-v1",
+            "method": "tax_beam",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 86,
+              "full_cer": 0.06228373702422145,
+              "business_exact": 92,
+              "accepted_exact": 92,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-pretrained-e19-tax-greedy-v1",
+            "method": "tax_greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 86,
+              "full_cer": 0.06228373702422145,
+              "business_exact": 92,
+              "accepted_exact": 92,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-v6-balanced-stopped-e01-greedy-colorfix-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 94,
+              "full_cer": 0.03806228373702422,
+              "business_exact": 102,
+              "accepted_exact": 102,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          },
+          {
+            "id": "eval-v6-real-mask-e09-greedy-colorfix-v2",
+            "method": "greedy",
+            "calibration_split": "train only",
+            "val": {
+              "n": 111,
+              "full_exact": 90,
+              "full_cer": 0.04498269896193772,
+              "business_exact": 98,
+              "accepted_exact": 98,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "test_evaluated": false
+          }
+        ],
+        "test_limits": {
+          "original_real_test": 172,
+          "historically_exposed": 59,
+          "newly_held_out": 113,
+          "this_round_final_real_test_evaluated": false,
+          "synthetic3000_evaluated": false
+        },
+        "assisted61": {
+          "n": 61,
+          "not_blind": true,
+          "role": "model-assisted human review; not used to replace held-out generalization result",
+          "pipeline_answer_exact": 60,
+          "full_text_exact": 54,
+          "draft_answer_exact": 53
+        },
+        "warning": "Historical22/59/111 denominators and data/exposure contracts differ from new594/655. Source report includes snapshots later superseded; no completed8-epoch assertion."
+      }
+    },
+    {
+      "id": "E10",
+      "title": "Completed guarded MPS numerical checks and bounded acceleration/layout rejections",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/macos-acceleration/gpu-experiment-state.json",
+          "path_kind": "project-relative",
+          "bytes": 246,
+          "sha256": "53eb159d08c48e9408c7edae3fe7694bde08e1b4f216db10fec70208a45721c6",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/macos-acceleration/mps-experiment.json",
+          "path_kind": "project-relative",
+          "bytes": 61366,
+          "sha256": "5f26336390bb4ef0ca629aaac56a5013611d3cebb2c1251e58f35515c7c1a0aa",
+          "json_pointers": [
+            "/status",
+            "/inference",
+            "/compact_inference",
+            "/train",
+            "/real_validation"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/macos-acceleration/native-layout-mps.json",
+          "path_kind": "project-relative",
+          "bytes": 84682,
+          "sha256": "f4c897a4af959052cb277ae1752e4212467612fd470938c7fe59d9f291414e1c",
+          "json_pointers": [
+            "/decisions",
+            "/native_batch_throughput",
+            "/benchmark_scope"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/macos-acceleration/native-layout-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 418,
+          "sha256": "4d85611208b6d7002de178f6a5ab804305a8543641aa9a709e085d439be20eac",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/macos-acceleration/train-val-image-selection.json",
+          "path_kind": "project-relative",
+          "bytes": 15757,
+          "sha256": "538ef33c3e7f455cdc9241dcf4d8b14fda4aaa77f0bfab711a4db2de03371de9",
+          "json_pointers": [
+            "/samples",
+            "/split_counts",
+            "/test_images"
+          ],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/macos-acceleration/RESULTS.md",
+          "path_kind": "project-relative",
+          "bytes": 8206,
+          "sha256": "1c6ae783ec608d3d0de3961dd0c93cbae2e45fe3ffcc2a7a8164869ca0e0a0ef",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/macos-acceleration/NATIVE_LAYOUT_RESULTS.md",
+          "path_kind": "project-relative",
+          "bytes": 6699,
+          "sha256": "46c0ccc143b5eb7c30d19bec9e319f5bac52ba7de267794afceb5ef22b61e8a5",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "numeric_tests": "25 passed, zero skipped",
+        "mask_cases": 375,
+        "adopted": false,
+        "state": "completed_candidates_rejected",
+        "input_shape": [
+          "B",
+          3,
+          48,
+          320
+        ],
+        "classifier_shape": [
+          "B",
+          40,
+          3635
+        ],
+        "parameters": 19258411,
+        "dense_inference": [
+          {
+            "batch": 1,
+            "native_median_ms": 12.197624999316758,
+            "custom_median_ms": 12.177999999039457,
+            "adopt": false
+          },
+          {
+            "batch": 8,
+            "native_median_ms": 76.27320800020243,
+            "custom_median_ms": 76.59341699945799,
+            "adopt": false
+          }
+        ],
+        "compact_inference": [
+          {
+            "batch": 1,
+            "median_ms": {
+              "original_dense": 11.257625001235283,
+              "native_compact": 11.452583999925992,
+              "metal_compact": 11.62641600058123
+            },
+            "adopt_vs_original": false
+          },
+          {
+            "batch": 8,
+            "median_ms": {
+              "original_dense": 75.66995799970755,
+              "native_compact": 76.17795799887972,
+              "metal_compact": 76.97749999897496
+            },
+            "adopt_vs_original": false
+          }
+        ],
+        "training_arms": {
+          "original": {
+            "median_ms": 270.5701249997219,
+            "parameter_parity": null,
+            "grad_norm_parity": null,
+            "loss_parity": null,
+            "adopt": null
+          },
+          "custom_norm": {
+            "median_ms": 272.21979100067983,
+            "parameter_parity": false,
+            "grad_norm_parity": false,
+            "loss_parity": true,
+            "adopt": false
+          },
+          "raw_head_native": {
+            "median_ms": 270.93779200004064,
+            "parameter_parity": true,
+            "grad_norm_parity": true,
+            "loss_parity": true,
+            "adopt": false
+          },
+          "raw_head_custom": {
+            "median_ms": 270.8842080010072,
+            "parameter_parity": false,
+            "grad_norm_parity": false,
+            "loss_parity": true,
+            "adopt": false
+          },
+          "fused_adamw": {
+            "median_ms": 260.2777079991938,
+            "parameter_parity": false,
+            "grad_norm_parity": false,
+            "loss_parity": true,
+            "adopt": false
+          },
+          "raw_head_fused_adamw": {
+            "median_ms": 260.27404200067394,
+            "parameter_parity": false,
+            "grad_norm_parity": false,
+            "loss_parity": true,
+            "adopt": false
+          }
+        },
+        "real_validation": {
+          "images": 75,
+          "parity": true,
+          "verified_train_val_selection": true,
+          "colors": [
+            {
+              "color": "all",
+              "samples": 75,
+              "parity": true
+            },
+            {
+              "color": "black",
+              "samples": 75,
+              "parity": true
+            },
+            {
+              "color": "red",
+              "samples": 75,
+              "parity": true
+            },
+            {
+              "color": "blue",
+              "samples": 75,
+              "parity": true
+            },
+            {
+              "color": "yellow",
+              "samples": 75,
+              "parity": true
+            }
+          ]
+        },
+        "layout_verification": {
+          "source_matches_benchmarked_script": true,
+          "batches": [
+            1,
+            8,
+            16,
+            32
+          ],
+          "rounds": 9,
+          "warmup": 3,
+          "full_probability_real_mask_cases": 375,
+          "all_parity_passed": true,
+          "maximum_observed_driver_recommended_ratio": 0.09945268657079383,
+          "recommended_default": "native NCHW / inference batch8",
+          "optional_layout_integration": false,
+          "gpu_lock": "released",
+          "exploration": "closed"
+        },
+        "native_throughput": [
+          {
+            "batch": 1,
+            "median_batch_ms": 14.740250000613742,
+            "images_per_second": 67.8414545179602
+          },
+          {
+            "batch": 8,
+            "median_batch_ms": 81.85108299949206,
+            "images_per_second": 97.7384746399708
+          },
+          {
+            "batch": 16,
+            "median_batch_ms": 168.39104200153088,
+            "images_per_second": 95.0169308878945
+          },
+          {
+            "batch": 32,
+            "median_batch_ms": 338.560291000249,
+            "images_per_second": 94.51787717176929
+          }
+        ],
+        "bounded_decisions": [
+          {
+            "batch": 1,
+            "action": "Keep native NCHW",
+            "recommend_optional_integration": false
+          },
+          {
+            "batch": 8,
+            "action": "Keep native NCHW",
+            "recommend_optional_integration": false
+          },
+          {
+            "batch": 16,
+            "action": "Keep native NCHW",
+            "recommend_optional_integration": false
+          },
+          {
+            "batch": 32,
+            "action": "Keep native NCHW",
+            "recommend_optional_integration": false
+          }
+        ],
+        "writer_reran_gpu": false
+      }
+    },
+    {
+      "id": "E11",
+      "title": "Completed lock/TEST/export boundaries; exporter handles frozen594 and historical111",
+      "sources": [
+        {
+          "path": "local-finetune/scripts/full_data_evaluate.py",
+          "path_kind": "project-relative",
+          "bytes": 15085,
+          "sha256": "b18d5d1bda08993c8bc55f1ee6f191a46fd9134e40f5a46aa3ba3a2d241f0d18",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/full_data_final.py",
+          "path_kind": "project-relative",
+          "bytes": 13182,
+          "sha256": "62961845953ac03b8ebebb73e4eea049f483574bee1b07ed3574301ab01be905",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/full_data_export.py",
+          "path_kind": "project-relative",
+          "bytes": 15413,
+          "sha256": "2ac096f62fa5c53be4fef41db730ba02945e5e086ab8c2c5cf15df183a4e3865",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/full_data_predict.py",
+          "path_kind": "project-relative",
+          "bytes": 7150,
+          "sha256": "6f61634d49398e4495e156cdc637527925dae61de26e3e758aad1778d5b7b846",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/tests/test_full_data_export.py",
+          "path_kind": "project-relative",
+          "bytes": 7186,
+          "sha256": "6c08bedcaf6bcbe84e5cc6ad7627d8ddfcbcdb670805624d64d41b03b76077b2",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/certify-export-exit.json",
+          "path_kind": "project-relative",
+          "bytes": 53,
+          "sha256": "d507374761463723f3505959e94cbad4ac97beac1657f60870572b826cee2a71",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "development_splits": [
+          "train",
+          "val"
+        ],
+        "test_parameters_fitted": false,
+        "one_locked_variant": true,
+        "export_frozen_val_rows": 594,
+        "historical_111_regression_retained": true,
+        "all_five_fields_compared": [
+          "full_text",
+          "full_colors",
+          "answer",
+          "status",
+          "selected_view"
+        ],
+        "export_exit": 0,
+        "commands_are_reproduction_templates": true
+      }
+    },
+    {
+      "id": "E12",
+      "title": "Weight-only warm-start vs exact local v2 resume",
+      "sources": [
+        {
+          "path": "local-finetune/scripts/mps_resume.py",
+          "path_kind": "project-relative",
+          "bytes": 13384,
+          "sha256": "b8d0db05fe17717dd0d5bb301b681ada19d70bfb40b59d68db59f9fd3946bc72",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/mps_warmstart.py",
+          "path_kind": "project-relative",
+          "bytes": 1344,
+          "sha256": "755035ae7473ba6e6619bf3cab52f189ed97987a4aef3e6ff17560bbf166cf5e",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/stage_public_captcha_models.py",
+          "path_kind": "project-relative",
+          "bytes": 31771,
+          "sha256": "4fe536b540621987f5232078701d2f5a07609ce9a610f2fd9070652091546bbe",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "exact_resume_requires": "complete v2 checkpoint, actual-record/pixel/image identity, training/model/source/version contract, optimizer/parameter mapping and CPU/NumPy/Python/device RNG",
+        "ended_or_patience_exhausted_resume_refused": true,
+        "public_tensor_only_is_exact_resume": false,
+        "cross_device_bitwise_resume_promised": false
+      }
+    },
+    {
+      "id": "E13",
+      "title": "Local deployment passed; official website acceptance remains separate",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/standalone-cli-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 347,
+          "sha256": "c41817ef3e49c40408a1de8aae8a7886e4a36a04e99a3c57bf2a9f05646c27af",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/local-verifier-captcha-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 269,
+          "sha256": "ff5d957add376775bf17736e340c710ed0c128ecf3968e769b585a78606b2dc5",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/local-http-api-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 286,
+          "sha256": "9d06a07a642bf3914d32437f0c1757c7d0f4509a6dfdc4aa1c0773a79692e771",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/invoice-verifier/invoice_verifier.py",
+          "path_kind": "project-relative",
+          "bytes": 17812,
+          "sha256": "00fbeaee12ee2217ac68de5ae81b9f296e3ba67cc0dd7eefc5996ef2e3384b5a",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "standalone_cli_verified": true,
+        "outside_checkout": true,
+        "PYTHONPATH_removed": true,
+        "local_captcha_module_verified": true,
+        "actual_localhost_http": true,
+        "actual_final_mps_model": true,
+        "health": "ready",
+        "sample_split": "val",
+        "all_five_output_fields_equal": true,
+        "external_network_performed": false,
+        "official_website_called": false,
+        "invoice_fields_used": false,
+        "captcha_endpoint": "actual inference",
+        "invoice_endpoint": "dry-run",
+        "official_new_model_driver_end_to_end_accepted": false
+      }
+    },
+    {
+      "id": "E14",
+      "title": "Frozen current Parquet and full history transport safely restored",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/publication-audit/transport/transport-receipt.json",
+          "path_kind": "project-relative",
+          "bytes": 4892,
+          "sha256": "a2c23a88a8f34a150d59560281d7ed267e751b71a95048c1e654ef536233b98d",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/publication-audit/transport/transport-v2-receipt.json",
+          "path_kind": "project-relative",
+          "bytes": 8290,
+          "sha256": "f781c18a312cf7061c25e6b2d47c8136248416311abfc86f6318f7fe64b54379",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/stage_public_captcha_transport.py",
+          "path_kind": "project-relative",
+          "bytes": 21659,
+          "sha256": "b84ec04a161dcbff1ec3546aa988ae339b0dfdf269991945717981abd5cf5def",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/public_captcha_archive.py",
+          "path_kind": "project-relative",
+          "bytes": 12546,
+          "sha256": "6d983fd36443cb5faa3bb62f073dd82ba0f0725bf14869923823901a0684172a",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/stage_public_captcha_datasets.py",
+          "path_kind": "project-relative",
+          "bytes": 51185,
+          "sha256": "8783856aa5ad2d7f68947fdcb023e51985624895b029b67013d74a22dc806883",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "logical_file_count": 53337,
+        "restored_bytes": 878120062,
+        "transport_file_count": 15,
+        "archive_parts": 4,
+        "archive_format": "four contiguous parts of one deterministic gzip stream; not separate tarballs",
+        "all_logical_sha256_verified": true,
+        "parquet_rows_checked": 4750,
+        "split_counts": {
+          "train": 3501,
+          "validation": 594,
+          "test": 655
+        },
+        "all_links_and_path_escape_rejected": true,
+        "real_and_synthetic_domains_not_mixed": true,
+        "v1_original_package_preserved": true,
+        "v2_correction_scope": "actual remote gitattributes + three root GitHub URL cards + transport manifest; archive/parquet/logical bytes unchanged"
+      }
+    },
+    {
+      "id": "E15",
+      "title": "Public code/data/model separation and historical model integrity boundary",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/model-stage/staging-report.json",
+          "path_kind": "project-relative",
+          "bytes": 3652,
+          "sha256": "a7154fa003569a3a707379a0666cefbbb5a79449efed85c7997a84221ccdd6dd",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/stage_public_code.py",
+          "path_kind": "project-relative",
+          "bytes": 25053,
+          "sha256": "8795713c47e09ffe1737a6b73c0c871ca6a80125b61a3e14fddbaf66e25e0f00",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/stage_public_captcha_models.py",
+          "path_kind": "project-relative",
+          "bytes": 31771,
+          "sha256": "4fe536b540621987f5232078701d2f5a07609ce9a610f2fd9070652091546bbe",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "historical_model_snapshot_source_paths": 205,
+        "historical_source_hash_groups": 180,
+        "historical_versions": 43,
+        "historical_snapshot_only": true,
+        "active_new3291_release_not_in_that_snapshot": true,
+        "public_torch_format": "tensor-only safetensors; exact name/shape/dtype/bytes comparison; original source SHA retained",
+        "complete_optimizer_rng_private_resume_originals_preserved_locally": true,
+        "code_repo": "https://github.com/VanGong1999/captcha-ocr-finetune-toolkit",
+        "hf_model_repo": "gong0907/tax-invoice-captcha-ocr",
+        "hf_dataset_repo": "gong0907/tax-invoice-captcha-datasets",
+        "final_remote_revision_and_availability_claim": null
+      }
+    },
+    {
+      "id": "E16",
+      "title": "Actual MPS environment freeze; fresh installation not yet accepted",
+      "sources": [
+        {
+          "path": "local-finetune/requirements-mps.lock.txt",
+          "path_kind": "project-relative",
+          "bytes": 859,
+          "sha256": "3431f0e13759f0cbdd4d5500aa200f6771391d86cac95897e8d9f2428f95c7c7",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/requirements-training.txt",
+          "path_kind": "project-relative",
+          "bytes": 461,
+          "sha256": "90ec250c9745fa9ab8b85e74cb169134b696d3966a60ea75cd8756d15ffd7193",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "complete_actual_mps_freeze_saved": true,
+        "fresh_venv_installation_verified": false,
+        "observed_versions": {
+          "torch": "2.15.0",
+          "transformers": "5.24.1",
+          "numpy": "1.26.4",
+          "pillow": "13.0.0",
+          "safetensors": "0.8.0",
+          "PyYAML": "6.0.4",
+          "huggingface-hub": "2.5.0",
+          "opencv-python-headless": "4.10.0.84"
+        },
+        "cuda_installation_accepted": false,
+        "native_paddle_arrow_torch_environments_have_separate_dependencies": true
+      }
+    },
+    {
+      "id": "E17",
+      "title": "Arithmetic descriptive Wilson intervals; not another evaluation",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/local-model-result.json",
+          "path_kind": "project-relative",
+          "bytes": 6115,
+          "sha256": "99676206932503bfc336ed970fad5903e997311a9124da4b4b394c1a03a6dd70",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "examples": [
+          {
+            "k": 557,
+            "n": 594,
+            "point": 0.9377104377104377,
+            "wilson_95": [
+              0.9153218051759422,
+              0.9544740116376915
+            ]
+          },
+          {
+            "k": 562,
+            "n": 594,
+            "point": 0.9461279461279462,
+            "wilson_95": [
+              0.9249384825247127,
+              0.9615841769199525
+            ]
+          },
+          {
+            "k": 572,
+            "n": 594,
+            "point": 0.9629629629629629,
+            "wilson_95": [
+              0.9445603263099247,
+              0.9754160183968033
+            ]
+          },
+          {
+            "k": 620,
+            "n": 655,
+            "point": 0.9465648854961832,
+            "wilson_95": [
+              0.9265918634157677,
+              0.9613304009892865
+            ]
+          },
+          {
+            "k": 160,
+            "n": 172,
+            "point": 0.9302325581395349,
+            "wilson_95": [
+              0.8820244369952259,
+              0.959642829601532
+            ]
+          },
+          {
+            "k": 460,
+            "n": 483,
+            "point": 0.9523809523809523,
+            "wilson_95": [
+              0.9295606706255284,
+              0.9680621428845859
+            ]
+          },
+          {
+            "k": 3,
+            "n": 3,
+            "point": 1.0,
+            "wilson_95": [
+              0.4385029682449546,
+              1.0
+            ]
+          }
+        ],
+        "assumptions": "approximately independent image observations; not corrected for repeated selection, assisted labels or source correlation",
+        "difference_intervals_require_paired_outcomes": true
+      }
+    },
+    {
+      "id": "E18",
+      "title": "Final bounded selection, compatible means and tie-break",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/average-canonical/selection.json",
+          "path_kind": "project-relative",
+          "bytes": 17564,
+          "sha256": "5b2175b67bde88865064e05932f82de1b98293d41709ec73113afc339e8c4c17",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/selection-before-test.json",
+          "path_kind": "project-relative",
+          "bytes": 17004,
+          "sha256": "ff60692b88db73becc7e09743b5bb44a15163081ec11ba4fb43ef99add22383e",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/averaging-candidates-receipt.json",
+          "path_kind": "project-relative",
+          "bytes": 13556,
+          "sha256": "b089bb2a78d8842a99a19b3c2dbe5dfad91a2eb7030010f545420940532511dd",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "selected_candidate": "reviewed3291-average-e02-e03-v1",
+        "selection_policy": [
+          "accepted_business_exact",
+          "full_exact",
+          "lower_full_cer"
+        ],
+        "val": {
+          "n": 594,
+          "full_exact": 544,
+          "full_cer": 0.016293929712460065,
+          "business_exact": 572,
+          "accepted_exact": 572,
+          "coverage": 1.0,
+          "empty_truth_count": 1,
+          "by_mode": {
+            "all": {
+              "n": 282,
+              "full_exact": 270,
+              "full_cer": 0.009538950715421303,
+              "business_exact": 270,
+              "accepted_exact": 270,
+              "coverage": 1.0,
+              "empty_truth_count": 0
+            },
+            "blue": {
+              "n": 180,
+              "full_exact": 163,
+              "full_cer": 0.016666666666666666,
+              "business_exact": 175,
+              "accepted_exact": 175,
+              "coverage": 1.0,
+              "empty_truth_count": 1
+            },
+            "red": {
+              "n": 129,
+              "full_exact": 108,
+              "full_cer": 0.027131782945736434,
+              "business_exact": 124,
+              "accepted_exact": 124,
+              "coverage": 1.0,
+              "empty_truth_count": 0
+            },
+            "yellow": {
+              "n": 3,
+              "full_exact": 3,
+              "full_cer": 0.0,
+              "business_exact": 3,
+              "accepted_exact": 3,
+              "coverage": 1.0,
+              "empty_truth_count": 0
+            }
+          }
+        },
+        "mean_weights": [
+          0.5,
+          0.5
+        ],
+        "averaged_trainable_parameter_tensors": 286,
+        "inherited_identical_buffers": 258,
+        "state_tensors": 544,
+        "optimizer_rng_in_weights_only_mean": false,
+        "epoch2_and_selected_mean_full_and_business_counts_tie": true,
+        "mean_selected_by_lower_CER": true
+      }
+    },
+    {
+      "id": "E19",
+      "title": "One post-lock TEST and unchanged suspected VAL labels",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/local-model-result.json",
+          "path_kind": "project-relative",
+          "bytes": 6115,
+          "sha256": "99676206932503bfc336ed970fad5903e997311a9124da4b4b394c1a03a6dd70",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/final-test/metrics.json",
+          "path_kind": "project-relative",
+          "bytes": 4244,
+          "sha256": "d28b551da7509e00ce2193804fff50148979406eff64549901e8a26cb5855820",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/evaluate-final-test-once-exit.json",
+          "path_kind": "project-relative",
+          "bytes": 53,
+          "sha256": "f0e6965b702e750f1590d04cb13954b170f84b4611a67b0b1b4f7109ae1b3035",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/possible-val-label-issues.UNCONFIRMED.json",
+          "path_kind": "project-relative",
+          "bytes": 717,
+          "sha256": "e0f520028aeebeadd571d054932a1dc641d87de1afdb2dd4c73dc76ce88795ad",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "lock_sha256": "8bbfdd189755494e0e70155d52e90f674e05f4ef24b613d40689f1377421ca06",
+        "test_evaluations": 1,
+        "test_groups": {
+          "all_test": {
+            "n": 655,
+            "full_exact": 592,
+            "full_cer": 0.021159420289855072,
+            "business_exact": 620,
+            "accepted_exact": 620,
+            "coverage": 0.9984732824427481,
+            "empty_truth_count": 0,
+            "by_mode": {
+              "all": {
+                "n": 295,
+                "full_exact": 284,
+                "full_cer": 0.008527131782945736,
+                "business_exact": 284,
+                "accepted_exact": 284,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              },
+              "blue": {
+                "n": 206,
+                "full_exact": 176,
+                "full_cer": 0.029935275080906147,
+                "business_exact": 190,
+                "accepted_exact": 190,
+                "coverage": 0.9951456310679612,
+                "empty_truth_count": 0
+              },
+              "red": {
+                "n": 147,
+                "full_exact": 127,
+                "full_cer": 0.026077097505668934,
+                "business_exact": 140,
+                "accepted_exact": 140,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              },
+              "yellow": {
+                "n": 7,
+                "full_exact": 5,
+                "full_cer": 0.047619047619047616,
+                "business_exact": 6,
+                "accepted_exact": 6,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              }
+            },
+            "accepted_accuracy": 0.9465648854961832,
+            "accepted_accuracy_wilson95": [
+              0.9265918634157677,
+              0.9613304009892865
+            ]
+          },
+          "historically_exposed": {
+            "n": 172,
+            "full_exact": 150,
+            "full_cer": 0.024891774891774892,
+            "business_exact": 160,
+            "accepted_exact": 160,
+            "coverage": 1.0,
+            "empty_truth_count": 0,
+            "by_mode": {
+              "all": {
+                "n": 71,
+                "full_exact": 67,
+                "full_cer": 0.012578616352201259,
+                "business_exact": 67,
+                "accepted_exact": 67,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              },
+              "blue": {
+                "n": 56,
+                "full_exact": 44,
+                "full_cer": 0.03869047619047619,
+                "business_exact": 50,
+                "accepted_exact": 50,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              },
+              "red": {
+                "n": 41,
+                "full_exact": 35,
+                "full_cer": 0.024390243902439025,
+                "business_exact": 39,
+                "accepted_exact": 39,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              },
+              "yellow": {
+                "n": 4,
+                "full_exact": 4,
+                "full_cer": 0.0,
+                "business_exact": 4,
+                "accepted_exact": 4,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              }
+            },
+            "accepted_accuracy": 0.9302325581395349,
+            "accepted_accuracy_wilson95": [
+              0.8820244369952259,
+              0.959642829601532
+            ]
+          },
+          "newly_held_out": {
+            "n": 483,
+            "full_exact": 442,
+            "full_cer": 0.01979414093428345,
+            "business_exact": 460,
+            "accepted_exact": 460,
+            "coverage": 0.9979296066252588,
+            "empty_truth_count": 0,
+            "by_mode": {
+              "all": {
+                "n": 224,
+                "full_exact": 217,
+                "full_cer": 0.00720164609053498,
+                "business_exact": 217,
+                "accepted_exact": 217,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              },
+              "blue": {
+                "n": 150,
+                "full_exact": 132,
+                "full_cer": 0.02666666666666667,
+                "business_exact": 140,
+                "accepted_exact": 140,
+                "coverage": 0.9933333333333333,
+                "empty_truth_count": 0
+              },
+              "red": {
+                "n": 106,
+                "full_exact": 92,
+                "full_cer": 0.026729559748427674,
+                "business_exact": 101,
+                "accepted_exact": 101,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              },
+              "yellow": {
+                "n": 3,
+                "full_exact": 1,
+                "full_cer": 0.1111111111111111,
+                "business_exact": 2,
+                "accepted_exact": 2,
+                "coverage": 1.0,
+                "empty_truth_count": 0
+              }
+            },
+            "accepted_accuracy": 0.9523809523809523,
+            "accepted_accuracy_wilson95": [
+              0.9295606706255284,
+              0.9680621428845859
+            ]
+          }
+        },
+        "parameters_fitted_on_test": false,
+        "suspected_val_label_issues": 2,
+        "labels_changed": 0,
+        "model_assisted_annotation_not_blind": true,
+        "historical_group_contains_known_development_exposure": true
+      }
+    },
+    {
+      "id": "E20",
+      "title": "Export parity and real standalone/module/HTTP deployments",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/certify-export-exit.json",
+          "path_kind": "project-relative",
+          "bytes": 53,
+          "sha256": "d507374761463723f3505959e94cbad4ac97beac1657f60870572b826cee2a71",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/standalone-cli-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 347,
+          "sha256": "c41817ef3e49c40408a1de8aae8a7886e4a36a04e99a3c57bf2a9f05646c27af",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/local-verifier-captcha-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 269,
+          "sha256": "ff5d957add376775bf17736e340c710ed0c128ecf3968e769b585a78606b2dc5",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/local-http-api-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 286,
+          "sha256": "9d06a07a642bf3914d32437f0c1757c7d0f4509a6dfdc4aa1c0773a79692e771",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "export_val_rows": 594,
+        "fields": [
+          "full_text",
+          "full_colors",
+          "answer",
+          "status",
+          "selected_view"
+        ],
+        "all_rows_equal": true,
+        "outside_checkout_cli_passed": true,
+        "local_module_passed": true,
+        "actual_localhost_http_passed": true,
+        "sample_role": "val",
+        "official_network_called": false,
+        "invoice_authenticity_claimed": false
+      }
+    },
+    {
+      "id": "E21",
+      "title": "Final synthetic full business-pipeline timing",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/final-pipeline-benchmark-b1.json",
+          "path_kind": "project-relative",
+          "bytes": 1508,
+          "sha256": "051cb4b7614a8a40e2d7b6e9e1959802ce86d9f68088b62c58cfe6b9422131e7",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/final-pipeline-benchmark-b8.json",
+          "path_kind": "project-relative",
+          "bytes": 1515,
+          "sha256": "1384d3efff2702618f595f916c26cfac9cab8680623d2d949aabc2bf4dcebc6f",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "threads": 2,
+        "hardware": "Apple M4",
+        "benchmarks": {
+          "b1": {
+            "samples": 320,
+            "unique_images": 32,
+            "repeats": 10,
+            "warmup_batches": 3,
+            "batch_size": 1,
+            "device": "mps",
+            "cold_start_ms": 3461.016250001194,
+            "phase_ms_per_image": {
+              "preprocess": {
+                "mean": 0.0962508562054154,
+                "p50": 0.08989550042315386,
+                "p95": 0.13483750017257992
+              },
+              "inference": {
+                "mean": 18.30596407814369,
+                "p50": 17.60745799947472,
+                "p95": 21.685950000482993
+              },
+              "postprocess": {
+                "mean": 9.558245450040204,
+                "p50": 9.412104500370333,
+                "p95": 9.805231249538338
+              },
+              "total": {
+                "mean": 27.96239584375826,
+                "p50": 27.148895999744127,
+                "p95": 31.3594264495805
+              }
+            },
+            "timing_basis": "amortized_batch_per_image",
+            "batch_latency_ms": {
+              "mean": 27.996731371854366,
+              "p50": 27.17152050081495,
+              "p95": 31.38673510102308
+            },
+            "measured_wall_seconds": 8.959840917001202,
+            "throughput_images_per_second": 35.71491982550755,
+            "official_end_to_end_measured": false,
+            "includes_image_file_io": false,
+            "includes_image_decode": true,
+            "accuracy_measured": false
+          },
+          "b8": {
+            "samples": 320,
+            "unique_images": 32,
+            "repeats": 10,
+            "warmup_batches": 3,
+            "batch_size": 8,
+            "device": "mps",
+            "cold_start_ms": 2008.3574159998534,
+            "phase_ms_per_image": {
+              "preprocess": {
+                "mean": 0.06969127500155992,
+                "p50": 0.06714062499213469,
+                "p95": 0.0756558061539181
+              },
+              "inference": {
+                "mean": 9.895099468741364,
+                "p50": 9.633763000010731,
+                "p95": 10.719526818695613
+              },
+              "postprocess": {
+                "mean": 9.552961975009566,
+                "p50": 9.571088500138103,
+                "p95": 9.937483150145002
+              },
+              "total": {
+                "mean": 19.518527993750467,
+                "p50": 19.240169187355605,
+                "p95": 20.795171312613554
+              }
+            },
+            "timing_basis": "amortized_batch_per_image",
+            "batch_latency_ms": {
+              "mean": 156.26736762492328,
+              "p50": 154.00572899943654,
+              "p95": 166.48605565114846
+            },
+            "measured_wall_seconds": 6.250848583000334,
+            "throughput_images_per_second": 51.193049351773574,
+            "official_end_to_end_measured": false,
+            "includes_image_file_io": false,
+            "includes_image_decode": true,
+            "accuracy_measured": false
+          }
+        },
+        "scope": "decode/preprocess/inference/CTC/color postprocess; no file I/O/network/website; not accuracy",
+        "b8_per_image_is_amortized_not_single_request_latency": true
+      }
+    },
+    {
+      "id": "E22",
+      "title": "Standard HF sharded deployment has exact tensor identity",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/model-stage-v2/release-receipt.json",
+          "path_kind": "project-relative",
+          "bytes": 4012,
+          "sha256": "382f88164a1c6e9d658a4d1ed658020eb00724efaba0f00b21e46799cb49b47a",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "file_count": 14,
+        "bytes": 77436462,
+        "tensor_count": 544,
+        "all_tensor_bytes_identical": true,
+        "cpu_strict_reload_passed": true,
+        "cpu_zero_probe_bitwise_identical": true,
+        "zero_probe_output_shape": [
+          1,
+          40,
+          3635
+        ],
+        "contains_images_data_predictions_examples_provenance": false,
+        "scalar_parameters": 19258411,
+        "classes_including_blank": 3635,
+        "blank_id": 0,
+        "shards": 8,
+        "shards_bytes": 77315132,
+        "runtime_scripts_in_root": false
+      }
+    },
+    {
+      "id": "E23",
+      "title": "Actually public and anonymously byte-verified model root and dataset",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/remote-publication/datasets-remote-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 3067,
+          "sha256": "4007e551a7f118d5210ed116de742c98a9350e70374ec56bd74c7e0b7a9caf0f",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/reports/new3291-20261206/remote-publication/standard-model-remote-verification.json",
+          "path_kind": "project-relative",
+          "bytes": 2928,
+          "sha256": "477827097e064098135056028a1f39976ccd44e34e9389fb61a1e55031566998",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "remote_verifications": [
+          {
+            "status": "verified",
+            "repo_id": "gong0907/tax-invoice-captcha-datasets",
+            "revision": "c92e31204d758c6ad213cbef20b019f04cbf51b7",
+            "verified": [
+              {
+                "path": ".gitattributes",
+                "sha256": "ff876f3ed80cc2833027fbcd431b2d2b433b9f88dbe0c348f5b7abd1619c39b9",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "README.en.md",
+                "sha256": "a5d42aa0d777e1aa0b61eee99c6e85d440ae0ea86539527c33cc42e29af16040",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "README.md",
+                "sha256": "69304bab65663f8d11b73d6618aef913922517d44d18c8c290c32061d2ccfbb2",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "README.zh-CN.md",
+                "sha256": "ed92f183b435af030fca241569e2680e7fec294694639fb575142fb5078420b7",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "archive/imagefolder-v2.tar.gz.part-00000",
+                "sha256": "88660de97225f19a852e596d7bbdcd923c9d57cdd752298b4597f10cc37e0035",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "archive/imagefolder-v2.tar.gz.part-00001",
+                "sha256": "749680e5c72f559ba24c46d021474076a8f2f7105856c87b2ea77af89f39c568",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "archive/imagefolder-v2.tar.gz.part-00002",
+                "sha256": "a9604ebf0c1621ee69c6143377346581a15b9595b2c47fc14961101e83fb120e",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "archive/imagefolder-v2.tar.gz.part-00003",
+                "sha256": "fd9c39815e89b987cf343b58b816d3344ad5c50038f39ec51d5d7a98315ca472",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "current/test.parquet",
+                "sha256": "710cf3be5204c7b462b8cd6c362d150551f5860327e1c68df4ca5182f5572c14",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "current/train.parquet",
+                "sha256": "af70b697e5fd1d15c88b4966e3b48b3236bbbfad1daa4bd003520fdba73c71ec",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "current/validation.parquet",
+                "sha256": "a1bf296ea233ada17376c1ea0920a5e71be7888e116c761987e7da2d29a7d2f8",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "logical/SHA256SUMS.txt",
+                "sha256": "2f5723a6252716759326015e898e0cd2748065262787fb8f8358f803e00fa247",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "logical/files.json",
+                "sha256": "900b288b43fad585f2d70a107ae01c12514436a882620f7cda51f9d43fb5b1ea",
+                "verification": "remote-lfs-sha256-and-size"
+              },
+              {
+                "path": "restore_archive.py",
+                "sha256": "6d983fd36443cb5faa3bb62f073dd82ba0f0725bf14869923823901a0684172a",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "TRANSPORT_MANIFEST.json",
+                "sha256": "8773212eb9c1e5a38b066174d3377d94966733bf9a06acacea929d39eb17e17b",
+                "verification": "anonymous-download-sha256"
+              }
+            ],
+            "file_count": 15
+          },
+          {
+            "status": "verified",
+            "repo_id": "gong0907/tax-invoice-captcha-ocr",
+            "revision": "0bedb76d98eac48504414002fb915a8f0c8e0707",
+            "verified": [
+              {
+                "path": "LICENSES/PaddleOCR-Apache-2.0.txt",
+                "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "MANIFEST.json",
+                "sha256": "bc0b616248dcedbead94c2da0e123a9edd445dc78af41b3cad6e90cdcfda8a05",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "config.json",
+                "sha256": "a3c8f50a0455cac5f8db0bde7951fa6a7aeaa49754235d455a0664a5fa7b5236",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "model-00001-of-00008.safetensors",
+                "sha256": "98557d167889555b1d1d9fedc33d2be8eedbe88ef5ab9563f45cfc51c9e59684",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model-00002-of-00008.safetensors",
+                "sha256": "82925b1fed3ba8d5a91b50db312af2a5573acc7549dfe1a061d5d9159fccc688",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model-00003-of-00008.safetensors",
+                "sha256": "283be60dc19bd6759cc37a510ddfc91a7c581eba8bc43064a746f122f0d0de18",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model-00004-of-00008.safetensors",
+                "sha256": "93693cb806029542a48673c011456febc2dbbf62a53c1fc198ed8098c567336b",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model-00005-of-00008.safetensors",
+                "sha256": "a685891993d86e2432fd883fea6ef91652e07ad7ec2a872fb886550fa37632bb",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model-00006-of-00008.safetensors",
+                "sha256": "6e4033db90c2203cbf28ce8e23aabaa42c49b99835450d960f6927b9a9f85d02",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model-00007-of-00008.safetensors",
+                "sha256": "dabdd680b953efd994986ab4b4544d7ac3fe066e0c748261cf84f947b32f77de",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model-00008-of-00008.safetensors",
+                "sha256": "f3092a14c4c1bd8c576638f09a7a788fb7109cbdf19c17bf3bba509ac93e5573",
+                "verification": "anonymous-lfs-sha256-and-size"
+              },
+              {
+                "path": "model.safetensors.index.json",
+                "sha256": "61ceebcc33bb97d9e09a3830385c89fbdd4ca8cec037fe43950cc40aa982c151",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "pipeline-config.json",
+                "sha256": "8e7fea9bfd41330e3e26da30024309f5b2f0acc91ee9b2418f73d96a09ace31e",
+                "verification": "anonymous-download-sha256"
+              },
+              {
+                "path": "preprocessor_config.json",
+                "sha256": "f3865033d6d2d11779c8650996ab879f328f3673e6e7b3db4d4f0192eccec9a2",
+                "verification": "anonymous-download-sha256"
+              }
+            ],
+            "file_count": 14
+          }
+        ],
+        "github_repository": "VanGong1999/captcha-ocr-finetune-toolkit",
+        "github_readme_bootstrap_commit": "05555d557ae6fde4d05be39feeff70a5fec73ebc",
+        "complete_code_commit_in_this_report": null,
+        "model_history_upload": "in progress; not all-history completion",
+        "model_cards": "prepared locally for separate documentation commit"
+      }
+    },
+    {
+      "id": "E24",
+      "title": "Original new-model assets preserved",
+      "sources": [
+        {
+          "path": "local-finetune/reports/new3291-20261206/selected-release-v1/new-model-preservation.json",
+          "path_kind": "project-relative",
+          "bytes": 1800,
+          "sha256": "acccbd5978300e507fd6ca1da4e45f31291d2e340c743ae2b97f381afb68f60e",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "verified": true,
+        "registered_assets": 5,
+        "preserved": [
+          "five original full training checkpoints",
+          "epoch1/2 mean HF and weights-only originals",
+          "epoch2/3 mean HF and weights-only originals",
+          "certified deployment bundle"
+        ],
+        "original_source_training_checkpoints_untouched": true,
+        "public_hf_root_is_curated_not_whole_private_certified_bundle": true
+      }
+    },
+    {
+      "id": "E25",
+      "title": "Public Parquet to native and masked semantic reproduction",
+      "sources": [
+        {
+          "path": "local-finetune/scripts/restore_current_captcha_dataset.py",
+          "path_kind": "project-relative",
+          "bytes": 6120,
+          "sha256": "138355d8e581b8f4e08cdebf50d932445c1c86210932a2d9c60620ee06a126fe",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "local-finetune/scripts/build_full_data_masked.py",
+          "path_kind": "project-relative",
+          "bytes": 11329,
+          "sha256": "3b3aa9c28cdbd9afe6e1f9e94ec2dbbb97356be74ece01350aed75699a364567",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "$CAPTCHA_ASSET_ROOT/new3291-goal-20261206/reproduction/public-reproduction-verification.json",
+          "path_kind": "asset-root-relative",
+          "bytes": 502,
+          "sha256": "93748813153b1d107e2713d7b2e3d46da179aa199280f79ca7bb06400bd167d1",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "pngs_verified": 4750,
+        "split_counts": {
+          "train": 3501,
+          "val": 594,
+          "test": 655
+        },
+        "masked_counts": {
+          "train": 6998,
+          "val": 594,
+          "test": 0
+        },
+        "all_view_semantics_equal_rows": 7592,
+        "comparison": [
+          "id",
+          "text",
+          "colors",
+          "canonical requested_mode",
+          "answer",
+          "role"
+        ],
+        "legacy_val_black_proxy_to_all": 48,
+        "raw_metadata_archived": true,
+        "private_proxy_logs_and_resume_contract_byte_identical_claimed": false
+      }
+    },
+    {
+      "id": "E26",
+      "title": "Actual synthetic nonTEST review UI screenshots",
+      "sources": [
+        {
+          "path": "output/playwright/review-draft.png",
+          "path_kind": "project-relative",
+          "bytes": 168836,
+          "sha256": "a686e35a8598a2986efe8fd491843026f283fff30c0628d575e2205dba8314f3",
+          "json_pointers": [],
+          "original_file_copied": false
+        },
+        {
+          "path": "output/playwright/review-saved.png",
+          "path_kind": "project-relative",
+          "bytes": 169799,
+          "sha256": "5828cd29d90df49577f40b88498e207f1708d1fad8abae9da5b23bbcfd1ef57a",
+          "json_pointers": [],
+          "original_file_copied": false
+        }
+      ],
+      "facts": {
+        "actual_ui_screenshots": true,
+        "synthetic": true,
+        "test_images_used": false,
+        "model_accuracy_claim": false,
+        "public_repo_destinations": [
+          "docs/assets/review-draft.png",
+          "docs/assets/review-saved.png"
+        ],
+        "local_document_assets": [
+          "assets/review-draft.png",
+          "assets/review-saved.png"
+        ]
+      }
+    }
+  ],
+  "remaining_boundaries": [
+    "historical model remote archive upload in progress",
+    "complete GitHub source/docs commit separately verified by maintainer",
+    "fresh-venv installation not yet accepted",
+    "official new-model website driver not yet end-to-end accepted"
+  ],
+  "documents": [
+    {
+      "path": "LEARNING_REPORT.en.md",
+      "bytes": 51734,
+      "sha256": "125ea8eeac29744a26851836a02330b60b21e554f3b2eae956583e632068de68"
+    },
+    {
+      "path": "LEARNING_REPORT.zh-CN.md",
+      "bytes": 48410,
+      "sha256": "fa96d34bac23aefe7dbab9ad81befb2b8162167b8862ee2c7c366e40da8fd4ca"
+    }
+  ]
+}

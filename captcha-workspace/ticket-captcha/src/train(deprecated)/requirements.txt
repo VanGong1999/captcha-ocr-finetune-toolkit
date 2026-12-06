@@ -1,0 +1,10 @@
+tqdm
+scipy
+wandb
+loguru
+visualdl
+prettytable
+Levenshtein
+opencv-python # libgl1-mesa-glx
+paddlepaddle
+fonttools

@@ -1,0 +1,6 @@
+{
+  "model": "/path/to/downloaded-hf-model",
+  "pipeline_config": "/path/to/pipeline.json",
+  "device": "cpu",
+  "threads": 2
+}

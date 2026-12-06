@@ -139,3 +139,5 @@ INVOICE_VERIFIER_PYTHON="$PWD/.venv/bin/python" \
 模型历史使用 HF `history/` 的内容寻址 blob 与版本索引；数据集历史使用分块归档，恢复方法分别见模型卡、数据集卡。原始本地模型、optimizer/RNG/resume 检查点及所有中间数据继续保留；公开模型采用安全权重格式，不能把它等同于完整训练断点。
 
 没有为整个混合来源仓库强行覆盖统一许可证。PaddleOCR Apache-2.0、ticket-captcha MIT 与 APTed 的原始声明随相应源码保留；其他历史代码应按各自上游说明核对。公开验证码数据的采集来源记录不等于官方背书，使用者需自行确认其使用条件。
+
+历史模型归档正在分批上传；最佳部署模型与完整数据包已验收。发布状态见 [PUBLICATION.json](PUBLICATION.json)。

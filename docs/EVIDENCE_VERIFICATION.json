@@ -1,0 +1,45 @@
+{
+  "schema": "public-learning-evidence-verification-v1",
+  "verified": true,
+  "reports": [
+    {
+      "path": "LEARNING_REPORT.en.md",
+      "bytes": 51734,
+      "sha256": "125ea8eeac29744a26851836a02330b60b21e554f3b2eae956583e632068de68"
+    },
+    {
+      "path": "LEARNING_REPORT.zh-CN.md",
+      "bytes": 48410,
+      "sha256": "fa96d34bac23aefe7dbab9ad81befb2b8162167b8862ee2c7c366e40da8fd4ca"
+    },
+    {
+      "path": "source-evidence.json",
+      "bytes": 108407,
+      "sha256": "beef0fc6cea3ae79361ff1dd547a633db1e477ceda1af75459057916de5b9be9"
+    }
+  ],
+  "evidence_entries": 26,
+  "source_records_verified": 89,
+  "all_current_source_sha256_match": true,
+  "bilingual_numbered_sections": [
+    1,
+    20
+  ],
+  "english_words": 6587,
+  "chinese_characters": 26326,
+  "actual_synthetic_screenshots_verified": true,
+  "privacy_scan_matches": {
+    "private_absolute_path": 0,
+    "credential": 0,
+    "ip_candidate": 0,
+    "stale_final_state": 0,
+    "private_field": 0
+  },
+  "source_scope": "offline document/evidence verification only; no training/inference/network/upload",
+  "remaining_boundaries": [
+    "historical model remote archive upload in progress",
+    "complete GitHub source/docs commit separately verified by maintainer",
+    "fresh-venv installation not yet accepted",
+    "official new-model website driver not yet end-to-end accepted"
+  ]
+}

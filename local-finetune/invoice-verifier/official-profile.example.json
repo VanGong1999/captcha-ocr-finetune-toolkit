@@ -1,0 +1,6 @@
+{
+  "schema": "reviewed-official-ui-profile-v1",
+  "reviewed": false,
+  "captcha_url": "https://dppt.guangdong.chinatax.gov.cn:8443/fpcy/fpcyyzm/v1/getVerifyCode",
+  "query_url": "https://dppt.guangdong.chinatax.gov.cn:8443/fpcy/fpcyConctroller/v1/queryFpcyxx"
+}

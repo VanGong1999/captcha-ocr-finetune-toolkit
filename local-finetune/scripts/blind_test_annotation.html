@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>真实盲测 · 人工标注</title>
+<style>
+body{font:18px system-ui;max-width:960px;margin:24px auto;padding:0 18px;background:#f5f7fa;color:#162331}section{background:white;padding:24px;border-radius:12px}button,input,select{font:inherit;margin:5px;padding:9px}img{width:min(100%,720px);image-rendering:pixelated;border:1px solid #ccd4df}#text{width:min(65%,400px)}#colors label{display:inline-block;margin:7px}#msg{white-space:pre-wrap;color:#a32924}small{color:#526171}#prompt{font-weight:bold}button.primary{background:#175c93;color:white;border:0;border-radius:5px}#empty{padding:24px;background:white}
+</style>
+<h1>真实盲测 · 独立人工标注</h1>
+<p>只供盲测，禁止训练。页面不读取或显示任何模型建议。请按原图逐字录入，无法辨认时记录跳过。</p>
+<p id="progress">正在读取…</p><p id="empty" hidden>待采集真实图片</p>
+<section id="workspace" hidden>
+<p id="state"></p><img id="img" alt="原始验证码"><p id="prompt"></p><p id="mode"></p>
+<label>从左到右完整文字 <input id="text" autocomplete="off" oninput="textChanged()"></label>
+<div id="colors"></div><button id="allBlack" onclick="allColor('black')">我已核实：全部黑色</button><button id="allRed" onclick="allColor('red')">我已核实：全部红色</button><button id="allBlue" onclick="allColor('blue')">我已核实：全部蓝色</button><button id="allYellow" onclick="allColor('yellow')">我已核实：全部黄色</button>
+<p>固定题目答案：<strong id="answer"></strong></p>
+<button class="primary" id="save" onclick="save('reviewed')">逐字核实，保存并下一张</button>
+<button id="skip" onclick="save('unreadable')">无法辨认，记录并跳过</button>
+<button id="prev" onclick="move(-1)">上一张</button><button id="next" onclick="move(1)">下一张</button>
+<p><small>每个字的颜色初始为“请选择”，需逐个明确选择。题目模式固定来自官网原始提示：all含全部颜色，black仅含真正黑色。输入和翻页不会写入；仅点击保存或记录跳过才追加人工历史。</small></p><p id="msg" role="status"></p>
+</section>
+<script>
+const token=TOKEN_PLACEHOLDER;
+let rows=[],annotations={},drafts={},idx=0,saving=false;
+const el=id=>document.getElementById(id);
+function values(){return [...el('colors').querySelectorAll('select')].map(x=>x.value);}
+function characters(saved=[]){
+  el('colors').replaceChildren();
+  [...el('text').value].forEach((ch,index)=>{
+    const label=document.createElement('label');label.textContent=ch;
+    const select=document.createElement('select');
+    for(const [value,name] of [['','请选择'],['black','黑'],['red','红'],['blue','蓝'],['yellow','黄']]){
+      const option=document.createElement('option');option.value=value;option.textContent=name;select.append(option);
+    }
+    select.value=saved[index]||'';select.onchange=answer;label.append(select);el('colors').append(label);
+  });answer();
+}
+function textChanged(){el('text').value=el('text').value.replace(/[a-z]/g,c=>c.toUpperCase());characters();}
+function answer(){
+  const chars=[...el('text').value],colors=values(),complete=chars.length>0&&colors.length===chars.length&&colors.every(Boolean);
+  const mode=rows[idx]?.requested_modes[0];
+  const result=chars.filter((c,i)=>mode==='all'||colors[i]===mode).join('');
+  el('answer').textContent=complete?(result||'（空答案）'):'请逐字选择全部颜色';
+  el('save').disabled=saving||!complete;
+}
+function allColor(color){if(saving)return;el('colors').querySelectorAll('select').forEach(x=>x.value=color);answer();}
+function allBlack(){allColor('black');}
+function stash(){if(rows[idx])drafts[rows[idx].id]={text:el('text').value,colors:values()};}
+function show(){
+  el('progress').textContent=`已记录 ${Object.keys(annotations).length} / ${rows.length}；当前 ${rows.length?idx+1:0} / ${rows.length}`;
+  el('workspace').hidden=!rows.length;el('empty').hidden=!!rows.length;if(!rows.length)return;
+  const row=rows[idx],human=annotations[row.id],draft=drafts[row.id]||human||{};
+  el('state').textContent=human?(human.status==='reviewed'?'已人工保存，可追加修订':'此前无法辨认，可重新核实'):'尚未标注，请独立查看原图';
+  el('img').src='/image/'+row.id;el('prompt').textContent='官网原始提示：'+row.source_prompt;
+  el('mode').textContent='固定题目模式：'+row.requested_modes[0]+'；集合：test（禁止训练）';
+  el('text').value=draft.text||'';characters(draft.colors||[]);el('msg').textContent='';
+}
+function move(step){
+  if(saving){el('msg').textContent='正在保存；最多等待15秒。';return;}if(!rows.length)return;
+  stash();const next=Math.max(0,Math.min(rows.length-1,idx+step));
+  if(next===idx){el('msg').textContent=step<0?'已到第一张。':'已到最后一张。';return;}idx=next;show();
+}
+async function save(status){
+  if(saving||!rows.length)return;
+  const row=rows[idx],text=el('text').value,colors=values();
+  if(status==='reviewed'&&(!text||colors.length!==[...text].length||colors.some(c=>!c))){el('msg').textContent='请为每个字明确选择颜色。';return;}
+  const mode=row.requested_modes[0],label={id:row.id,text,colors,target_color:mode,answer:status==='unreadable'?'':[...text].filter((c,i)=>mode==='all'||colors[i]===mode).join(''),status};
+  saving=true;for(const id of ['save','skip','prev','next','allBlack','allRed','allBlue','allYellow','text'])el(id).disabled=true;
+  el('colors').querySelectorAll('select').forEach(x=>x.disabled=true);
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);el('msg').textContent='正在保存，请稍候…';
+  try{
+    const response=await fetch('/label',{method:'POST',headers:{'Content-Type':'application/json','X-Annotation-Token':token},body:JSON.stringify(label),signal:controller.signal});
+    const data=await response.json();if(!response.ok||data.ok!==true)throw new Error(data.error||'服务未确认保存');
+    annotations[row.id]=data.annotation;delete drafts[row.id];idx=Math.min(idx+1,rows.length-1);show();
+    if(idx===rows.length-1&&annotations[rows[idx].id])el('msg').textContent='已保存，当前为最后一张；可用上一张检查历史。';
+  }catch(error){el('msg').textContent=(error.name==='AbortError'?'保存请求超时，结果尚未确认。':'保存失败或结果未确认：'+error.message+'。')+'当前输入已保留，导航已恢复。请记下输入后刷新核实，页面不会自动重试。';}
+  finally{clearTimeout(timer);saving=false;for(const id of ['save','skip','prev','next','allBlack','allRed','allBlue','allYellow','text'])el(id).disabled=false;el('colors').querySelectorAll('select').forEach(x=>x.disabled=false);answer();}
+}
+fetch('/data').then(r=>{if(!r.ok)throw new Error('读取失败');return r.json();}).then(data=>{rows=data.rows;annotations=data.annotations;show();}).catch(error=>{el('progress').textContent='加载失败：'+error.message;});
+</script></html>

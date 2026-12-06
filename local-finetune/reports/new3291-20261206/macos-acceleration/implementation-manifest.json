@@ -1,0 +1,24 @@
+{
+  "schema": "public-source-hashes-v1",
+  "source_sha256": {
+    "native_layout_probe.py": "eec2acb82b9e6b91b7529eba6630b52692984f6f885e4d7ffd1f159167420aa6",
+    "run_after_training.py": "aa7773ea99b41928d63051c7ea02be7f2bde296d573e0db67fa8cec98c980db4",
+    "NATIVE_LAYOUT_RESULTS.md": "46c0ccc143b5eb7c30d19bec9e319f5bac52ba7de267794afceb5ef22b61e8a5",
+    "accelerator_guard.py": "8a85581f1524afeef8dd74d91695b6df677468a6fcd45067bb1cf543658efafa",
+    "metal_row_norm.py": "8fca11a0e5c9eacd5cf3fa99ff8db782fa87a1d60b9ba0e66fc747a2fb7be216",
+    "README.md": "36455ed8bdf795bed8ccb752422c46bb8ffcd7b2b7b4571b489cef6e78156473",
+    "experiment.py": "aa7a59852fc494f5ef364a0f1ba3a41c95bdbd89c45610aa8fed530b486139d8",
+    "compact_ctc.py": "15feefca93505a9c3000c20b0f872f54733b7842200a2d90a0fff4daa65bbc95",
+    "RESULTS.md": "1c6ae783ec608d3d0de3961dd0c93cbae2e45fe3ffcc2a7a8164869ca0e0a0ef",
+    "row_norm.metal": "088c309eba7bf2d7c24e18d40ce5e44e656b3093bb62276136326d4e8c54c931",
+    "tests/test_training_isolation.py": "da5db86f9bfc14969ed2c551e21ce0a4b61246b06ca438fe1e9f5be7d56e3924",
+    "tests/test_experiment.py": "b577b5cd57c885fd60faff818aa1551b4180b8ea85770e35a6a597d5f9606544",
+    "tests/test_native_layout_probe.py": "b589a81215084d46658f6da157a98d415e9ed6546ff39db09e61e7828b37b0c6",
+    "tests/test_metal_row_norm.py": "8d6f17ef457d598f452eededf33d897866c9b004a0eb051c480f941043b8547b",
+    "tests/test_compact_ctc.py": "a75a40321925b8d15a7106fed04904ccbbbbc040b9f43a55107fcad97b8205d2"
+  },
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "python": "3.12.13",
+  "macos": "15.7.3"
+}

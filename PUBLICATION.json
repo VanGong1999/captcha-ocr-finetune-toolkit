@@ -1,0 +1,43 @@
+{
+  "schema": "public-artifact-publication-v1",
+  "snapshot_utc": "2026-12-06T08:19:55.897386+00:00",
+  "github": "https://github.com/VanGong1999/captcha-ocr-finetune-toolkit",
+  "model": {
+    "repo": "gong0907/tax-invoice-captcha-ocr",
+    "revision": "0bedb76d98eac48504414002fb915a8f0c8e0707",
+    "status": "public-and-verified",
+    "files": 14,
+    "anonymous_full_download_and_544_tensor_cpu_load_verified": true
+  },
+  "dataset": {
+    "repo": "gong0907/tax-invoice-captcha-datasets",
+    "revision": "c92e31204d758c6ad213cbef20b019f04cbf51b7",
+    "status": "public-and-verified",
+    "files": 15,
+    "originals": 4750,
+    "full_historical_archive_logical_files": 53337
+  },
+  "historical_models": {
+    "status": "upload-in-progress",
+    "versions": 50,
+    "files": 538,
+    "bytes": 14495274413,
+    "manifest_sha256": "fd80348671f35b8a837d79bc2e582422092528afbe615c835be58db6463c2404",
+    "partial_commits_preserved": true
+  },
+  "privacy": {
+    "private_invoice_documents": false,
+    "private_invoice_fields": false,
+    "credentials": false,
+    "server_connection_details": false,
+    "model_weights_on_github": false,
+    "image_datasets_on_github": false
+  },
+  "large_pdf_policy": "Large PDFs omitted; all private invoice PDFs excluded regardless of size. Detailed bilingual Markdown and synthetic screenshots included.",
+  "reported_boundaries": [
+    "historical model upload pending final remote verification",
+    "fresh environment installation not certified",
+    "live official invoice driver not end-to-end certified"
+  ],
+  "notes": "Detailed report is an immutable evidence snapshot. This publication receipt records the later delivery state; publication completion is separate from model selection."
+}
