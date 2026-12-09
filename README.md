@@ -1,6 +1,6 @@
 # 税务发票查验验证码 OCR 微调工具集
 
-[English](README.en.md) · [完整微调经验报告](docs/LEARNING_REPORT.zh-CN.md) · [模型](https://huggingface.co/gong0907/tax-invoice-captcha-ocr) · [数据集](https://huggingface.co/datasets/gong0907/tax-invoice-captcha-datasets)
+[实验可视化面板](https://VanGong1999.github.io/captcha-ocr-finetune-toolkit/) · [实验数据与方法说明](https://VanGong1999.github.io/captcha-ocr-finetune-toolkit/#method) · [English](README.en.md) · [完整微调经验报告](docs/LEARNING_REPORT.zh-CN.md) · [模型](https://huggingface.co/gong0907/tax-invoice-captcha-ocr) · [数据集](https://huggingface.co/datasets/gong0907/tax-invoice-captcha-datasets)
 
 Apple Silicon Mac 上训练、审核和部署中文/数字/大写字母验证码识别模型。支持“全部文字”及指定颜色题意。这里是字符图片 OCR，不是二维码解码器。OCR 输出是验证码答案；发票真伪结论仍须来自官方查验结果。
 
@@ -143,3 +143,8 @@ INVOICE_VERIFIER_PYTHON="$PWD/.venv/bin/python" \
 源码、私密资料与历史生成文件的边界见 [公开范围说明](docs/SOURCE_SCOPE.md)。
 
 [真实594张VAL的补充测速](docs/SPEED.zh-CN.md)：B1约20.73图/秒、B8约31.27图/秒；与上文全黑合成负载分开报告，均不是官网访问速度。
+
+
+## 实验过程与结果可视化
+
+仓库根目录提供交互式实验面板，汇总验证码 OCR 引擎比较、印刷体/手写体/公式/表格 OCR 对照、训练过程、数据划分与指标解释。网页数据只含经过筛选的聚合指标；部署工作流仅打包 `index.html` 和 `experiment-data.json`，不会把整个仓库目录发布到 Pages。启用部署：在 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。之后改动面板或汇总数据会自动部署。
