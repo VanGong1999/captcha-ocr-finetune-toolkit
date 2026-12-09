@@ -147,4 +147,4 @@ INVOICE_VERIFIER_PYTHON="$PWD/.venv/bin/python" \
 
 ## 实验过程与结果可视化
 
-仓库根目录提供交互式实验面板，汇总验证码 OCR 引擎比较、印刷体/手写体/公式/表格 OCR 对照、训练过程、数据划分与指标解释。网页数据只含经过筛选的聚合指标；部署工作流仅打包 `index.html` 和 `experiment-data.json`，不会把整个仓库目录发布到 Pages。启用部署：在 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。之后改动面板或汇总数据会自动部署。
+仓库根目录提供交互式实验面板，汇总验证码 OCR 引擎比较、印刷体/手写体/公式/表格 OCR 对照、训练过程、数据划分与指标解释。网页数据只含经过筛选的聚合指标；部署工作流仅打包 `index.html` 和 `experiment-data.json`，不会把整个仓库目录发布到 Pages。工作流会尝试自动启用 Pages 并部署；若仓库策略阻止自动启用，再到 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**，然后在 Actions 页面重跑部署。之后改动面板或汇总数据会自动部署。
