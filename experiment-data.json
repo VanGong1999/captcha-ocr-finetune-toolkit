@@ -1,0 +1,805 @@
+{
+  "captchaEngines": [
+    {
+      "id": "tesseract_raw",
+      "title": "Tesseract 原图",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 4,
+          "case_insensitive_correct": 4,
+          "cer_case_insensitive": 0.0,
+          "median_seconds": 0.15103888884186745,
+          "p95_seconds": 0.15266979578882456
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 9,
+          "strict_correct": 0,
+          "case_insensitive_correct": 0,
+          "cer_case_insensitive": 0.956989247311828,
+          "median_seconds": 0.16632110718637705,
+          "p95_seconds": 0.17388659715652466
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 8,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.16103266831487417,
+          "p95_seconds": 0.17671848461031914
+        }
+      }
+    },
+    {
+      "id": "tesseract_up4",
+      "title": "Tesseract 放大4倍",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 2,
+          "case_insensitive_correct": 2,
+          "cer_case_insensitive": 0.375,
+          "median_seconds": 0.19481599098071456,
+          "p95_seconds": 0.22669975087046623
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 22,
+          "strict_correct": 0,
+          "case_insensitive_correct": 0,
+          "cer_case_insensitive": 0.9838709677419355,
+          "median_seconds": 0.13574930932372808,
+          "p95_seconds": 0.1915078004822135
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 13,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.13754569506272674,
+          "p95_seconds": 0.20479642413556576
+        }
+      }
+    },
+    {
+      "id": "ppocr_paced_raw",
+      "title": "PP-OCRv5 mobile 原图",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 4,
+          "case_insensitive_correct": 4,
+          "cer_case_insensitive": 0.0,
+          "median_seconds": 0.02271269029006362,
+          "p95_seconds": 0.024653899483382702
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 7,
+          "strict_correct": 0,
+          "case_insensitive_correct": 0,
+          "cer_case_insensitive": 0.7956989247311828,
+          "median_seconds": 0.021525696851313114,
+          "p95_seconds": 0.02481839805841446
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 2,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.02175519708544016,
+          "p95_seconds": 0.027004072442650795
+        }
+      }
+    },
+    {
+      "id": "ppocr_paced_up4",
+      "title": "PP-OCRv5 mobile 放大4倍",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 4,
+          "case_insensitive_correct": 4,
+          "cer_case_insensitive": 0.0,
+          "median_seconds": 0.03361194999888539,
+          "p95_seconds": 0.03450548555701971
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 7,
+          "strict_correct": 0,
+          "case_insensitive_correct": 0,
+          "cer_case_insensitive": 0.8548387096774194,
+          "median_seconds": 0.025056998245418072,
+          "p95_seconds": 0.0308145834133029
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 1,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.028042742051184177,
+          "p95_seconds": 0.03301913570612669
+        }
+      }
+    },
+    {
+      "id": "ddddocr_default",
+      "title": "ddddocr 默认模型",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 2,
+          "case_insensitive_correct": 3,
+          "cer_case_insensitive": 0.041666666666666664,
+          "median_seconds": 0.004555164370685816,
+          "p95_seconds": 0.01049075834453106
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 4,
+          "case_insensitive_correct": 4,
+          "cer_case_insensitive": 0.42473118279569894,
+          "median_seconds": 0.003399372100830078,
+          "p95_seconds": 0.0034833885729312897
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.0033598076552152634,
+          "p95_seconds": 0.0035034501925110817
+        }
+      }
+    },
+    {
+      "id": "ddddocr_beta",
+      "title": "ddddocr beta模型",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 3,
+          "case_insensitive_correct": 3,
+          "cer_case_insensitive": 0.041666666666666664,
+          "median_seconds": 0.009271450340747833,
+          "p95_seconds": 0.014068600721657276
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 5,
+          "case_insensitive_correct": 5,
+          "cer_case_insensitive": 0.46236559139784944,
+          "median_seconds": 0.006468377076089382,
+          "p95_seconds": 0.006735950708389282
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.0062457360327243805,
+          "p95_seconds": 0.006472473032772541
+        }
+      }
+    },
+    {
+      "id": "muggle_ocr_cpu",
+      "title": "Muggle 普通OCR",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 3,
+          "case_insensitive_correct": 3,
+          "cer_case_insensitive": 0.08333333333333333,
+          "median_seconds": 0.0040040030144155025,
+          "p95_seconds": 0.007768556475639343
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 0,
+          "case_insensitive_correct": 0,
+          "cer_case_insensitive": 0.9731182795698925,
+          "median_seconds": 0.0026607392355799675,
+          "p95_seconds": 0.003180151805281639
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.0026089511811733246,
+          "p95_seconds": 0.0030537722632288933
+        }
+      }
+    },
+    {
+      "id": "muggle_captcha_cpu",
+      "title": "Muggle Captcha",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 0,
+          "case_insensitive_correct": 0,
+          "cer_case_insensitive": 0.7916666666666666,
+          "median_seconds": 0.009439899120479822,
+          "p95_seconds": 0.012551193125545979
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 10,
+          "case_insensitive_correct": 10,
+          "cer_case_insensitive": 0.3978494623655914,
+          "median_seconds": 0.00854795053601265,
+          "p95_seconds": 0.012091459706425667
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.009968120604753494,
+          "p95_seconds": 0.012190639972686768
+        }
+      }
+    },
+    {
+      "id": "fpyzm_legacy",
+      "title": "历史 fpyzm 专用模型",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 0,
+          "case_insensitive_correct": 0,
+          "cer_case_insensitive": 1.0,
+          "median_seconds": 0.08604746917262673,
+          "p95_seconds": 0.14347828645259142
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 4,
+          "case_insensitive_correct": 4,
+          "cer_case_insensitive": 0.44623655913978494,
+          "median_seconds": 0.084501794539392,
+          "p95_seconds": 0.08625438623130322
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.0844528004527092,
+          "p95_seconds": 0.08607735764235258
+        }
+      }
+    },
+    {
+      "id": "glm_up4",
+      "title": "GLM-OCR 放大4倍",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 4,
+          "case_insensitive_correct": 4,
+          "cer_case_insensitive": 0.0,
+          "median_seconds": 0.09819342149421573,
+          "p95_seconds": 1.4947108682245016
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 0,
+          "case_insensitive_correct": 1,
+          "cer_case_insensitive": 0.42473118279569894,
+          "median_seconds": 0.09572640899568796,
+          "p95_seconds": 0.10624591913074255
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 0.09492113068699837,
+          "p95_seconds": 0.10057768877595663
+        }
+      }
+    },
+    {
+      "id": "paddlevl_up4",
+      "title": "PaddleOCR-VL 放大4倍",
+      "groups": {
+        "clean_control": {
+          "expected": 4,
+          "attempted": 4,
+          "successful": 4,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 4,
+          "case_insensitive_correct": 4,
+          "cer_case_insensitive": 0.0,
+          "median_seconds": 1.1010020840913057,
+          "p95_seconds": 5.5329627534374595
+        },
+        "legacy_labelled": {
+          "expected": 31,
+          "attempted": 31,
+          "successful": 31,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": 0,
+          "case_insensitive_correct": 2,
+          "cer_case_insensitive": 0.5591397849462365,
+          "median_seconds": 1.079489117488265,
+          "p95_seconds": 1.121605722233653
+        },
+        "real": {
+          "expected": 22,
+          "attempted": 22,
+          "successful": 22,
+          "errors": 0,
+          "empty": 0,
+          "strict_correct": null,
+          "case_insensitive_correct": null,
+          "cer_case_insensitive": null,
+          "median_seconds": 1.0824862634763122,
+          "p95_seconds": 1.089378960430622
+        }
+      }
+    }
+  ],
+  "documentEngines": [
+    {
+      "id": "ddddocr_beta",
+      "groups": {
+        "printed": {
+          "cer": 0.9504132231404959,
+          "exact": 0,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.01276268670335412,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.9925742574257426,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.013875218573957682,
+          "errors": 0
+        },
+        "table": {
+          "teds": null,
+          "teds_symbols": null,
+          "teds_structure": null,
+          "n": 4,
+          "median_seconds": 0.008122049272060394,
+          "plain_cer": 0.9996323529411765,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.015403806697577238,
+          "latex_cer": 0.94579945799458,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "ddddocr_default",
+      "groups": {
+        "printed": {
+          "cer": 0.9834710743801653,
+          "exact": 0,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.010327582247555256,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.995049504950495,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.006668464280664921,
+          "errors": 0
+        },
+        "table": {
+          "teds": null,
+          "teds_symbols": null,
+          "teds_structure": null,
+          "n": 4,
+          "median_seconds": 0.005867215804755688,
+          "plain_cer": 0.9951923076923077,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.007783910259604454,
+          "latex_cer": 0.959349593495935,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "fpyzm_legacy",
+      "groups": {
+        "printed": {
+          "cer": 0.9944903581267218,
+          "exact": 0,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.08625683933496475,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.9925742574257426,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.08629280794411898,
+          "errors": 0
+        },
+        "table": {
+          "teds": null,
+          "teds_symbols": null,
+          "teds_structure": null,
+          "n": 4,
+          "median_seconds": 0.08814996713772416,
+          "plain_cer": 0.9964285714285714,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.08634179644286633,
+          "latex_cer": 0.997289972899729,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "glm_public",
+      "groups": {
+        "printed": {
+          "cer": 3.0523415977961434,
+          "exact": 1,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.19328228803351521,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.2202970297029703,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.22386996587738395,
+          "errors": 0
+        },
+        "table": {
+          "teds": 0.9194838468101653,
+          "teds_symbols": 0.9769345238095238,
+          "teds_structure": 0.9821428571428572,
+          "n": 4,
+          "median_seconds": 0.48657656367868185,
+          "plain_cer": 0.09721638655462185,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.16122524766251445,
+          "latex_cer": 0.10840108401084012,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "muggle_captcha_cpu",
+      "groups": {
+        "printed": {
+          "cer": 0.9917355371900827,
+          "exact": 0,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.012268827762454748,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.995049504950495,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.01124305697157979,
+          "errors": 0
+        },
+        "table": {
+          "teds": null,
+          "teds_symbols": null,
+          "teds_structure": null,
+          "n": 4,
+          "median_seconds": 0.01263219490647316,
+          "plain_cer": 0.9821388170652876,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.009989307262003422,
+          "latex_cer": 0.981029810298103,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "muggle_ocr_cpu",
+      "groups": {
+        "printed": {
+          "cer": 0.9669421487603306,
+          "exact": 0,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.008028067648410797,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.9925742574257426,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.009276092518121004,
+          "errors": 0
+        },
+        "table": {
+          "teds": null,
+          "teds_symbols": null,
+          "teds_structure": null,
+          "n": 4,
+          "median_seconds": 0.007367702201008797,
+          "plain_cer": 0.9989711934156379,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.010797470342367887,
+          "latex_cer": 0.926829268292683,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "paddlevl_public",
+      "groups": {
+        "printed": {
+          "cer": 0.3140495867768595,
+          "exact": 1,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 2.1687873383052647,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.08663366336633663,
+          "exact": 1,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 1.2112195561639965,
+          "errors": 0
+        },
+        "table": {
+          "teds": 0.9114985956503814,
+          "teds_symbols": 0.9114985956503814,
+          "teds_structure": 0.9228896103896104,
+          "n": 4,
+          "median_seconds": 1.4251352767460048,
+          "plain_cer": 0.0035714285714285713,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 1.2962557850405574,
+          "latex_cer": 0.19241192411924118,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "ppocr_public",
+      "groups": {
+        "printed": {
+          "cer": 0.03856749311294766,
+          "exact": 1,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.202432902995497,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.11633663366336634,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.16305749397724867,
+          "errors": 0
+        },
+        "table": {
+          "teds": null,
+          "teds_symbols": null,
+          "teds_structure": null,
+          "n": 4,
+          "median_seconds": 0.5064596198499203,
+          "plain_cer": 0.2555938115987136,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.10128538496792316,
+          "latex_cer": 0.8075880758807588,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "id": "tesseract_public",
+      "groups": {
+        "printed": {
+          "cer": 0.3884297520661157,
+          "exact": 1,
+          "gold_characters": 363,
+          "n": 4,
+          "median_seconds": 0.5453721671365201,
+          "errors": 0
+        },
+        "handwritten": {
+          "cer": 0.9727722772277227,
+          "exact": 0,
+          "gold_characters": 404,
+          "n": 4,
+          "median_seconds": 0.4956726208329201,
+          "errors": 0
+        },
+        "table": {
+          "teds": null,
+          "teds_symbols": null,
+          "teds_structure": null,
+          "n": 4,
+          "median_seconds": 0.9595313812606037,
+          "plain_cer": 0.7677039690520082,
+          "errors": 0
+        },
+        "formula": {
+          "latex_exact": 0,
+          "n": 4,
+          "median_seconds": 0.30147709511220455,
+          "latex_cer": 0.8672086720867209,
+          "errors": 0
+        }
+      }
+    }
+  ],
+  "sourceNotes": {
+    "captcha": "本地OCR比较的公开汇总视图；不包含单张验证码、识别文本、文件路径、原始日志、主机指标或服务信息。",
+    "documents": "公开文档样本的按模型与任务聚合结果；不包含逐条识别内容、样本路径或服务信息。"
+  }
+}
