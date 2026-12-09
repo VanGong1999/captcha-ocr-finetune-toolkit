@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec">
+  <meta name="description" content="OCR比较与验证码识别微调实验档案：呈现实验流程、汇总数据、结果口径和限制。">
+  <title>OCR 实验档案 · 过程与结果</title>
+  <style>
+    :root{--ink:#17231e;--muted:#66726b;--paper:#f4f2ec;--panel:#fffefa;--line:#deded4;--green:#215b47;--mint:#dcebe1;--lime:#d4ed89;--orange:#d98654;--red:#b55048;--shadow:0 18px 50px rgba(35,51,42,.07);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}button,select{font:inherit}button{cursor:pointer}.shell{max-width:1320px;margin:auto;padding:26px 34px 72px}.mast{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:2px 0 19px}.brand{display:flex;gap:12px;align-items:center;font-weight:750;letter-spacing:-.03em}.mark{width:34px;height:34px;background:var(--green);color:#fff;border-radius:11px;display:grid;place-items:center;font:700 12px var(--mono);letter-spacing:-.1em}.mast small,.eyebrow,.meta{color:var(--muted)}.mast small{font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase}.hero{padding:62px 0 38px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:end}.eyebrow{font:11px var(--mono);text-transform:uppercase;letter-spacing:.13em}.hero h1{font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.075em;margin:16px 0 20px;max-width:850px}.hero h1 em{color:var(--green);font-style:normal}.hero p{color:#46544c;max-width:760px;font-size:17px;margin:0}.hero-note{background:var(--mint);border-radius:20px;padding:24px 26px}.hero-note strong{display:block;font-size:14px;margin-bottom:8px}.hero-note p{font-size:13px;margin:0;line-height:1.7}.nav{display:flex;gap:7px;overflow:auto;padding:9px 0 22px;border-bottom:1px solid var(--line)}.nav a{white-space:nowrap;padding:8px 13px;border-radius:99px;color:var(--muted);text-decoration:none;font-size:12px}.nav a:hover{color:var(--green);background:var(--mint)}section{scroll-margin-top:20px;padding:42px 0 12px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:19px}.section-head h2{font-size:30px;letter-spacing:-.055em;line-height:1.15;margin:7px 0 0}.section-head p{color:var(--muted);margin:0;max-width:550px;font-size:13px}.grid{display:grid;gap:13px}.kpis{grid-template-columns:repeat(4,1fr)}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:19px 20px;box-shadow:var(--shadow)}.kpi-label{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.09em}.kpi-value{font-size:32px;letter-spacing:-.06em;font-weight:720;margin:8px 0 3px;line-height:1.1}.kpi-foot{color:var(--muted);font-size:11px}.twocol{grid-template-columns:1fr 1fr}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:23px 24px;box-shadow:var(--shadow)}.panel h3{margin:0 0 4px;font-size:17px;letter-spacing:-.03em}.panel-intro{font-size:12px;color:var(--muted);margin:0 0 19px}.control-row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.control-row label{font-size:11px;color:var(--muted)}select{border:1px solid var(--line);background:#fffefa;border-radius:9px;padding:8px 30px 8px 10px;color:var(--ink)}.chart{display:grid;gap:12px;margin-top:14px}.bar-row{display:grid;grid-template-columns:minmax(120px,185px) 1fr 62px;align-items:center;gap:10px}.bar-name{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bar-track{height:12px;background:#edf0e8;border-radius:99px;overflow:hidden}.bar-fill{height:100%;border-radius:99px;background:var(--green);min-width:2px}.bar-fill.orange{background:var(--orange)}.bar-fill.red{background:var(--red)}.bar-val{text-align:right;font:11px var(--mono);color:var(--muted)}.axis{display:flex;justify-content:space-between;margin:12px 68px 0 196px;color:#879188;font:10px var(--mono)}.callout{background:#f6eddc;border:1px solid #ebdfc8;border-radius:14px;padding:15px 17px;margin-top:14px;color:#594b36;font-size:12px}.callout strong{color:#473a28}.data-table-wrap{overflow:auto;border:1px solid var(--line);border-radius:15px;background:var(--panel)}table{width:100%;border-collapse:collapse;font-size:12px;min-width:740px}th,td{padding:12px 13px;border-bottom:1px solid #e9e8df;text-align:right;white-space:nowrap}th{font:10px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;background:#faf9f4}th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}.engine{font-weight:650}.mono{font:11px var(--mono)}.tag{display:inline-block;border-radius:99px;padding:3px 8px;background:var(--mint);color:var(--green);font-size:10px}.tag.warn{background:#f6eddc;color:#795522}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}.tab{border:1px solid var(--line);border-radius:99px;padding:7px 12px;background:transparent;color:var(--muted);font-size:11px}.tab[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.step{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px 16px;min-height:178px}.step-no{font:11px var(--mono);color:var(--orange)}.step h3{font-size:14px;margin:11px 0 5px}.step p{font-size:11px;line-height:1.6;color:var(--muted);margin:0}.step:not(:last-child):after{content:"→";position:absolute;right:-13px;top:48%;z-index:2;background:var(--paper);color:var(--green);padding:0 2px}.detail-grid{grid-template-columns:repeat(3,1fr)}.detail h3{font-size:14px;margin:0 0 6px}.detail p{font-size:12px;color:var(--muted);margin:0}.detail .meta{font:10px var(--mono);margin-bottom:8px}.docs{grid-template-columns:repeat(2,1fr)}.doc{display:flex;justify-content:space-between;align-items:center;gap:20px;text-decoration:none;color:var(--ink)}.doc:hover{border-color:#a2b6a9}.doc strong{display:block;font-size:13px}.doc span{color:var(--muted);font-size:11px}.doc .arrow{font-size:20px;color:var(--green)}.foot{border-top:1px solid var(--line);margin-top:50px;padding-top:20px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px}.hidden{display:none!important}.muted{color:var(--muted)}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:22px;padding-top:42px}.kpis{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:repeat(2,1fr)}.step:not(:last-child):after{display:none}.detail-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:580px){.shell{padding:17px 17px 50px}.hero{padding-top:36px}.hero h1{font-size:45px}.section-head{display:block}.section-head p{margin-top:10px}.kpis{gap:8px}.card{padding:15px}.kpi-value{font-size:26px}.twocol,.detail-grid,.docs,.flow{grid-template-columns:1fr}.panel{padding:17px}.bar-row{grid-template-columns:100px 1fr 52px;gap:7px}.axis{margin-left:108px}.foot{display:block}.foot span{display:block;margin:5px 0}}
+    @media print{body{background:white}.shell{max-width:none;padding:10px}.nav{display:none}.card,.panel,.step{box-shadow:none;break-inside:avoid}section{padding-top:20px}.foot{margin-top:20px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="mast"><div class="brand"><div class="mark">OCR</div><span>实验档案</span></div><small>Research · Process · Results</small></div>
+    <header class="hero">
+      <div><div class="eyebrow">OCR benchmark & model training</div><h1>把实验过程<br><em>摊开来看。</em></h1><p>这里汇总验证码识别比较、文档 OCR 对照和专用模型微调结果。每个数字都带着数据规模、任务定义和适用边界，方便复核，也避免把不同实验混成一个排行榜。</p></div>
+      <aside class="hero-note"><strong>公开数据范围</strong><p>页面展示经过筛选的汇总指标与方法说明。单张验证码、逐条识别文本、图片、运行日志、主机指标、IP、文件路径和服务连接信息都不在网页数据中。</p></aside>
+    </header>
+    <nav class="nav" aria-label="页面导航"><a href="#overview">总览</a><a href="#captcha">验证码 OCR 比较</a><a href="#documents">文档 OCR 对照</a><a href="#training">微调过程</a><a href="#method">指标口径</a><a href="#materials">资料与代码</a></nav>
+
+    <section id="overview">
+      <div class="section-head"><div><div class="eyebrow">01 / Snapshot</div><h2>先看结论</h2></div><p>两个研究方向分开展示：轻量 OCR 引擎横向对比，以及专用识别模型的训练与冻结集验收。</p></div>
+      <div class="grid kpis">
+        <article class="card"><div class="kpi-label">冻结 TEST 业务答案</div><div class="kpi-value">94.66%</div><div class="kpi-foot">620 / 655 · 专用微调模型</div></article>
+        <article class="card"><div class="kpi-label">开发 VAL 业务答案</div><div class="kpi-value">96.30%</div><div class="kpi-foot">572 / 594 · 用于候选比较</div></article>
+        <article class="card"><div class="kpi-label">TEST 完整文字匹配</div><div class="kpi-value">90.38%</div><div class="kpi-foot">592 / 655 · 整串严格匹配</div></article>
+        <article class="card"><div class="kpi-label">可读原图</div><div class="kpi-value">4,750</div><div class="kpi-foot">来自 4,773 张；23 张标记为不可读</div></article>
+      </div>
+      <div class="grid twocol" style="margin-top:13px">
+        <article class="panel"><h3>业务答案不等于完整 OCR</h3><p class="panel-intro">网站题目可能要求返回某种颜色的字符。模型识别出的整串、按题意选出的答案、外部系统的最终验真，是三个不同环节。</p><div class="callout"><strong>结果边界：</strong>94.66% 是冻结 TEST 上的本地业务答案准确率，不是外部网站验真成功率，也不表示其所有题目类型都达到同样水平。</div></article>
+        <article class="panel"><h3>数据划分保持独立</h3><p class="panel-intro">TRAIN 3,501 张、VAL 594 张、TEST 655 张。训练增强后的 6,998 条是视图记录，不是 6,998 张独立原图。</p><div class="callout"><strong>审核说明：</strong>新增样本由模型预填、人工核对，标注过程不是完全盲测。旧样本与新增样本在完整报告中分开解释。</div></article>
+      </div>
+    </section>
+
+    <section id="captcha">
+      <div class="section-head"><div><div class="eyebrow">02 / Captcha OCR comparison</div><h2>验证码 OCR 引擎比较</h2></div><p>复现早期比较报告中的关键表格与图表，但仅使用分组汇总。不同样本组的分母不同，真实未标注组不绘制准确率。</p></div>
+      <div class="grid twocol">
+        <article class="panel"><h3 id="captcha-chart-title">有标签样本：忽略大小写准确率</h3><p class="panel-intro" id="captcha-chart-desc">同一组样本、同一口径比较；样本量较小，适合作为探索性对照。</p><div class="control-row"><label for="captcha-group">样本组</label><select id="captcha-group"><option value="legacy_labelled">有标签旧样本（31）</option><option value="clean_control">清晰控制样本（4）</option><option value="real">真实未标注样本（22）</option></select></div><div id="captcha-chart" class="chart" role="img" aria-label="OCR引擎结果比较图"></div><div class="axis"><span>0</span><span id="captcha-axis-max">100%</span></div><div id="captcha-note" class="callout"></div></article>
+        <article class="panel"><h3>比较中覆盖的引擎</h3><p class="panel-intro">共 11 种引擎或推理配置。名称保留其运行变体，以便区分原图、放大和不同版本。</p><div class="data-table-wrap"><table><thead><tr><th>配置</th><th>清晰控制</th><th>有标签旧样本</th><th>真实未标注</th></tr></thead><tbody id="captcha-overview"></tbody></table></div></article>
+      </div>
+      <div style="height:14px"></div>
+      <div class="panel"><div class="section-head" style="margin-bottom:12px"><div><h3>逐引擎指标明细</h3><p class="panel-intro" style="margin:4px 0 0">耗时以秒表示；空输出与调用错误分开统计。空输出不是调用失败。</p></div><div class="control-row"><label for="detail-group">当前样本组</label><select id="detail-group"><option value="legacy_labelled">有标签旧样本（31）</option><option value="clean_control">清晰控制样本（4）</option><option value="real">真实未标注样本（22）</option></select></div></div><div class="data-table-wrap"><table><thead id="captcha-table-head"></thead><tbody id="captcha-table"></tbody></table></div></div>
+      <div class="callout"><strong>读图提醒：</strong>4 张清晰控制样本用于检查基本识别路径，不能代表困难样本；31 张有标签样本规模仍小。22 张真实样本没有可靠真值，因此仅报告空输出、运行成功率与时间，不把“有文字输出”说成识别正确。</div>
+    </section>
+
+    <section id="documents">
+      <div class="section-head"><div><div class="eyebrow">03 / Document OCR comparison</div><h2>文档 OCR 对照实验</h2></div><p>另一个历史报告覆盖印刷体、手写体、公式和表格结构。此处按任务重建汇总视图，不加载报告内嵌图片或逐条识别内容。</p></div>
+      <div class="panel"><div class="control-row" style="justify-content:space-between;margin-bottom:14px"><div class="tabs" role="group" aria-label="选择文档OCR任务"><button class="tab" aria-pressed="true" data-task="printed">印刷体</button><button class="tab" aria-pressed="false" data-task="handwritten">手写体</button><button class="tab" aria-pressed="false" data-task="formula">公式</button><button class="tab" aria-pressed="false" data-task="table">表格</button></div><span id="document-summary" class="tag"></span></div><h3 id="document-title">印刷体 OCR：整串精确匹配率</h3><p class="panel-intro" id="document-desc"></p><div id="document-chart" class="chart"></div><div class="axis"><span>0</span><span id="document-axis-max">100%</span></div><div class="callout" id="document-note"></div></div>
+      <div style="height:14px"></div><div class="data-table-wrap"><table><thead id="document-head"></thead><tbody id="document-table"></tbody></table></div>
+      <div class="callout"><strong>任务口径不同：</strong>印刷体和手写体报告字符错误率与整串匹配；公式还原使用 LaTeX 字符口径；表格除文本 CER 外使用 TEDS 衡量结构相似度。各组只有少量公开样本，不能把它们当作 OmniDocBench 等正式基准成绩。</div>
+    </section>
+
+    <section id="training">
+      <div class="section-head"><div><div class="eyebrow">04 / Training process</div><h2>微调过程如何走到结果</h2></div><p>过程与决策按实验报告梳理。这里解释数据、模型、训练、验证和验收之间的关系，不把计划方案误写成实际完成的运行。</p></div>
+      <div class="flow">
+        <article class="step"><div class="step-no">STEP 01</div><h3>整理并审核标签</h3><p>合并两批原图；人工逐字核对完整文字、颜色和题意。23 张不可辨认图保留状态，不作为已知真值。</p></article>
+        <article class="step"><div class="step-no">STEP 02</div><h3>冻结数据角色</h3><p>按原图身份划分 TRAIN 3,501、VAL 594、TEST 655。相关增强视图留在同一原图角色内，避免近重复跨集合。</p></article>
+        <article class="step"><div class="step-no">STEP 03</div><h3>从识别模型继续训练</h3><p>在 PP-OCRv5 识别模型上扩展字符分类头并用 CTC 目标训练。执行了 5 轮后早停；计划的 8 轮是上限。</p></article>
+        <article class="step"><div class="step-no">STEP 04</div><h3>用 VAL 选择候选</h3><p>比较完整文字和题意答案两类表现。第 2、3 轮权重平均后作为最终模型，降低验证集字符错误率。</p></article>
+        <article class="step"><div class="step-no">STEP 05</div><h3>最后打开 TEST</h3><p>冻结候选后对 655 张 TEST 做一次最终报告。TEST 不用于训练梯度或候选选择，历史来源限制仍单独注明。</p></article>
+      </div>
+      <div style="height:14px"></div>
+      <div class="grid detail-grid">
+        <article class="panel detail"><div class="meta">DATASET</div><h3>原图、标签与派生视图</h3><p>4,773 张真实原图中，4,750 张可读、23 张不可读。训练阶段为部分 TRAIN 原图构造颜色掩膜视图，最终 6,998 条训练记录由完整视图和辅助视图组成。VAL 仍是 594 张原图，避免把增强副本伪装成独立验证样本。</p></article>
+        <article class="panel detail"><div class="meta">MODEL</div><h3>CTC 学整串，后处理按题意取答案</h3><p>识别头逐时序位置产生字符分数；CTC loss 监督完整文本，推理解码得到整串，再结合题目、字符位置及颜色生成业务答案。ALL（全部文字）与 BLACK（只取黑字）是不同语义，不能把旧数据字段里的代理值当成字面题意。</p></article>
+        <article class="panel detail"><div class="meta">VALIDATION</div><h3>不把小验证集解释成通用承诺</h3><p>VAL 用于比较候选、早停和校准；TEST 是冻结后评估。新样本经过模型预填再人工审核，会有建议影响判断的风险，所以报告明确称为模型辅助人工审核，而非完全独立盲标。</p></article>
+        <article class="panel detail"><div class="meta">TRAINING</div><h3>训练 loss 不是最终业务指标</h3><p>每批数据经过预处理、模型前向、CTC loss、反向传播、梯度裁剪和参数更新。即使训练 loss 继续下降，也必须看完整 VAL 业务指标；本轮继续训练已出现过拟合迹象，因此提前停止。</p></article>
+        <article class="panel detail"><div class="meta">REPRODUCTION</div><h3>复现的是新运行，不是私人断点续训</h3><p>公开模型权重与数据版本可用于推理或新训练阶段；完整 resume 还依赖优化器、随机数状态、数据顺序和机器环境等合同。静态面板不公开这些私密运行信息，也不宣称跨硬件逐位一致。</p></article>
+        <article class="panel detail"><div class="meta">LIMITS</div><h3>OCR 准确率不等于业务系统成功率</h3><p>本页面展示离线识别与答案计算结果。它不覆盖网络请求、系统响应或任何外部服务的验收状态；文字识别正确也不自动证明业务办理成功。</p></article>
+      </div>
+    </section>
+
+    <section id="method">
+      <div class="section-head"><div><div class="eyebrow">05 / Reading the metrics</div><h2>指标怎么读</h2></div><p>指标名称相近，但回答的问题不同。查看图表时先核对分母、任务和真值状态。</p></div>
+      <div class="grid detail-grid">
+        <article class="panel detail"><div class="meta">EXACT MATCH</div><h3>整串精确匹配</h3><p>预测文本与完整真值完全一致才记正确。任何字符错误都会让该样本记为不匹配。</p></article>
+        <article class="panel detail"><div class="meta">CASE INSENSITIVE</div><h3>忽略大小写匹配</h3><p>先将英文字母大小写归一化再比较；它只放宽大小写，不忽略其他字符差异。</p></article>
+        <article class="panel detail"><div class="meta">CER</div><h3>字符错误率</h3><p>按字符编辑距离除以真值字符数计算。越低越好；整串错误率相同的模型，CER 还能表示错了多少字符。</p></article>
+        <article class="panel detail"><div class="meta">EMPTY</div><h3>空输出</h3><p>调用成功但没有返回字符。它不是接口错误，也不能当成正确识别。真实未标注样本中只统计输出覆盖情况。</p></article>
+        <article class="panel detail"><div class="meta">MEDIAN / P95</div><h3>中位数与 P95 耗时</h3><p>中位数表示典型调用，P95 表示 95% 调用不超过的时间。两项受运行环境影响，不能直接推断线上服务延迟。</p></article>
+        <article class="panel detail"><div class="meta">TEDS</div><h3>表格结构相似度</h3><p>文档表格任务中的结构指标，衡量表格树结构差异。该任务样本量很小，需结合文本 CER 和原始评测协议理解。</p></article>
+      </div>
+    </section>
+
+    <section id="materials">
+      <div class="section-head"><div><div class="eyebrow">06 / Further reading</div><h2>继续看方法、报告与代码</h2></div><p>链接指向仓库中已经公开的说明与实现。较早的本机 HTML 报告包含原始路径、主机地址或内嵌样本图，因此这里以安全汇总重建其图表，不直接嵌入原件。</p></div>
+      <div class="grid docs">
+        <a class="panel doc" href="https://github.com/VanGong1999/captcha-ocr-finetune-toolkit/blob/main/README.md"><span><strong>项目 README</strong><span>安装、模型和数据版本、工具结构与限制</span></span><b class="arrow">↗</b></a>
+        <a class="panel doc" href="https://github.com/VanGong1999/captcha-ocr-finetune-toolkit/blob/main/docs/LEARNING_REPORT.zh-CN.md"><span><strong>完整训练学习报告</strong><span>数据审核、CTC、训练配置、验证与复现说明</span></span><b class="arrow">↗</b></a>
+        <a class="panel doc" href="https://github.com/VanGong1999/captcha-ocr-finetune-toolkit/blob/main/docs/SPEED.zh-CN.md"><span><strong>本地性能测试说明</strong><span>批量与单图耗时的测量范围和解读方式</span></span><b class="arrow">↗</b></a>
+        <a class="panel doc" href="https://github.com/VanGong1999/captcha-ocr-finetune-toolkit/blob/main/local-finetune/macos-acceleration/RESULTS.md"><span><strong>加速尝试与负结果</strong><span>哪些优化试过，为什么最终保留原生路径</span></span><b class="arrow">↗</b></a>
+        <a class="panel doc" href="https://github.com/VanGong1999/captcha-ocr-finetune-toolkit/blob/main/docs/SOURCE_SCOPE.md"><span><strong>公开范围说明</strong><span>哪些资料在 GitHub、哪些保留在本地</span></span><b class="arrow">↗</b></a>
+        <a class="panel doc" href="https://github.com/VanGong1999/captcha-ocr-finetune-toolkit/tree/main/local-finetune/scripts"><span><strong>训练与评估脚本</strong><span>数据处理、审核、训练、评估与导出实现</span></span><b class="arrow">↗</b></a>
+      </div>
+    </section>
+    <footer class="foot"><span>静态页面 · 指标来自筛选后的实验汇总文件</span><span>未加载第三方脚本或分析服务 · <a href="https://github.com/VanGong1999/captcha-ocr-finetune-toolkit">返回 GitHub 仓库</a></span></footer>
+  </main>
+  <script>
+    const DATA_URL = new URL("experiment-data.json", document.baseURI);
+    const $ = (s) => document.querySelector(s);
+    const escapeHtml = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+    const titles = {clean_control:"清晰控制",legacy_labelled:"有标签旧样本",real:"真实未标注"};
+    const names = {tesseract_raw:"Tesseract · 原图",tesseract_up4:"Tesseract · ×4",ppocr_paced_raw:"PP-OCRv5 Mobile · 原图",ppocr_paced_up4:"PP-OCRv5 Mobile · ×4",ddddocr_default:"ddddocr · 默认",ddddocr_beta:"ddddocr · Beta",muggle_ocr_cpu:"Muggle OCR · CPU",muggle_captcha_cpu:"Muggle CAPTCHA · CPU",fpyzm_legacy:"fpyzm · 旧版",glm_up4:"GLM-OCR · ×4",paddlevl_up4:"PaddleOCR-VL · ×4"};
+    const docNames = {ddddocr_beta:"ddddocr · Beta",ddddocr_default:"ddddocr · 默认",fpyzm_legacy:"fpyzm · 旧版",glm_public:"GLM-OCR",muggle_captcha_cpu:"Muggle CAPTCHA · CPU",muggle_ocr_cpu:"Muggle OCR · CPU",paddlevl_public:"PaddleOCR-VL",ppocr_public:"PP-OCRv5",tesseract_public:"Tesseract"};
+    const pct = (n,d) => d ? (100*n/d) : null;
+    const fmtPct = x => x == null ? "—" : `${x.toFixed(1)}%`;
+    const fmtSec = x => x == null ? "—" : `${(x*1000).toFixed(1)} ms`;
+    const safeNum = x => Number.isFinite(x) ? x : null;
+    let data;
+    function renderCaptcha(group){
+      const count = group === "clean_control" ? 4 : group === "legacy_labelled" ? 31 : 22;
+      const title = group === "real" ? "真实未标注样本：空输出率" : "整串准确率（忽略大小写）";
+      $("#captcha-chart-title").textContent = `${titles[group]}：${title}`;
+      $("#captcha-chart-desc").textContent = group === "real" ? "没有可用真值；该图只显示返回空串的占比，不表示识别准确率。" : `样本数 n=${count}；完整字符串完全匹配作为计分单位。`;
+      const rows = data.captchaEngines.map(e=>{const g=e.groups[group];return {name:names[e.id]||e.title,g,value:group==="real"?pct(g.empty,g.expected):pct(g.case_insensitive_correct,g.expected)}}).sort((a,b)=>group==="real"?(a.value??0)-(b.value??0):(b.value??0)-(a.value??0));
+      const max = group==="real" ? Math.max(10,...rows.map(x=>x.value||0)) : 100;
+      $("#captcha-axis-max").textContent=group==="real"?`${Math.ceil(max/10)*10}%`:"100%";
+      $("#captcha-chart").innerHTML=rows.map(x=>`<div class="bar-row"><span class="bar-name" title="${escapeHtml(x.name)}">${escapeHtml(x.name)}</span><span class="bar-track"><span class="bar-fill ${group==="real"?"orange":""}" style="display:block;width:${Math.max(0,Math.min(100,(x.value||0)/max*100))}%"></span></span><span class="bar-val">${fmtPct(x.value)}</span></div>`).join("");
+      $("#captcha-note").innerHTML=group==="real"?`本组 ${count} 张没有人工真值。这里以“空输出数 / 样本数”表示输出覆盖的反面；<strong>非空输出不等于识别正确</strong>。`:`展示的是忽略大小写后的整串精确率；大小写敏感的严格正确数见右侧明细表。`;
+    }
+    function renderCaptchaTable(group){
+      const head=group==="real"?`<tr><th>OCR 配置</th><th>样本</th><th>调用成功</th><th>空输出</th><th>空输出率</th><th>中位耗时</th><th>P95 耗时</th></tr>`:`<tr><th>OCR 配置</th><th>样本</th><th>严格正确</th><th>忽略大小写正确</th><th>字符错误率 CER ↓</th><th>空输出</th><th>中位耗时</th><th>P95 耗时</th></tr>`;
+      $("#captcha-table-head").innerHTML=head;
+      $("#captcha-table").innerHTML=data.captchaEngines.map(e=>{const g=e.groups[group];return group==="real"?`<tr><td class="engine">${escapeHtml(names[e.id]||e.title)}</td><td>${g.expected}</td><td>${g.successful}/${g.attempted}</td><td>${g.empty}</td><td>${fmtPct(pct(g.empty,g.expected))}</td><td>${fmtSec(g.median_seconds)}</td><td>${fmtSec(g.p95_seconds)}</td></tr>`:`<tr><td class="engine">${escapeHtml(names[e.id]||e.title)}</td><td>${g.expected}</td><td>${g.strict_correct??"—"}/${g.expected}</td><td>${g.case_insensitive_correct??"—"}/${g.expected}</td><td>${g.cer_case_insensitive==null?"—":(g.cer_case_insensitive*100).toFixed(1)+"%"}</td><td>${g.empty}</td><td>${fmtSec(g.median_seconds)}</td><td>${fmtSec(g.p95_seconds)}</td></tr>`}).join("");
+    }
+    function renderCaptchaOverview(){
+      $("#captcha-overview").innerHTML=data.captchaEngines.map(e=>`<tr><td class="engine">${escapeHtml(names[e.id]||e.title)}</td>${["clean_control","legacy_labelled","real"].map(g=>{const x=e.groups[g];return `<td>${x.successful}/${x.expected}</td>`}).join("")}</tr>`).join("");
+    }
+    const docConfig={
+      printed:{title:"印刷体 OCR：整串精确匹配率",desc:"按完整文本比较。错误字符编辑数除以真值字符数得到 CER。",score:e=>{const g=e.groups.printed;return pct(g.exact,g.n)},note:"每个模型 4 张样本；样本很少，只能用于同一套样本上的探索性对比。"},
+      handwritten:{title:"手写体 OCR：整串精确匹配率",desc:"按完整手写文本比较，保留与印刷体不同的子任务口径。",score:e=>{const g=e.groups.handwritten;return pct(g.exact,g.n)},note:"每个模型 4 张样本；书写者、字形和样本来源都有限，不能外推到广泛手写场景。"},
+      formula:{title:"公式识别：LaTeX 整串匹配率",desc:"对规范化 LaTeX 字符串做精确匹配；另列公式字符错误率。",score:e=>{const g=e.groups.formula;return pct(g.latex_exact,g.n)},note:"每个模型 4 张公式样本。符号、括号和结构差异会影响整串匹配，须结合 LaTeX CER 解读。"},
+      table:{title:"表格识别：TEDS 结构相似度",desc:"以 TEDS 作为图表主视图；明细同时列纯文本 CER 与 TEDS 结构/符号分项。",score:e=>safeNum(e.groups.table.teds)*100,note:"每个模型 4 张表格样本。TEDS 越高结构越相近；它不等同于整张表业务字段完全正确。"}
+    };
+    function renderDocs(task){
+      const cfg=docConfig[task];$("#document-title").textContent=cfg.title;$("#document-desc").textContent=cfg.desc;$("#document-note").textContent=cfg.note;
+      const rows=data.documentEngines.map(e=>({e,v:cfg.score(e)})).sort((a,b)=>(b.v??0)-(a.v??0));
+      $("#document-chart").innerHTML=rows.map(({e,v})=>`<div class="bar-row"><span class="bar-name">${escapeHtml(docNames[e.id]||e.id)}</span><span class="bar-track"><span class="bar-fill" style="display:block;width:${Math.max(0,Math.min(100,v||0))}%"></span></span><span class="bar-val">${fmtPct(v)}</span></div>`).join("");
+      $("#document-axis-max").textContent="100%";$("#document-summary").textContent=`${rows.length} 个模型配置 · 每组 n=${rows[0]?.e.groups[task]?.n??"—"}`;
+      const isTable=task==="table",isFormula=task==="formula";
+      $("#document-head").innerHTML=isTable?`<tr><th>模型</th><th>样本</th><th>文本 CER ↓</th><th>TEDS ↑</th><th>结构 TEDS ↑</th><th>符号 TEDS ↑</th><th>错误</th></tr>`:isFormula?`<tr><th>模型</th><th>样本</th><th>LaTeX 整串正确</th><th>LaTeX CER ↓</th><th>错误</th></tr>`:`<tr><th>模型</th><th>样本</th><th>整串正确</th><th>CER ↓</th><th>平均每图耗时</th><th>错误</th></tr>`;
+      $("#document-table").innerHTML=rows.map(({e})=>{const g=e.groups[task],name=escapeHtml(docNames[e.id]||e.id);if(isTable)return `<tr><td class="engine">${name}</td><td>${g.n}</td><td>${fmtPct(g.plain_cer*100)}</td><td>${fmtPct(g.teds*100)}</td><td>${fmtPct(g.teds_structure*100)}</td><td>${fmtPct(g.teds_symbols*100)}</td><td>${g.errors}</td></tr>`;if(isFormula)return `<tr><td class="engine">${name}</td><td>${g.n}</td><td>${g.latex_exact}/${g.n}</td><td>${fmtPct(g.latex_cer*100)}</td><td>${g.errors}</td></tr>`;return `<tr><td class="engine">${name}</td><td>${g.n}</td><td>${g.exact}/${g.n}</td><td>${fmtPct(g.cer*100)}</td><td>${fmtSec(g.median_seconds)}</td><td>${g.errors}</td></tr>`}).join("");
+    }
+    fetch(DATA_URL,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("实验汇总数据暂不可用");return r.json()}).then(d=>{data=d;renderCaptchaOverview();renderCaptcha("legacy_labelled");renderCaptchaTable("legacy_labelled");renderDocs("printed");}).catch(()=>{document.querySelectorAll(".chart").forEach(x=>x.textContent="未能载入汇总数据文件。请确认 experiment-data.json 与页面位于同一目录。");});
+    $("#captcha-group").addEventListener("change",e=>{if(!data)return;renderCaptcha(e.target.value);$("#detail-group").value=e.target.value;renderCaptchaTable(e.target.value)});
+    $("#detail-group").addEventListener("change",e=>{if(!data)return;renderCaptchaTable(e.target.value);$("#captcha-group").value=e.target.value;renderCaptcha(e.target.value)});
+    document.querySelectorAll("[data-task]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-task]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));if(data)renderDocs(b.dataset.task)}));
+  </script>
+</body>
+</html>
