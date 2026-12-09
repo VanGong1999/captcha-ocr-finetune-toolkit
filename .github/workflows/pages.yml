@@ -33,6 +33,8 @@ jobs:
           cp index.html experiment-data.json _site/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload static dashboard
         uses: actions/upload-pages-artifact@v3
         with:
